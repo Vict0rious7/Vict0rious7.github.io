@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration · Black, White, Black 2 and White 2 RNG · PokeGuidePlus</title>
+<meta name="description" content="Calibrate your cartridge and DS for Gen 5 RNG manipulation (VCount, Timer0, GxStat, VFrame) with the save needle, Unova Link needle or IVs, using PokeFinderPlus&#x27;s Profile Calibrator and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/bw/calibration/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Calibration · Black, White, Black 2 and White 2 RNG · PokeGuidePlus">
+<meta property="og:description" content="Calibrate your cartridge and DS for Gen 5 RNG manipulation (VCount, Timer0, GxStat, VFrame) with the save needle, Unova Link needle or IVs, using PokeFinderPlus&#x27;s Profile Calibrator and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/bw/calibration/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Calibration", "description": "Calibrate your cartridge and DS for Gen 5 RNG manipulation (VCount, Timer0, GxStat, VFrame) with the save needle, Unova Link needle or IVs, using PokeFinderPlus's Profile Calibrator and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/bw/calibration/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 5", "item": "https://vict0rious7.github.io/pokeguideplus/#gen5"}, {"@type": "ListItem", "position": 3, "name": "Black, White, Black 2 and White 2", "item": "https://vict0rious7.github.io/pokeguideplus/bw/"}, {"@type": "ListItem", "position": 4, "name": "Calibration", "item": "https://vict0rious7.github.io/pokeguideplus/bw/calibration/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen5">Generation 5</a> › <a href="/pokeguideplus/bw/">Black, White, Black 2 and White 2</a> › <span aria-current="page">Calibration</span></nav>
+<h1>Calibration</h1>
+<p class="lead">Find your console&#x27;s values once.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Black, White, Black 2 and White 2 (DS)</dd><dt>Level</dt><dd>Beginner</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 5, PokeTimerPlus DS (Gen 5 calibration)</dd><dt>You need</dt><dd>Black, White, Black 2 or White 2 with any save, the console you'll play on and its MAC address</dd><dt>Time</dt><dd>An evening (20 to 40 short attempts)</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#method">Which method</a></li>
+<li><a href="#prepare">1. Prepare</a></li>
+<li><a href="#setup">2. Set up the tools</a></li>
+<li><a href="#attempt">3. One attempt</a></li>
+<li><a href="#profile">4. Repeat, then make your profile</a></li>
+</ul>
+</div>
+</nav>
+<p>Calibration finds the values your cartridge and console add to every seed (see the
+<a href="/pokeguideplus/bw/introduction/#seed">introduction</a>). You start the game at a known second, read something the RNG
+decides, and PokeFinderPlus works out which values produce it. A few dozen attempts also show which <strong>Timer0</strong> you get
+most often: that's the one you'll aim for.</p>
+<h2 id="method">Which method<a class="headerlink" href="#method" title="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Games</th>
+<th>What you read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Save needle</strong></td>
+<td>Black, White (also works in Black 2 and White 2)</td>
+<td>Where the needle of the save clock starts, 8 saves in a row</td>
+</tr>
+<tr>
+<td><strong>Unova Link needle</strong></td>
+<td>Black 2, White 2</td>
+<td>The same needle, on the Unova Link connection screen: faster</td>
+</tr>
+<tr>
+<td><strong>IVs</strong></td>
+<td>All four</td>
+<td>The IVs of a wild Pokémon you catch. Slower; use it if the needle methods give nothing</td>
+</tr>
+</tbody>
+</table>
+<h2 id="prepare">1. Prepare<a class="headerlink" href="#prepare" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>MAC address</strong>: on a DS or DS Lite, in the game's Wi-Fi settings; on a DSi or 3DS, in the console's internet
+  settings. Leading zeros are dropped in PokeFinderPlus.</li>
+<li>Save the game somewhere <strong>quiet</strong>: your room is ideal. People walking around would move the RNG.</li>
+<li>Black and White, after the 7th gym: if <strong>Tornadus or Thundurus is roaming</strong>, it moves the RNG at boot and the needle
+  method can't work. Defeat or catch it first, or use the IV method.</li>
+<li>IV method: save in high-level grass (the dark grass of Giant Chasm's crater in Black and White, of Route 1 in Black 2
+  and White 2), with Sweet Scent or Honey, Poké Balls (a Master Ball is best) and a few Rare Candies.</li>
+</ul>
+<h2 id="setup">2. Set up the tools<a class="headerlink" href="#setup" title="Link to this section">#</a></h2>
+<p>PokeTimerPlus: <strong>DS</strong>, RNG <strong>BW / B2W2</strong>, <em>Mode</em> <strong>Standard</strong>, <strong>Played on</strong> your console.</p>
+<table>
+<thead>
+<tr>
+<th>Console</th>
+<th><em>Target second</em></th>
+<th><em>Calibration (all Gen 5)</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DS, DS Lite, DSi</td>
+<td>20</td>
+<td>−95</td>
+</tr>
+<tr>
+<td>3DS, 2DS (all models)</td>
+<td>40</td>
+<td>−424</td>
+</tr>
+</tbody>
+</table>
+<p>These leave you time to get back to the menu after setting the clock. The 3DS family boots slower and less steadily, so
+it may miss by a second now and then; a DS, DS Lite or DSi is steadier.</p>
+<p>PokeFinderPlus: <strong>Gen 5 Tools → Profile Calibrator</strong>.</p>
+<ol>
+<li>Right side: <em>Version</em>, <em>Language</em>, <em>DS Type</em>, <em>MAC Address</em>. Black 2 / White 2: tick <strong>Memory Link</strong> if this save
+   has used it (the Unova Link menu then shows a Memory List).</li>
+<li><em>Seconds</em>: <strong>Min</strong> your target second − 5, <strong>Max</strong> + 5 (15 to 25 on DS, 35 to 45 on 3DS). Leave the rest as it is.</li>
+<li>Left side: <strong>Needle Search</strong> with <strong>Saving</strong> or <strong>Unova Link</strong>, or <strong>IV Search</strong>; and the <em>Date</em> and time you'll set
+   on the console.</li>
+</ol>
+<h2 id="attempt">3. One attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<ol>
+<li>On the console, set the date. Set the time and confirm it at the same moment you press <strong>Start</strong> on PokeTimerPlus.</li>
+<li>Go back to the console's menu (on a DS or DS Lite: switch off and on).</li>
+<li>Start the game on the last beep. Press nothing until the star appears on the top screen.</li>
+<li>Load your save; turn the C-Gear <strong>off</strong> when asked.</li>
+<li>Read the RNG:<ul>
+<li><strong>Save needle</strong>: save the game and note where the needle of the small clock <strong>starts</strong>. Click that direction in
+  the Calibrator. Save again, 8 times in all.</li>
+<li><strong>Unova Link needle</strong>: Unova Link → Key System → Send and Receive Keys. Note where the needle starts, cancel,
+  start again: 8 needles.</li>
+<li><strong>IVs</strong>: Sweet Scent or Honey, catch the Pokémon, and enter it in the IV Calculator.</li>
+</ul>
+</li>
+<li><strong>Search.</strong> You want exactly <strong>one</strong> result. Several: read a 9th needle and search again. None: check the date,
+   time, MAC, version, language and console type, and try again.</li>
+</ol>
+<p>The result shows the <strong>second</strong> you hit. If it isn't your target second, type it in PokeTimerPlus's <em>Second hit</em> and
+<strong>Update</strong>. On a 3DS, missing by one now and then is normal: note the seconds you hit and correct by the average at
+the end, rather than after every attempt.</p>
+<h2 id="profile">4. Repeat, then make your profile<a class="headerlink" href="#profile" title="Link to this section">#</a></h2>
+<p>Do <strong>20 to 30 attempts on a DS or DS Lite, 30 to 40 on a DSi or 3DS</strong>, moving the time forward a minute each attempt
+(in the Calibrator and on the console). Note the Timer0 of each.</p>
+<ul>
+<li>Black and White give two neighbouring Timer0 values; Black 2 and White 2 usually six to eight, one or two more
+  common. On a DSi or 3DS, Black 2 and White 2 can also spread over 10 to 20 values with none more common: if that
+  happens, another console (even the same model) may calibrate better.</li>
+<li>Rarely, two VCounts show up, each tied to some Timer0 values. Note which goes with which.</li>
+</ul>
+<p>Right-click your last result → <strong>Create profile</strong>. Set <em>Timer0 Min</em> and <em>Timer0 Max</em> to your <strong>most common</strong> Timer0
+(and its VCount), name the profile, and add your TID and SID if you know them.</p>
+<p><em>Keypresses</em> are the numbers of buttons you may be asked to hold at boot. Untick 6, 7 and 8: holding that many is
+hardly possible, and the searches get faster. Tick <strong>Skip L/R</strong> if a shoulder button is broken. Tick <strong>Shiny Charm</strong>
+(Black 2 / White 2) if you have it.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/bw/beginner/calibration/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

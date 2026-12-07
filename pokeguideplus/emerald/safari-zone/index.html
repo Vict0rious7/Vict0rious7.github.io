@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safari Zone and Battle Record · Emerald RNG · PokeGuidePlus</title>
+<meta name="description" content="RNG manipulation in Emerald&#x27;s Safari Zone and other places you can&#x27;t reset in front of, using a Battle Record to bring the RNG back to a saved point. PokeFinderPlus and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/emerald/safari-zone/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Safari Zone and Battle Record · Emerald RNG · PokeGuidePlus">
+<meta property="og:description" content="RNG manipulation in Emerald&#x27;s Safari Zone and other places you can&#x27;t reset in front of, using a Battle Record to bring the RNG back to a saved point. PokeFinderPlus and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/emerald/safari-zone/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Safari Zone and Battle Record", "description": "RNG manipulation in Emerald's Safari Zone and other places you can't reset in front of, using a Battle Record to bring the RNG back to a saved point. PokeFinderPlus and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/emerald/safari-zone/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "Emerald", "item": "https://vict0rious7.github.io/pokeguideplus/emerald/"}, {"@type": "ListItem", "position": 4, "name": "Safari Zone and Battle Record", "item": "https://vict0rious7.github.io/pokeguideplus/emerald/safari-zone/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/emerald/">Emerald</a> › <span aria-current="page">Safari Zone and Battle Record</span></nav>
+<h1>Safari Zone and Battle Record</h1>
+<p class="lead">Safari Zone encounters, using the Battle Record to advance.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Emerald (GBA)</dd><dt>Level</dt><dd>Intermediate</dd><dt>You need</dt><dd>Your TID and SID, the Frontier Pass (enter the Battle Frontier once), a Sweet Scent user, up to 3 Pokémon with Explosion or Self-Destruct (optional), Rare Candies (optional)</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#target">1. Pick a target</a></li>
+<li><a href="#record">2. Record a battle 2,000 advances before it</a></li>
+<li><a href="#attempt">3. Attempts from the record</a></li>
+<li><a href="#adjust">4. Which advance did you hit?</a></li>
+</ul>
+</div>
+</nav>
+<p>Some places can't be reached in a steady number of advances after a reset: in the Safari Zone you walk through grass
+and past moving people before you can Sweet Scent. Rare 1 % encounter slots also tend to sit very far away, sometimes
+40 minutes or more.</p>
+<p>The <strong>Battle Record</strong> solves both. A recorded battle stores the RNG's state at the start of that battle, so it can
+replay it. Each time you <strong>open the record, the RNG is set back to that state</strong>. Wait for a far target once, record a
+battle there, and every later attempt starts from the record instead of from 0.</p>
+<h2 id="target">1. Pick a target<a class="headerlink" href="#target" title="Link to this section">#</a></h2>
+<p><strong>Gen 3 → Wild</strong>, Generator: <em>Seed</em> 0, <em>Max Advances</em> 500000 (rare slots need it), <em>Method</em> Wild 2, <em>Encounter</em>,
+<em>Location</em> (the Safari Zone has several areas, plus Surfing, Rock Smash and fishing), <em>Pokémon</em>, <em>Lead</em>, filters.
+<strong>Generate</strong> and note the advance. Example: a shiny Heracross on advance 162,770, about 45 minutes after a reset.</p>
+<h2 id="record">2. Record a battle 2,000 advances before it<a class="headerlink" href="#record" title="Link to this section">#</a></h2>
+<p>Aim the record <strong>about 2,000 advances before</strong> your target (here 160,770). It leaves room for the time between closing
+the record and your Sweet Scent, and for a slightly late record.</p>
+<ol>
+<li>Bring up to 3 Pokémon with Explosion or Self-Destruct: they end the battle fast.</li>
+<li><strong>Save in front of the Battle Tower clerk</strong> (Level 50 or Open Level).</li>
+<li>PokeTimerPlus: <strong>GB / GBA</strong>, RNG <strong>RSE Static</strong>, <em>Target frame</em> 160,770, <em>Pre-timer</em> 5000.</li>
+<li><strong>Start</strong>, soft reset on the pre-timer's last beep, talk to the clerk and go through the text until the opponent has
+   spoken, <strong>without starting the battle</strong>. Then wait (do something else: it's a long one).</li>
+<li>Press A to <strong>start the battle on the last beep</strong>. From here time no longer matters.</li>
+<li>Finish the battle (win or lose; if you win, <strong>Retire</strong>). Say <strong>YES</strong> when the clerk offers to record it, then save.</li>
+</ol>
+<h2 id="attempt">3. Attempts from the record<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<p>Go to the area of your target with your Sweet Scent user.</p>
+<p>PokeTimerPlus: <strong>RSE Wild</strong>, <em>Pre-timer</em> 0, <em>Target frame</em> <strong>2000</strong> (the gap you left).</p>
+<ol>
+<li>Frontier Pass → <strong>Battle Record</strong> → open your record.</li>
+<li>Close it with B during the battle intro and press <strong>Start</strong> on PokeTimerPlus at the same time. Nothing advances the
+   RNG until someone attacks, so there's no rush.</li>
+<li>Open the party menu, point at Sweet Scent, press A on the last beep.</li>
+</ol>
+<h2 id="adjust">4. Which advance did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<p>Catch it and read its stats.</p>
+<ol>
+<li>Wild Generator: <em>Method</em> All wild methods, the species you caught, <em>Initial Advances</em> = your record's advance
+   (160,770), <em>Max Advances</em> 4000, <strong>IV Calculator</strong>, <strong>Generate</strong>.</li>
+<li>Subtract the record's advance from the result (162,652 − 160,770 = 1,882 if you were early), type that in
+   <em>Frame hit</em> and <strong>Update</strong>.</li>
+</ol>
+<p>The first miss is often hundreds of advances off: the record was not frame-perfect and Sweet Scent has its own delay.
+Both are fixed now, so later attempts land close.</p>
+<p>The record is <strong>reusable</strong>: as long as you keep it, every target within reach of it (other rare slots of the same
+area, for instance) is a short wait away.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/emerald/intermediate/emerald-safari-zone/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roaming Latios and Latias · Ruby and Sapphire RNG · PokeGuidePlus</title>
+<meta name="description" content="Shiny roaming Latios or Latias in Pokémon Ruby and Sapphire (dry battery), with the roamer IV bug explained, using PokeFinderPlus and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/rs/roamers/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Roaming Latios and Latias · Ruby and Sapphire RNG · PokeGuidePlus">
+<meta property="og:description" content="Shiny roaming Latios or Latias in Pokémon Ruby and Sapphire (dry battery), with the roamer IV bug explained, using PokeFinderPlus and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/rs/roamers/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Roaming Latios and Latias", "description": "Shiny roaming Latios or Latias in Pokémon Ruby and Sapphire (dry battery), with the roamer IV bug explained, using PokeFinderPlus and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/rs/roamers/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "Ruby and Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/rs/"}, {"@type": "ListItem", "position": 4, "name": "Roaming Latios and Latias", "item": "https://vict0rious7.github.io/pokeguideplus/rs/roamers/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/rs/">Ruby and Sapphire</a> › <span aria-current="page">Roaming Latios and Latias</span></nav>
+<h1>Roaming Latios and Latias</h1>
+<p class="lead">Catch the roamer you generated.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Ruby and Sapphire (GBA)</dd><dt>Level</dt><dd>Intermediate</dd><dt>You need</dt><dd>A dry battery, your TID and SID, the Elite Four beaten, Max Repels, a lead between level 30 and 39, Poké Balls (Master Ball recommended), a few Rare Candies</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#iv-bug">The IV bug</a></li>
+<li><a href="#target">1. Pick a target</a></li>
+<li><a href="#attempt">2. The attempt</a></li>
+<li><a href="#find">3. Find the roamer</a></li>
+<li><a href="#adjust">4. Which advance did you hit?</a></li>
+</ul>
+</div>
+</nav>
+<p>After the Elite Four, the TV in your house asks which colour you saw: the roaming Latios (Ruby) or Latias (Sapphire)
+is generated <strong>at that answer</strong>, as a normal static encounter.</p>
+<h2 id="iv-bug">The IV bug<a class="headerlink" href="#iv-bug" title="Link to this section">#</a></h2>
+<p>The game stores the roamer correctly, but rebuilds it with a bug each time you meet it: its <strong>Defense, Special Attack,
+Special Defense and Speed IVs are always 0</strong>, and its Attack IV is 7 at most. Only the <strong>HP IV, the nature and the
+shininess</strong> are worth choosing. (FireRed and LeafGreen have the same bug; Emerald fixed it.) PokeFinderPlus already
+shows the bugged IVs for these roamers.</p>
+<h2 id="target">1. Pick a target<a class="headerlink" href="#target" title="Link to this section">#</a></h2>
+<p><strong>Gen 3 → Static</strong>, Generator, your Ruby/Sapphire profile: <em>Seed</em> <strong>5A0</strong>, <em>Max Advances</em> 100000, <em>Method</em> Method 1,
+<em>Category</em> <strong>Roamers</strong>, your Lati. Filters: <em>Shiny</em> Star/Square, a nature, HP IV if you like (leave the other IVs open).
+<strong>Generate.</strong> Your starter's shiny advance works here too.</p>
+<h2 id="attempt">2. The attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<p>Save <strong>in front of the TV</strong> in your house. PokeTimerPlus: <strong>RSE Static</strong>, <em>Pre-timer</em> 5000, <em>Target frame</em> = your
+advance.</p>
+<ol>
+<li><strong>Start</strong>, reset on the pre-timer's last beep, load the save and talk to the TV up to the colour question.</li>
+<li>Press A on your answer on the last beep.</li>
+</ol>
+<h2 id="find">3. Find the roamer<a class="headerlink" href="#find" title="Link to this section">#</a></h2>
+<ol>
+<li>Put the lead between levels 30 and 39 (low enough to meet it, high enough for Repel to keep the rest away) and use
+   a Max Repel.</li>
+<li>Route 118 is a frequent spot: hop on the Acro Bike in its grass. If it doesn't come, step onto Route 123 until the
+   route name shows, come back, and repeat.</li>
+<li>When it appears, catch it (a Master Ball: it flees on its first turn otherwise).</li>
+</ol>
+<h2 id="adjust">4. Which advance did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<p>With only the HP and Attack IVs and the nature to go on, several advances can match. Use Rare Candies until the HP and
+Attack IVs are exact (three are often enough), then: Static Generator, <em>Initial Advances</em> = target − 1000,
+<em>Max Advances</em> 2000, <em>Shiny</em> Any, <strong>IV Calculator</strong>, <strong>Generate</strong>. Take the closest match, <em>Frame hit</em>, <strong>Update</strong>.</p>
+<p>If several matches stay close together, aim at the middle of them next time: you will find out which side you are on.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/rs/intermediate/roaming-pokemon/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

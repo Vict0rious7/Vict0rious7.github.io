@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starter (Black 2 and White 2) · Black, White, Black 2 and White 2 RNG · PokeGuidePlus</title>
+<meta name="description" content="A shiny starter in Pokémon Black 2 and White 2 by RNG manipulation, with PokeFinderPlus and PokeTimerPlus, including how to deal with the two people walking near Bianca.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/bw/b2w2-starter/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Starter (Black 2 and White 2) · Black, White, Black 2 and White 2 RNG · PokeGuidePlus">
+<meta property="og:description" content="A shiny starter in Pokémon Black 2 and White 2 by RNG manipulation, with PokeFinderPlus and PokeTimerPlus, including how to deal with the two people walking near Bianca.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/bw/b2w2-starter/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Starter (Black 2 and White 2)", "description": "A shiny starter in Pokémon Black 2 and White 2 by RNG manipulation, with PokeFinderPlus and PokeTimerPlus, including how to deal with the two people walking near Bianca.", "url": "https://vict0rious7.github.io/pokeguideplus/bw/b2w2-starter/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 5", "item": "https://vict0rious7.github.io/pokeguideplus/#gen5"}, {"@type": "ListItem", "position": 3, "name": "Black, White, Black 2 and White 2", "item": "https://vict0rious7.github.io/pokeguideplus/bw/"}, {"@type": "ListItem", "position": 4, "name": "Starter (Black 2 and White 2)", "item": "https://vict0rious7.github.io/pokeguideplus/bw/b2w2-starter/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen5">Generation 5</a> › <a href="/pokeguideplus/bw/">Black, White, Black 2 and White 2</a> › <span aria-current="page">Starter (Black 2 and White 2)</span></nav>
+<h1>Starter (Black 2 and White 2)</h1>
+<p class="lead">A shiny starter.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Black, White, Black 2 and White 2 (DS)</dd><dt>Level</dt><dd>Beginner</dd><dt>You need</dt><dd>A <a href="/pokeguideplus/bw/calibration/">calibrated</a> profile with your <a href="/pokeguideplus/bw/tid-sid/">TID and SID</a>, a save in front of Bianca at the Aspertia City lookout, after her first conversation</dd><dt>Time</dt><dd>Often a dozen attempts or more</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#target">1. Pick a target</a></li>
+<li><a href="#attempt">2. The attempt</a></li>
+<li><a href="#check">3. Not shiny? Check the seed</a></li>
+</ul>
+</div>
+</nav>
+<p>The Black 2 and White 2 starter is one of the more stubborn Gen 5 targets: you have no Chatot yet, Timer0 varies more
+than in Black and White, and <strong>two people walking around</strong> near Bianca move the RNG by a varying amount while the game
+shows the season screen.</p>
+<p>If you go as fast as possible, those two move the RNG by <strong>4 advances</strong> most often (about a third of the time); 0 to
+12 are possible. So you aim for a target exactly 4 advances in, and fix the cases where they move differently.</p>
+<h2 id="target">1. Pick a target<a class="headerlink" href="#target" title="Link to this section">#</a></h2>
+<p>Prepared a perfect starter during the <a href="/pokeguideplus/bw/tid-sid/#starter-target">ID guide</a>? Use that seed and skip
+to <a href="#attempt">step 2</a>.</p>
+<p>Otherwise, <strong>Gen 5 → Static</strong>, Searcher, with your profile:</p>
+<ol>
+<li><em>Initial IV Advances</em> and <em>Max IV Advances</em> 0; <em>Initial Advances</em> <strong>4</strong>, <em>Max Advances</em> <strong>0</strong>.</li>
+<li>One day as the date range (your starter's met date).</li>
+<li><em>Category</em> Starters, your starter, <em>Shiny</em> Star/Square, a nature and gender if you like.</li>
+<li><strong>Search</strong>, and pick a result with a short wait: you'll repeat this many times. Note the date, time and buttons,
+   and the result's <strong>IVs</strong>: they're how you'll check your seed.</li>
+</ol>
+<h2 id="attempt">2. The attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<p>PokeTimerPlus: <strong>BW / B2W2</strong>, <em>Mode</em> Standard, <em>Target second</em> from the result; note the minutes before target.</p>
+<ol>
+<li>Set the date, then the time minus those minutes; confirm at the same moment you press <strong>Start</strong>.</li>
+<li>Back to the menu; on the last beep start the game, holding the result's buttons until the star appears.</li>
+<li>Continue, and <strong>mash A</strong> at once to make the season screen fade faster, then keep mashing to take your starter.
+   Once Bianca starts talking, the walkers can't move anymore.</li>
+</ol>
+<h2 id="check">3. Not shiny? Check the seed<a class="headerlink" href="#check" title="Link to this section">#</a></h2>
+<p>Calculate the starter's IVs: <strong>IV Calculator</strong>, the starter, its nature, <strong>characteristic</strong>, level and stats. Compare
+the IVs with your target's (not the nature: it changes with the advance, the IVs don't).</p>
+<ul>
+<li><strong>The IVs don't match</strong>: you missed the seed (most often another Timer0). Just try again.</li>
+<li><strong>The IVs match</strong>: you hit the seed, but the walkers moved by something other than 4. Trying again from the same
+  save gives the same result. <strong>Reposition them</strong>: load the game normally, stand next to Bianca for 5 to 10 seconds,
+  and save. Their saved positions change, and so will their effect next time.</li>
+</ul>
+<p>Use the characteristic first: it narrows one stat to a few values (for example 14, 19, 24 or 29) and often rules a
+seed out at a glance. PokeFinderPlus uses today's characteristic names, which differ from the original game for two
+of them in English.</p>
+<p>After 30 attempts without hitting the seed's IVs, do one <a href="/pokeguideplus/bw/calibration/#attempt">calibration attempt</a>
+(Unova Link needle) on your target date and time. Right second but always another Timer0: keep going, or pick a target
+on another date or with other buttons, where your usual Timer0 may come up more.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/bw/beginner/bw2starter/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

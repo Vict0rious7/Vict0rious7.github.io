@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safari Zone and map refreshing · Ruby and Sapphire RNG · PokeGuidePlus</title>
+<meta name="description" content="Safari Zone RNG manipulation in Pokémon Ruby and Sapphire with map refreshing to stop people from moving the RNG, using PokeFinderPlus and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/rs/safari-zone/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Safari Zone and map refreshing · Ruby and Sapphire RNG · PokeGuidePlus">
+<meta property="og:description" content="Safari Zone RNG manipulation in Pokémon Ruby and Sapphire with map refreshing to stop people from moving the RNG, using PokeFinderPlus and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/rs/safari-zone/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Safari Zone and map refreshing", "description": "Safari Zone RNG manipulation in Pokémon Ruby and Sapphire with map refreshing to stop people from moving the RNG, using PokeFinderPlus and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/rs/safari-zone/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "Ruby and Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/rs/"}, {"@type": "ListItem", "position": 4, "name": "Safari Zone and map refreshing", "item": "https://vict0rious7.github.io/pokeguideplus/rs/safari-zone/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/rs/">Ruby and Sapphire</a> › <span aria-current="page">Safari Zone and map refreshing</span></nav>
+<h1>Safari Zone and map refreshing</h1>
+<p class="lead">Safari Zone encounters and resetting the map&#x27;s RNG calls.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Ruby and Sapphire (GBA)</dd><dt>Level</dt><dd>Intermediate</dd><dt>You need</dt><dd>A dry battery, your TID and SID, the Pokéblock Case, a Sweet Scent user, Repels, Rare Candies (optional)</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#map-refresh">Map refreshing</a></li>
+<li><a href="#plan">1. Pick a target and a path</a></li>
+<li><a href="#attempt">2. The attempt</a></li>
+<li><a href="#adjust">3. Which advance did you hit?</a></li>
+</ul>
+</div>
+</nav>
+<p>You can't save inside the Safari Zone, so every attempt starts at the reset and includes the walk to your spot. The
+walk is fine; the <strong>people</strong> are the problem. Anyone who moves at random takes RNG advances, a different number each
+time, and your timing falls apart. <strong>Map refreshing</strong> stops them.</p>
+<h2 id="map-refresh">Map refreshing<a class="headerlink" href="#map-refresh" title="Link to this section">#</a></h2>
+<p>Open the Start menu, go into a sub-menu (party or bag), and close everything. For about half a second (31 advances)
+nobody moves, which is enough for one of these, then you open the menu again:</p>
+<table>
+<thead>
+<tr>
+<th>Outside</th>
+<th>Inside</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 steps running, <strong>or</strong> 1 turn + 1 step running, <strong>or</strong> 1 turn, <strong>or</strong> 1 step walking</td>
+<td>1 turn <strong>or</strong> 1 step walking</td>
+</tr>
+</tbody>
+</table>
+<p>Practise near people who wander (outside the Lilycove Pokémon Center, inside the contest hall): if nobody moves while
+you go, you're doing it right. Rocks, boulders, Cut trees and visible items also count as people that turn.</p>
+<h2 id="plan">1. Pick a target and a path<a class="headerlink" href="#plan" title="Link to this section">#</a></h2>
+<ol>
+<li><strong>Gen 3 → Wild</strong>, <em>Seed</em> 5A0, <em>Method</em> Wild 1, the Safari Zone area of your target, <em>Pokémon</em>, filters.
+   <strong>Generate.</strong> Pick an advance late enough to walk there: a couple of minutes at least.</li>
+<li>Walk the zones and note where people stand. People unload 2 tiles away but can come back if a free tile lets them,
+   so stay 3 tiles away from where they start, or map refresh while near them.</li>
+<li>Plan the path to your grass and <strong>practise it with the timer running</strong>. If you can't make it in time, pick a later
+   advance or a shorter path.</li>
+</ol>
+<h2 id="attempt">2. The attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<p>Save outside the Safari Zone entrance. PokeTimerPlus: <strong>RSE Wild</strong>, <em>Target frame</em> = your advance.</p>
+<ol>
+<li><strong>Start</strong>, reset on the pre-timer's last beep, go in.</li>
+<li>Right after entering, open the Start menu and use a <strong>Repel</strong> (so the last step into the grass doesn't start an
+   encounter), then walk your path with map refreshes.</li>
+<li>At the spot, wait in the party menu on <strong>Sweet Scent</strong> and press A on the last beep.</li>
+</ol>
+<p>Safari Pokémon can flee. If yours does, start over.</p>
+<h2 id="adjust">3. Which advance did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<p>As in the <a href="/pokeguideplus/rs/wild/#adjust">wild guide</a>: Wild Generator, <em>All wild methods</em>, the species, <strong>IV
+Calculator</strong>, <strong>Generate</strong>, then <em>Frame hit</em> and <strong>Update</strong>.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/rs/intermediate/safarizone/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

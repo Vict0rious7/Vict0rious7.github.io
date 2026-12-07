@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starter and SID · FireRed and LeafGreen RNG · PokeGuidePlus</title>
+<meta name="description" content="Shiny starter in Pokémon FireRed and LeafGreen on a GBA or DS, and your Secret ID with it, using PokeFinderPlus and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/frlg/starter-sid/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Starter and SID · FireRed and LeafGreen RNG · PokeGuidePlus">
+<meta property="og:description" content="Shiny starter in Pokémon FireRed and LeafGreen on a GBA or DS, and your Secret ID with it, using PokeFinderPlus and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/frlg/starter-sid/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Starter and SID", "description": "Shiny starter in Pokémon FireRed and LeafGreen on a GBA or DS, and your Secret ID with it, using PokeFinderPlus and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/frlg/starter-sid/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "FireRed and LeafGreen", "item": "https://vict0rious7.github.io/pokeguideplus/frlg/"}, {"@type": "ListItem", "position": 4, "name": "Starter and SID", "item": "https://vict0rious7.github.io/pokeguideplus/frlg/starter-sid/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/frlg/">FireRed and LeafGreen</a> › <span aria-current="page">Starter and SID</span></nav>
+<h1>Starter and SID</h1>
+<p class="lead">A shiny starter, and your Secret ID from it.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>FireRed and LeafGreen (GBA)</dd><dt>Level</dt><dd>Beginner</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 3 Static + IDs, PokeTimerPlus FRLG Static</dd><dt>You need</dt><dd>A new game of FireRed or LeafGreen, with text speed set to Fast before you start it</dd><dt>Time</dt><dd>An evening or two, most of it calibrating</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#how">How it works</a></li>
+<li><a href="#intro">1. Time the intro</a></li>
+<li><a href="#candidates">2. List the candidate SIDs</a></li>
+<li><a href="#save">3. Save in front of the Poké Ball</a></li>
+<li><a href="#target">4. Find a shiny starter for a candidate</a></li>
+<li><a href="#attempts">5. Attempts</a></li>
+<li><a href="#adjust">6. Which seed and advance did you hit?</a></li>
+<li><a href="#wrong-sid">7. Hit, but not shiny?</a></li>
+</ul>
+</div>
+</nav>
+<p>You can't choose your IDs in FireRed and LeafGreen, but you can narrow your Secret ID down to a handful of values while
+starting the game, then confirm the right one by hitting a shiny starter. Read the
+<a href="/pokeguideplus/frlg/introduction/">introduction</a> first: the starter is your first two-press attempt.</p>
+<h2 id="how">How it works<a class="headerlink" href="#how" title="Link to this section">#</a></h2>
+<p>Your Trainer ID is set when you leave the naming screen, and the game uses it as a seed for the RNG. The Secret ID is
+drawn from that RNG a fixed number of advances after you close the last text box of Oak's speech. Time that press and
+you know roughly which advance the SID came from, so you have a short list of candidates.</p>
+<h2 id="intro">1. Time the intro<a class="headerlink" href="#intro" title="Link to this section">#</a></h2>
+<p>Set <strong>TEXT SPEED</strong> to <strong>FAST</strong> first. The game keeps your options when you start a new game over an old save, so if
+you have no save yet, start one, change the option, save, then start the real new game.</p>
+<ol>
+<li>Start a new game and go as far as the naming screen. Type your name but don't confirm it yet.</li>
+<li>In PokeTimerPlus, open <strong>GB / GBA</strong>, RNG <strong>RSE Static</strong> (a plain advance timer), set <strong>Played on</strong>,
+   <em>Pre-timer</em> 5000, <em>Target frame</em> <strong>901</strong>, <em>Calibration</em> 0.</li>
+<li>Press <strong>Start</strong>. On the pre-timer's last beep, confirm your name.</li>
+<li>Go through the text until <strong>"Your very own POKéMON legend is about to unfold!"</strong> and press A on the last beep.</li>
+<li>In your room, open your Trainer Card and note your <strong>TID</strong>.</li>
+</ol>
+<h2 id="candidates">2. List the candidate SIDs<a class="headerlink" href="#candidates" title="Link to this section">#</a></h2>
+<p>The SID is drawn a set number of advances after that last press. The number depends on your language, because the
+next text box has a different length:</p>
+<table>
+<thead>
+<tr>
+<th>Language</th>
+<th>SID advance after a 901 press</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>English</td>
+<td>1150</td>
+</tr>
+<tr>
+<td>French</td>
+<td>1106</td>
+</tr>
+<tr>
+<td>German</td>
+<td>1109</td>
+</tr>
+<tr>
+<td>Italian</td>
+<td>1137</td>
+</tr>
+<tr>
+<td>Spanish</td>
+<td>1103</td>
+</tr>
+<tr>
+<td>Japanese</td>
+<td>1095</td>
+</tr>
+</tbody>
+</table>
+<p>In PokeFinderPlus: <strong>Gen 3 → IDs</strong>, tab <strong>FRLGE</strong>.</p>
+<ol>
+<li><em>TID</em>: your TID (in decimal, as on the card).</li>
+<li><em>Initial Advances</em>: your language's advance minus 10 (1140 in English), <em>Max Advances</em> <strong>20</strong>, <strong>Generate</strong>.</li>
+<li>Keep this list. The SID on your language's advance is the first candidate; its neighbours are the next ones.</li>
+</ol>
+<h2 id="save">3. Save in front of the Poké Ball<a class="headerlink" href="#save" title="Link to this section">#</a></h2>
+<p>Play until you stand in front of the Poké Ball of the starter you want in Oak's lab. Pick up the Potion from the PC
+in your room on the way: it helps you win the first rival battle. In the options, set <strong>SOUND</strong> Mono and
+<strong>BUTTON MODE</strong> L=A (you may change them in the next step). <strong>Save.</strong></p>
+<h2 id="target">4. Find a shiny starter for a candidate<a class="headerlink" href="#target" title="Link to this section">#</a></h2>
+<ol>
+<li>In <strong>Profile Manager</strong> (Gen 3), create a profile: <em>Version</em> FireRed or LeafGreen, your TID, the candidate SID.</li>
+<li>Open <strong>Gen 3 → Static</strong> with that profile. Above the tabs, in the <strong>FRLG initial seed</strong> box: your <em>Game</em> and
+   <em>Console</em>, <em>Sound</em> Mono, <em>Button Mode</em> L=A, <em>Seed Button</em> A, <em>Extra Button</em> None.</li>
+<li><strong>Searcher</strong> tab: <em>Method</em> Method 1, <em>Category</em> Starters, <em>Pokemon</em> your starter, <em>Shiny</em> Star/Square. Leave the
+   IVs wide open (the search takes a little longer).</li>
+<li><strong>Search.</strong> Results are sorted by <strong>Total Time</strong>; take one of the first. Its <em>Seed Time (ms)</em> and <em>Advances</em> are your
+   two targets.</li>
+</ol>
+<p>No result in a reasonable time? Try another <em>Sound</em> or <em>Button Mode</em> (or <em>Any</em>), then change the game's options to
+match and save again.</p>
+<h2 id="attempts">5. Attempts<a class="headerlink" href="#attempts" title="Link to this section">#</a></h2>
+<p>Right-click your result → <strong>Calibrate in Generator</strong>. The Generator tab fills in your seed, its neighbours (<em>Seed ±</em>)
+and the advances around the target: this is where you will look up each attempt.</p>
+<p>PokeTimerPlus: <strong>FRLG Static</strong>, <em>Seed time</em> and <em>Target advance</em> from the result, both calibrations 0.</p>
+<ol>
+<li>Do the <a href="/pokeguideplus/frlg/introduction/#attempt">attempt</a>: power on with <strong>Start</strong>, hold A at the title screen
+   on the first countdown's last beep, load your save.</li>
+<li>Talk to the Poké Ball and go through the text up to <strong>"This POKéMON is really quite energetic!"</strong>.</li>
+<li>Press A on the last beep.</li>
+</ol>
+<h2 id="adjust">6. Which seed and advance did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<ol>
+<li>Read the starter's nature and stats (Pokémon → Summary).</li>
+<li>In the Generator: <em>Shiny</em> Any, <strong>IV Calculator</strong> with level 5 and the stats, <strong>Generate</strong>.</li>
+<li>Level 5 stats leave many matches. Win the rival battle to reach level 6, add a row to the IV Calculator with the
+   new stats and generate again. Don't save. Battle wild Pokémon instead if you lost, without gaining more than 3 EVs
+   in any stat, or the calculator gets wrong numbers.</li>
+<li>One result left: type its <em>Seed Time</em> and advance in PokeTimerPlus's two <em>Hit</em> fields, <strong>Update</strong>, and try again.
+   None: the attempt went wrong (check the game options and the timer) or the hit is outside the window: widen
+   <em>Seed ±</em> to 50 and the advances by 1000 each way.</li>
+</ol>
+<p>Once you're within about 50 ms and 3 advances, lower <em>Seed ±</em> to 10 and the advance window to 10 each way: one level
+5 starter is then usually enough to know where you landed.</p>
+<h2 id="wrong-sid">7. Hit, but not shiny?<a class="headerlink" href="#wrong-sid" title="Link to this section">#</a></h2>
+<p>When you hit the target seed and advance and the starter isn't shiny, your SID is not that candidate. Go back to
+<a href="#target">step 4</a> with the next one from your list (one advance on either side): change the SID in the profile and find
+that SID's nearest shiny. Your calibration carries over.</p>
+<p>Most players are within 5 advances of their language's number. If none of those 11 candidates works, the intro press
+was probably off by more: start a new game and try again, or keep checking further out.</p>
+<p>Once a starter comes out shiny, <strong>that SID is yours</strong>: keep it in your profile for every FireRed/LeafGreen guide. You
+can reset over the shiny to nickname it, with the same timers.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/frlg/beginner/frlgstarter/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

@@ -3,3 +3,18 @@
 Home page for Vict0rious7's Pokémon tools: https://vict0rious7.github.io/
 
 Plain HTML, served by GitHub Pages from `main`. After adding a page, list it in `sitemap.xml`.
+
+## PokeGuidePlus (`/pokeguideplus/`)
+
+The guides are built from Markdown; never edit `pokeguideplus/**/index.html` by hand.
+
+- Sources: `src/pokeguideplus/<section>/<guide>/index.md` (+ `<page>.md` for multi-page guides), front matter in YAML.
+- `src/catalog.yaml`: every guide, live or not, by generation and game. Only `live: true` guides are built; a game page is built once it has one.
+- `src/app-links.txt`: every guide URL an app links to. Never remove a line: old app builds keep those links.
+- Build (also rewrites the guide part of `sitemap.xml` and fails on any broken internal link or app anchor):
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
+.venv/bin/python tools/build_guides.py
+.venv/bin/python tools/build_guides.py --drafts /some/other/folder   # review every game page; never into this repo
+```

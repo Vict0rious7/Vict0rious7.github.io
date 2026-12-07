@@ -1,0 +1,470 @@
+# PokeGuidePlus catalog: the single source for the hub, game pages, breadcrumbs, prev/next and the sitemap.
+#
+# URLs: /pokeguideplus/<general slug>/   /pokeguideplus/<game>/   /pokeguideplus/<game>/<guide>/[<page>/]
+# Game slugs follow retailrng.com's (rs, frlg, emerald, dppt, hgss, bw, xyoras, smusum, ss, bdsp, pla), so links
+# from there map one to one. Once a guide is live its slug never changes (apps and other sites link to it).
+#
+# Guide fields:
+#   level: beginner | intermediate | advanced | reference
+#   live: true = built and linked. false = shown on its game page as "In progress", no page.
+#   based_on: the retailrng.com page it covers (our own text, adapted to our tools; credit shown on the page)
+#   tools: what the guide uses (ours). replaces: what the source used.
+#   gap: what's missing in our tools or checks before the guide can go live (internal; never rendered)
+#   also: other game slugs whose page lists this guide too
+#   pages: extra pages of a multi-page guide (the first page is the guide's own index.md)
+# Sources: src/pokeguideplus/<general slug>.md, <game>/index.md (optional intro), <game>/<guide>/index.md (+ <page>.md)
+
+levels:
+  beginner: Beginner
+  intermediate: Intermediate
+  advanced: Advanced
+  reference: Reference
+
+general:
+  - slug: getting-started
+    title: Getting started
+    summary: What retail RNG manipulation is, what you need, and which game to start with.
+    live: true
+  - slug: glossary
+    title: Glossary
+    summary: The words every guide uses, from seed to TSV.
+    live: true
+  - slug: timers-and-calibration
+    title: Timers and calibration
+    summary: Set up PokeTimerPlus, read a miss, and correct your timer.
+    live: true
+  - slug: variable-targets
+    title: Variable targets
+    summary: Timing a target you only learn once the timer is running (Teachy TV, Jirachi, Paint).
+    based_on: /tools/flowtimertools/
+    tools: PokeTimerPlus (flowing targets, Gen 3 Variable Target)
+    replaces: retailrng FlowTimer converters
+    gap: PokeTimerPlus has flowing targets but no Jirachi / Paint / Teachy TV presets; check each converter's maths
+    live: false
+  - slug: faq
+    title: FAQ
+    summary: Questions that come up in every game.
+    live: false
+
+gens:
+  - id: gen2
+    title: Generation 2
+    games:
+      - slug: crystal-vc
+        title: Crystal
+        platform: 3DS Virtual Console
+        guides:
+          - slug: shiny-celebi
+            title: Shiny GS Ball Celebi
+            level: advanced
+            summary: The shiny Celebi at the Ilex Forest shrine, by timing alone.
+            tools: PokeFinderPlus Gen 2 → Celebi, PokeTimerPlus 3DS → Crystal VC Celebi
+            gap: write for the no-ROM build (gen2-fr-rc packs); the released 4.4.2-plus.2 still asks for a ROM
+            live: false
+            pages:
+              - {slug: prepare, title: Prepare your save}
+              - {slug: setup, title: Setup}
+              - {slug: presses, title: The presses}
+              - {slug: calibrate, title: Calibrate}
+              - {slug: hunt, title: Hunt}
+              - {slug: troubleshooting, title: When it goes wrong}
+          - slug: tid-sid
+            title: Trainer ID and Secret ID
+            level: intermediate
+            summary: Choose your IDs on a new save.
+            tools: PokeFinderPlus Gen 2 → IDs
+            gap: one retail hit (so far Azahar only, 2026-11-30)
+            live: false
+
+  - id: gen3
+    title: Generation 3
+    games:
+      - slug: rs
+        title: Ruby and Sapphire
+        platform: GBA
+        guides:
+          - slug: "introduction"
+            title: "Introduction"
+            level: "beginner"
+            summary: "Live and dead battery, and what each means for RNG."
+            based_on: "/rs/beginner/introduction/"
+            live: true
+          - slug: "tid-starter"
+            title: "Trainer ID and starter"
+            level: "beginner"
+            summary: "Your IDs and a shiny starter on a new save."
+            based_on: "/rs/beginner/trainer-id-starter-manip/"
+            tools: "PokeFinderPlus Gen 3 IDs + Static, PokeTimerPlus RSE Static"
+            replaces: "Ten Lines, JS-Finder, EonTimer"
+            live: true
+          - slug: "static"
+            title: "Static encounters"
+            level: "beginner"
+            summary: "Legendaries and gift Pokémon."
+            based_on: "/rs/beginner/static-manip/"
+            tools: "PokeFinderPlus Gen 3 Static, PokeTimerPlus RSE Static"
+            replaces: "Ten Lines, EonTimer"
+            live: true
+          - slug: "wild"
+            title: "Wild encounters"
+            level: "beginner"
+            summary: "Grass, caves and water."
+            based_on: "/rs/beginner/wild-manip/"
+            tools: "PokeFinderPlus Gen 3 Wild, PokeTimerPlus RSE Wild"
+            replaces: "Ten Lines, EonTimer"
+            live: true
+          - slug: "roamers"
+            title: "Roaming Latios and Latias"
+            level: "intermediate"
+            summary: "Catch the roamer you generated."
+            based_on: "/rs/intermediate/roaming-pokemon/"
+            live: true
+          - slug: "rock-smash"
+            title: "Rock Smash"
+            level: "intermediate"
+            summary: "Pokémon hidden in rocks."
+            based_on: "/rs/intermediate/rock-smash-rs/"
+            live: true
+          - slug: "safari-zone"
+            title: "Safari Zone and map refreshing"
+            level: "intermediate"
+            summary: "Safari Zone encounters and resetting the map's RNG calls."
+            based_on: "/rs/intermediate/safarizone/"
+            live: true
+          - slug: "reference"
+            title: "Reference"
+            level: "reference"
+            summary: "Final button press of each static encounter, and the earliest Sweet Scent users."
+            based_on: "/rs/extra credit/final-a-press-list/"
+            live: true
+
+      - slug: frlg
+        title: FireRed and LeafGreen
+        platform: GBA
+        guides:
+          - slug: "introduction"
+            title: "Introduction"
+            level: "beginner"
+            summary: "Initial seeds and why FireRed and LeafGreen are timed differently."
+            based_on: "/frlg/beginner/introduction/"
+            live: true
+          - slug: "starter-sid"
+            title: "Starter and SID"
+            level: "beginner"
+            summary: "A shiny starter, and your Secret ID from it."
+            based_on: "/frlg/beginner/frlgstarter/"
+            tools: "PokeFinderPlus Gen 3 Static + IDs, PokeTimerPlus FRLG Static"
+            replaces: "Ten Lines, JS-Finder, EonTimer"
+            live: true
+          - slug: "static"
+            title: "Static encounters"
+            level: "beginner"
+            summary: "Legendaries and gifts from the best reachable initial seed."
+            based_on: "/frlg/beginner/frlgstatic/"
+            tools: "PokeFinderPlus Gen 3 Static (FRLG initial seeds), PokeTimerPlus FRLG Static"
+            replaces: "Ten Lines, EonTimer"
+            live: true
+          - slug: "wild"
+            title: "Wild encounters"
+            level: "beginner"
+            summary: "Grass, caves and water with initial seeds."
+            based_on: "/frlg/beginner/frlgwild/"
+            tools: "PokeFinderPlus Gen 3 Wild (FRLG initial seeds), PokeTimerPlus FRLG Wild"
+            replaces: "Ten Lines, EonTimer"
+            live: true
+          - slug: "fishing"
+            title: "Fishing"
+            level: "intermediate"
+            summary: "Old, Good and Super Rod encounters."
+            based_on: "/frlg/intermediate/fishing/"
+            live: true
+          - slug: "roamers"
+            title: "Roaming beasts"
+            level: "intermediate"
+            summary: "Entei, Raikou or Suicune."
+            based_on: "/frlg/intermediate/roamer/"
+            live: true
+          - slug: "safari-zone"
+            title: "Safari Zone"
+            level: "intermediate"
+            summary: "Safari Zone encounters."
+            based_on: "/frlg/intermediate/safari-zone/"
+            live: true
+          - slug: "perfect-iv-static"
+            title: "Perfect IV static"
+            level: "advanced"
+            summary: "A static encounter with a chosen nature, IVs and Hidden Power, using every seed option."
+            based_on: "/frlg/advanced/perfect-static-manip/"
+            live: true
+          - slug: "shiny-egg-breeding"
+            title: "Shiny egg breeding"
+            level: "advanced"
+            summary: "Breed a shiny on a cartridge, one session at a time."
+            tools: "PokeFinderPlus Gen 3 Eggs, PokeTimerPlus FRLG Egg"
+            gap: "ours (Living Dex procedure); strip the private roster and parent data"
+            live: false
+          - slug: "reference"
+            title: "Reference"
+            level: "reference"
+            summary: "Final button press of each static encounter and gift, and the earliest Sweet Scent users."
+            based_on: "/frlg/extra credit/final-a-press-list/"
+            live: true
+
+      - slug: emerald
+        title: Emerald
+        platform: GBA
+        guides:
+          - slug: "introduction"
+            title: "Introduction"
+            level: "beginner"
+            summary: "Emerald's fixed seed, and why it is the easiest start."
+            based_on: "/emerald/beginner/introduction/"
+            live: true
+          - slug: "starter"
+            title: "Starter"
+            level: "beginner"
+            summary: "A shiny starter."
+            based_on: "/emerald/beginner/starter-rng/"
+            live: true
+          - slug: "static"
+            title: "Static encounters"
+            level: "beginner"
+            summary: "Legendaries and gift Pokémon."
+            based_on: "/emerald/beginner/emerald-static/"
+            live: true
+          - slug: "wild"
+            title: "Wild encounters"
+            level: "beginner"
+            summary: "Grass, caves and water."
+            based_on: "/emerald/beginner/emerald-wild/"
+            live: true
+          - slug: "rock-smash"
+            title: "Rock Smash"
+            level: "intermediate"
+            summary: "Pokémon hidden in rocks."
+            based_on: "/emerald/intermediate/emerald-rock-smash/"
+            live: true
+          - slug: "safari-zone"
+            title: "Safari Zone and Battle Record"
+            level: "intermediate"
+            summary: "Safari Zone encounters, using the Battle Record to advance."
+            based_on: "/emerald/intermediate/emerald-safari-zone/"
+            live: true
+          - slug: "perfect-iv-static"
+            title: "Perfect IV static"
+            level: "advanced"
+            summary: "A static encounter with the best IVs."
+            based_on: "/emerald/advanced/perfectstatic/"
+            live: false
+          - slug: "reference"
+            title: "Reference"
+            level: "reference"
+            summary: "Final button press of each static encounter, the earliest Sweet Scent user, Explosion users for Battle Records."
+            based_on: "/emerald/extra credit/final-a-press-list/"
+            live: true
+
+  - id: gen4
+    title: Generation 4
+    games:
+      - slug: dppt
+        title: Diamond, Pearl and Platinum
+        platform: DS
+        guides:
+          - slug: "tid-starter"
+            title: "Trainer ID and starter"
+            level: "beginner"
+            summary: "Your IDs and a shiny starter."
+            based_on: "/dppt/beginner/starter-rng/"
+            tools: "PokeFinderPlus Gen 4 IDs + Static, PokeTimerPlus DS"
+            replaces: "PokéFinder, EonTimer"
+            live: true
+          - slug: "static"
+            title: "Static encounters"
+            level: "beginner"
+            summary: "Legendaries and gifts."
+            based_on: "/dppt/beginner/static/"
+            tools: "PokeFinderPlus Gen 4 Static, PokeTimerPlus DS"
+            replaces: "PokéFinder, EonTimer"
+            live: true
+          - slug: "seed-today"
+            title: "A seed you can hit today"
+            level: "beginner"
+            summary: "Pick a seed for today without changing the DS clock."
+            tools: "PokeFinderPlus Gen 4 Seed to Time (Today)"
+            also: [hgss]
+            live: true
+          - slug: "cute-charm"
+            title: "Cute Charm shinies"
+            level: "intermediate"
+            summary: "Which TSV to aim for, and what comes out shiny."
+            tools: "PokeFinderPlus Gen 4 IDs"
+            also: [hgss]
+            live: true
+          - slug: "underground"
+            title: "Underground items"
+            level: "reference"
+            summary: "Items in the Underground walls."
+            based_on: "/dppt/extra credit/underground/"
+            replaces: "NickPlayeZ's PokéFinder fork"
+            gap: "PokeFinderPlus has no Underground window"
+            live: false
+      - slug: hgss
+        title: HeartGold and SoulSilver
+        platform: DS
+        guides: []
+
+  - id: gen5
+    title: Generation 5
+    games:
+      - slug: bw
+        title: Black, White, Black 2 and White 2
+        platform: DS
+        guides:
+          - slug: "introduction"
+            title: "Introduction"
+            level: "beginner"
+            summary: "How Gen 5 seeds work, and why your console needs calibrating first."
+            based_on: "/bw/beginner/introduction/"
+            live: true
+          - slug: "calibration"
+            title: "Calibration"
+            level: "beginner"
+            summary: "Find your console's values once."
+            based_on: "/bw/beginner/calibration/"
+            tools: "PokeFinderPlus Gen 5, PokeTimerPlus DS (Gen 5 calibration)"
+            replaces: "PokéFinder, EonTimer"
+            live: true
+          - slug: "tid-sid"
+            title: "Trainer ID and Secret ID"
+            level: "beginner"
+            summary: "Choose your IDs on a new save."
+            based_on: "/bw/beginner/tidsid/"
+            tools: "PokeFinderPlus Gen 5 IDs, PokeTimerPlus DS"
+            replaces: "PokéFinder, EonTimer"
+            live: true
+          - slug: "bw-starter"
+            title: "Starter (Black and White)"
+            level: "beginner"
+            summary: "A shiny starter."
+            based_on: "/bw/beginner/bw1starter/"
+            live: true
+          - slug: "b2w2-starter"
+            title: "Starter (Black 2 and White 2)"
+            level: "beginner"
+            summary: "A shiny starter."
+            based_on: "/bw/beginner/bw2starter/"
+            live: true
+          - slug: "static"
+            title: "Static encounters"
+            level: "beginner"
+            summary: "Legendaries and gifts."
+            based_on: "/bw/beginner/static/"
+            live: true
+          - slug: "roamers"
+            title: "Roamer preparation (Black and White)"
+            level: "reference"
+            summary: "Getting the roamer ready."
+            based_on: "/bw/extra credit/roamer/"
+            live: false
+          - slug: "noise"
+            title: "RNG noise"
+            level: "reference"
+            summary: "NPCs and places that advance the RNG on their own."
+            based_on: "/bw/extra credit/npcs/"
+            live: true
+          - slug: "sid-finding"
+            title: "Finding your SID"
+            level: "reference"
+            summary: "Your Secret ID on an existing save."
+            based_on: "/bw/extra credit/sidfinding/"
+            gap: "retailrng's SID tool is a web tool of theirs: port or replace"
+            live: false
+          - slug: "locations"
+            title: "Location reference"
+            level: "reference"
+            summary: "What each location does to the RNG."
+            based_on: "/bw/extra credit/gen5locationtool/"
+            gap: "retailrng's location tool is a web tool of theirs: port or replace"
+            live: false
+
+  - id: gen6
+    title: Generation 6
+    games:
+      - slug: xyoras
+        title: X, Y, Omega Ruby and Alpha Sapphire
+        platform: 3DS
+        guides:
+          - slug: "tsv"
+            title: "Find your TSV"
+            level: "beginner"
+            summary: "Your Trainer Shiny Value from one Pokémon's IVs."
+            based_on: "/xyoras/beginner/tsv-find/"
+            tools: "PokeFinderPlus Gen 6 Seed Finder + Static"
+            replaces: "poke6-seed-finder, 3DSRNGTool"
+            gap: "PokeFinderPlus Gen 6 Static not yet confirmed on hardware"
+            live: false
+          - slug: "static"
+            title: "Shiny static encounters"
+            level: "beginner"
+            summary: "Read your seed from one Pokémon, then time a shiny."
+            based_on: "/xyoras/beginner/basic-manip/"
+            tools: "PokeFinderPlus Gen 6 Seed Finder + Static, PokeTimerPlus 3DS"
+            replaces: "poke6-seed-finder, gen6-gpu-tools, 3DSRNGTool, EonTimer"
+            gap: "same; check gen6-gpu-tools' full search is covered"
+            live: false
+          - slug: "xy-tid-sid"
+            title: "Choose your TID and SID (X and Y)"
+            level: "intermediate"
+            summary: "Time the new-game blinks."
+            tools: "PokeFinderPlus Gen 6 IDs, PokeTimerPlus 3DS → XY TID"
+            live: false
+          - slug: "oras-sid-tsv"
+            title: "Find your SID and TSV (ORAS)"
+            level: "beginner"
+            summary: "On a new Omega Ruby or Alpha Sapphire save."
+            tools: "PokeFinderPlus Gen 6 IDs"
+            gap: "not yet done on retail"
+            live: false
+          - slug: "shiny-reshiram-zekrom"
+            title: "Shiny Reshiram and Zekrom"
+            level: "intermediate"
+            summary: "A fossil to read the seed, then the Fabled Cave."
+            tools: "PokeFinderPlus Gen 6 Seed Finder + Static, PokeTimerPlus 3DS"
+            gap: "log the retail catch"
+            live: false
+          - slug: "old-amber"
+            title: "Old Amber"
+            level: "reference"
+            summary: "Where to find the fossils static guides use."
+            based_on: "/xyoras/Extra Credit/fossil-finding/"
+            live: false
+          - slug: "rare-candies"
+            title: "Rare Candies"
+            level: "reference"
+            summary: "Farming the Rare Candies seed reading needs."
+            based_on: "/xyoras/Extra Credit/rare-candy-finding/"
+            live: false
+
+  - id: gen7
+    title: Generation 7
+    games:
+      - slug: "smusum"
+        title: "Sun, Moon, Ultra Sun and Ultra Moon"
+        platform: "3DS"
+        guides: []
+
+  - id: gen8
+    title: Generation 8
+    games:
+      - slug: "ss"
+        title: "Sword and Shield"
+        platform: "Switch"
+        guides: []
+      - slug: "bdsp"
+        title: "Brilliant Diamond and Shining Pearl"
+        platform: "Switch"
+        guides: []
+      - slug: "pla"
+        title: "Legends Arceus"
+        platform: "Switch"
+        guides: []

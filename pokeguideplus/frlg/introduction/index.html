@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction · FireRed and LeafGreen RNG · PokeGuidePlus</title>
+<meta name="description" content="How FireRed and LeafGreen pick their RNG seed at the title screen, why every attempt starts from a hard boot, and the order to follow the FireRed/LeafGreen guides in.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/frlg/introduction/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Introduction · FireRed and LeafGreen RNG · PokeGuidePlus">
+<meta property="og:description" content="How FireRed and LeafGreen pick their RNG seed at the title screen, why every attempt starts from a hard boot, and the order to follow the FireRed/LeafGreen guides in.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/frlg/introduction/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Introduction", "description": "How FireRed and LeafGreen pick their RNG seed at the title screen, why every attempt starts from a hard boot, and the order to follow the FireRed/LeafGreen guides in.", "url": "https://vict0rious7.github.io/pokeguideplus/frlg/introduction/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "FireRed and LeafGreen", "item": "https://vict0rious7.github.io/pokeguideplus/frlg/"}, {"@type": "ListItem", "position": 4, "name": "Introduction", "item": "https://vict0rious7.github.io/pokeguideplus/frlg/introduction/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/frlg/">FireRed and LeafGreen</a> › <span aria-current="page">Introduction</span></nav>
+<h1>Introduction</h1>
+<p class="lead">Initial seeds and why FireRed and LeafGreen are timed differently.</p>
+<div class="facts">
+<dl><dt>Game</dt><dd>FireRed and LeafGreen (GBA)</dd><dt>Level</dt><dd>Beginner</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#seed">Where the seed comes from</a></li>
+<li><a href="#settings">What changes the seed</a></li>
+<li><a href="#attempt">One attempt, step by step</a></li>
+<li><a href="#calibrate">Calibrating both presses</a></li>
+<li><a href="#order">The order</a></li>
+</ul>
+</div>
+</nav>
+<p>FireRed and LeafGreen take more care than Emerald: the RNG doesn't start from a fixed seed, so every attempt needs
+<strong>two</strong> timed presses. Once you have done one, the others work the same way.</p>
+<h2 id="seed">Where the seed comes from<a class="headerlink" href="#seed" title="Link to this section">#</a></h2>
+<p>The game reads a very fast hardware timer when you leave the title screen, and uses it as the RNG's <strong>initial seed</strong>
+(4 hex digits, such as <code>E476</code>). That timer only runs the same way every time from a <strong>hard boot</strong>: switching the
+console on, not a soft reset. So each attempt is:</p>
+<ol>
+<li>Switch the game on, let the whole intro play <strong>without touching anything</strong>, and press A at the title screen at a
+   precise time. That press picks the seed.</li>
+<li>Load your save and press A at a precise time again. That press picks the advance from that seed.</li>
+</ol>
+<p>Players with bots have recorded which seed each title-screen time gives. PokeFinderPlus ships those tables (from
+Lincoln-LM's Ten Lines and the players who farmed them) and tells you, for any target, the <strong>seed time</strong> and the
+<strong>advances</strong> to wait.</p>
+<h2 id="settings">What changes the seed<a class="headerlink" href="#settings" title="Link to this section">#</a></h2>
+<p>The same title-screen time gives a different seed when any of these change, so PokeFinderPlus asks for them:</p>
+<table>
+<thead>
+<tr>
+<th>Option in PokeFinderPlus</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Game</em></td>
+<td>Your game and language group (the English, Japanese and European versions boot differently)</td>
+</tr>
+<tr>
+<td><em>Console</em></td>
+<td>Game Boy Advance, Game Boy Player or Nintendo DS (each boots at its own speed)</td>
+</tr>
+<tr>
+<td><em>Sound</em></td>
+<td>The game's <strong>SOUND</strong> option: Mono or Stereo</td>
+</tr>
+<tr>
+<td><em>Button Mode</em></td>
+<td>The game's <strong>BUTTON MODE</strong> option: Help, LR or L=A</td>
+</tr>
+<tr>
+<td><em>Seed Button</em></td>
+<td>The button you press and hold at the title screen: A, Start, or L (L only with Button Mode L=A)</td>
+</tr>
+<tr>
+<td><em>Extra Button</em></td>
+<td>A button held earlier during the boot. <strong>None</strong> to start with; the others are in the <a href="/pokeguideplus/frlg/perfect-iv-static/#extra-buttons">perfect IV guide</a></td>
+</tr>
+</tbody>
+</table>
+<p><em>Any</em> searches every value. When a target needs settings you don't have, change <strong>SOUND</strong> and <strong>BUTTON MODE</strong> in the
+game's options and <strong>save</strong>: the game reads them from the save while booting.</p>
+<h2 id="attempt">One attempt, step by step<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<p>PokeTimerPlus: <strong>GB / GBA</strong>, RNG <strong>FRLG Static</strong> or <strong>FRLG Wild</strong> (each guide says which), <strong>Played on</strong> your
+console, <em>Seed time</em> and <em>Target advance</em> from PokeFinderPlus.</p>
+<ol>
+<li>Switch the game on and press <strong>Start</strong> on PokeTimerPlus at the same moment:<ul>
+<li><strong>GBA</strong>: flick the power switch.</li>
+<li><strong>DS or DS Lite</strong>: press A on the GBA game in the DS menu.</li>
+<li><strong>Game Boy Player</strong>: confirm the hard reset (<em>Change Game Pak</em>).</li>
+</ul>
+</li>
+<li>Let the whole intro play. Don't press anything.</li>
+<li>On the title screen, <strong>press and hold</strong> your <em>Seed Button</em> (A by default) on the last beep of the first countdown.
+   Let go once the file screen appears.</li>
+<li>Load your save and mash B through the "Previously on your quest" recap.</li>
+<li>Get into position for your encounter (the guide says where), and press on the last beep of the second countdown.</li>
+</ol>
+<h2 id="calibrate">Calibrating both presses<a class="headerlink" href="#calibrate" title="Link to this section">#</a></h2>
+<p>A miss can be off on the seed, on the advance, or both. PokeFinderPlus's Generator finds both at once: its <strong>Seed ±</strong>
+box also generates from the seeds before and after yours in the farmed list (20 each side by default), with an
+<em>Initial Seed</em> and <em>Seed Time</em> column for each result.</p>
+<p>Type the seed time you hit in the first <em>Hit</em> field of PokeTimerPlus and the advance in the second, then <strong>Update</strong>.
+Each part has its own calibration, and a <em>Hit</em> left empty leaves its part unchanged.</p>
+<p>You're calibrated when you land within about <strong>50 ms</strong> of the seed and <strong>3 advances</strong> of the target. From there it is
+practice: two presses in a row have to be right.</p>
+<h2 id="order">The order<a class="headerlink" href="#order" title="Link to this section">#</a></h2>
+<ol>
+<li><a href="/pokeguideplus/frlg/starter-sid/">Starter and SID</a>: a shiny starter, and with it your Secret ID. Everything else
+   needs the SID.</li>
+<li><a href="/pokeguideplus/frlg/static/">Static encounters</a>: legendaries, gifts, the Game Corner.</li>
+<li><a href="/pokeguideplus/frlg/wild/">Wild encounters</a>: grass, caves and water with Sweet Scent.</li>
+<li><a href="/pokeguideplus/frlg/fishing/">Fishing</a>, the <a href="/pokeguideplus/frlg/safari-zone/">Safari Zone</a> and the
+   <a href="/pokeguideplus/frlg/roamers/">roaming beasts</a>.</li>
+<li><a href="/pokeguideplus/frlg/perfect-iv-static/">Perfect IV static</a>: a chosen nature, IVs and Hidden Power, using every seed
+   option.</li>
+</ol>
+<p>New to RNG? Read <a href="/pokeguideplus/getting-started/">Getting started</a> and
+<a href="/pokeguideplus/timers-and-calibration/">Timers and calibration</a> first.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/frlg/beginner/introduction/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

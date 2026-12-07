@@ -1,0 +1,54 @@
+---
+description: How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.
+toc: true
+written_for: PokeTimerPlus 0.2.0
+checked: 2026-12-06
+---
+
+Every guide on this site uses [PokeTimerPlus](/poketimerplus/) to time the final press. This page covers what is the
+same in every game; each guide tells you which timer to pick and what to type.
+
+## Pick the right timer {#pick}
+
+1. Open the tab of the console the **game** is made for: **GB / GBA** for Gen 3, **DS** for Gen 4 and 5.
+2. Choose the **RNG** for your manipulation (for example *RSE Static*, *FRLG Wild*, *DPPt Static*, *BW / B2W2*).
+   Each RNG keeps its own calibration, because each kind of encounter has its own delay.
+3. Under **Played on**, choose what you actually play on. A GBA game runs slightly slower on a DS or DS Lite (slot 2)
+   than on a GBA, and a wrong choice makes long timers drift.
+
+## The fields {#fields}
+
+| RNG | What you type | Calibration fields | After a miss |
+|---|---|---|---|
+| RSE Static, RSE Wild, RSE Fishing | *Pre-timer* (ms), *Target frame* (the advance) | *Calibration* (ms) | *Frame hit* |
+| FRLG Static, FRLG Wild | *Seed time* (ms) and *Target advance*, both from PokeFinderPlus | *Calibration* (ms) for the seed, *Calibration (advances)* for the advance | *Hit* for each |
+| DPPt / HGSS Static and Wild | *Target delay*, *Target second* | *Calibrated delay*, *Calibrated second* | *Delay hit* |
+| BW / B2W2 | *Mode*, *Target delay*, *Target second*, *Target advances* | *Calibration (all Gen 5)*, *Entralink calibration*, *Frame calibration* | *Delay hit*, *Second hit*, *Advances hit* |
+
+The **pre-timer** is a short countdown before the real one (5,000 ms is common). It gives you time to put your hands
+on the console: you reset the game on its last beep, and the countdown to your target starts at that moment.
+
+## One attempt {#attempt}
+
+1. Type the target, check the calibration, and press **Start** (or Space).
+2. Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep).
+3. Get into position (a text box, a menu, facing the Pokémon) and wait.
+4. Press on the **last beep** of the countdown. The beeps before it are there to give you the rhythm.
+
+## Correcting the timer {#correct}
+
+1. Find which advance (or delay, or seed) you actually hit, with PokeFinderPlus. Each guide shows how.
+2. Type it in the *hit* field and press **Update**. PokeTimerPlus moves the calibration by the difference.
+3. Try again with the new calibration.
+
+When you land within one advance of the target, stop adjusting: one advance is about 17 ms, inside anyone's
+reaction spread. If you keep landing one early, then one late, around the target, adjust anyway: breaking the pattern
+often helps.
+
+**Save to profile** keeps the calibration of that RNG for next time, so your next target of the same kind starts
+close.
+
+## Beeps {#beeps}
+
+In **Settings**: the number of beeps per target, the interval between them, the sound, the output device and an
+optional screen flash. Use the same settings for every attempt: changing the rhythm changes where you press.

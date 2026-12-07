@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trainer ID and starter · Ruby and Sapphire RNG · PokeGuidePlus</title>
+<meta name="description" content="Choose your Trainer ID and Secret ID in Pokémon Ruby and Sapphire (dry battery, seed 5A0), then get a shiny starter, with PokeFinderPlus and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/rs/tid-starter/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Trainer ID and starter · Ruby and Sapphire RNG · PokeGuidePlus">
+<meta property="og:description" content="Choose your Trainer ID and Secret ID in Pokémon Ruby and Sapphire (dry battery, seed 5A0), then get a shiny starter, with PokeFinderPlus and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/rs/tid-starter/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Trainer ID and starter", "description": "Choose your Trainer ID and Secret ID in Pokémon Ruby and Sapphire (dry battery, seed 5A0), then get a shiny starter, with PokeFinderPlus and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/rs/tid-starter/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "Ruby and Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/rs/"}, {"@type": "ListItem", "position": 4, "name": "Trainer ID and starter", "item": "https://vict0rious7.github.io/pokeguideplus/rs/tid-starter/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/rs/">Ruby and Sapphire</a> › <span aria-current="page">Trainer ID and starter</span></nav>
+<h1>Trainer ID and starter</h1>
+<p class="lead">Your IDs and a shiny starter on a new save.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Ruby and Sapphire (GBA)</dd><dt>Level</dt><dd>Beginner</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 3 IDs + Static, PokeTimerPlus RSE Static</dd><dt>You need</dt><dd>Ruby or Sapphire with a dry battery, a new game</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#pick">1. Pick the starter's advance</a></li>
+<li><a href="#ids">2. Find IDs that make it shiny</a></li>
+<li><a href="#tid">3. Get the TID</a></li>
+<li><a href="#starter">4. The shiny starter</a></li>
+<li><a href="#adjust">5. Which advance did you hit?</a></li>
+</ul>
+</div>
+</nav>
+<p>The idea: pick the starter you want on some advance, find the TID and SID that make <strong>that</strong> advance shiny, get those
+IDs, then hit the advance.</p>
+<h2 id="pick">1. Pick the starter's advance<a class="headerlink" href="#pick" title="Link to this section">#</a></h2>
+<p>In PokeFinderPlus: <strong>Gen 3 → Static</strong>, Generator tab. Any Ruby or Sapphire profile will do for now (the IDs don't
+matter yet).</p>
+<ol>
+<li><em>Seed</em> <strong>5A0</strong>, <em>Initial Advances</em> 0, <em>Max Advances</em> 100000, <em>Offset</em> 0, <em>Method</em> <strong>Method 1</strong>.</li>
+<li><em>Category</em> Starters, <em>Pokemon</em> your starter. Filters: nature and IVs you want, <em>Shiny</em> <strong>Any</strong>.</li>
+<li><strong>Generate</strong>, pick a result and copy its <strong>PID</strong>. Don't be too strict: more than three perfect IVs leaves few
+   choices.</li>
+</ol>
+<h2 id="ids">2. Find IDs that make it shiny<a class="headerlink" href="#ids" title="Link to this section">#</a></h2>
+<p><strong>Gen 3 → IDs</strong>, tab <strong>RS</strong>:</p>
+<ol>
+<li>Tick <strong>Dead Battery</strong> (seed 5A0).</li>
+<li><em>Initial Advances</em> <strong>5000</strong>, <em>Max Advances</em> 10000. Going through the intro takes at least about 5,000 advances.</li>
+<li>In the filter, choose <strong>PID</strong> and paste the PID. <strong>Generate.</strong></li>
+<li>Every row is an advance where leaving the intro gives a TID/SID that makes your starter shiny. Pick one and note
+   its advance, TID and SID.</li>
+</ol>
+<h2 id="tid">3. Get the TID<a class="headerlink" href="#tid" title="Link to this section">#</a></h2>
+<p>PokeTimerPlus: <strong>GB / GBA</strong>, RNG <strong>RSE Static</strong>, <strong>Played on</strong> your console, <em>Pre-timer</em> 5000, <em>Target frame</em> = the
+advance from step 2, <em>Calibration</em> 0.</p>
+<ol>
+<li><strong>Start</strong>, and soft reset (A+B+Start+Select) on the pre-timer's last beep.</li>
+<li>Go through the intro (gender, name) and stop on the <strong>last text box</strong> before the game starts.</li>
+<li>Press A on the last beep, then check your <strong>Trainer Card</strong>.</li>
+</ol>
+<p>Wrong TID? In <strong>Gen 3 → IDs</strong> (RS, Dead Battery), set the filter to <strong>TID</strong>, type the TID you got and <strong>Generate</strong>.
+The advance it shows is the one you hit: type it in <em>Frame hit</em>, <strong>Update</strong>, reset the game and try again.</p>
+<h2 id="starter">4. The shiny starter<a class="headerlink" href="#starter" title="Link to this section">#</a></h2>
+<p>Make a profile in <strong>Profile Manager</strong> (Gen 3): <em>Version</em> Ruby or Sapphire, <strong>Dead Battery</strong> ticked, your new TID and
+SID. In the Static Generator, set <em>Shiny</em> to Star/Square and <strong>Generate</strong>: your chosen advance shows up, often with
+other shinies nearby.</p>
+<ol>
+<li>Play to Birch's bag and <strong>save</strong> in front of it.</li>
+<li>PokeTimerPlus: <em>Target frame</em> = the starter's advance, <em>Calibration</em> 0 (a new kind of encounter has a new delay).</li>
+<li><strong>Start</strong>, reset on the pre-timer's last beep, skip the intro, choose your starter and wait on <strong>YES</strong>.</li>
+<li>Press A on the last beep, then read the starter's stats and nature in battle.</li>
+</ol>
+<h2 id="adjust">5. Which advance did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<p>Static Generator: <em>Initial Advances</em> = target − 1000, <em>Max Advances</em> 2000, <em>Shiny</em> Any, <strong>IV Calculator</strong> with level 5
+and the stats, <strong>Generate</strong>. Level 5 stats match several advances: take the one close to your target (the next match
+is usually minutes away, and the gender helps). <em>Frame hit</em>, <strong>Update</strong>, try again.</p>
+<p>Once you have the shiny, these IDs are yours for every Ruby or Sapphire guide.</p>
+
+<p class="pagemeta">Covers the method of the <a href="https://retailrng.com/rs/beginner/trainer-id-starter-manip/">retailrng.com guide</a>, rewritten for PokeFinderPlus and PokeTimerPlus. Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

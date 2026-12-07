@@ -1,0 +1,46 @@
+---
+description: Pokémon Emerald RNG reference - the final button press for every static encounter, the earliest Sweet Scent user, and easy Explosion and Self-Destruct users for Battle Records.
+toc: true
+checked: 2026-12-06
+---
+
+## Final press of each static encounter {#final-press}
+
+The press that generates the Pokémon. "Text" means you wait on that text box and press A on the last beep; "no text"
+means you wait in the Start menu, close it with B a little before the end, and press A (or Up) on the last beep.
+
+| Pokémon | Final press |
+|---|---|
+| Treecko, Torchic, Mudkip | A on **YES** to "Do you choose this Pokémon?" |
+| Lileep, Anorith | A on the box announcing which fossil Pokémon it was |
+| Castform | A on the scientist's box offering you the Pokémon |
+| Wynaut (egg) | A on the box handing you the Egg at Lavaridge |
+| Beldum | A on **YES** to "Take the Poké Ball?" |
+| Chikorita, Cyndaquil, Totodile | A on **YES** to the question naming the Pokémon |
+| Kecleon (Routes 119, 120) | A on "The startled Pokémon attacked!" |
+| Sudowoodo (Battle Frontier) | A on "The weird tree attacked!" |
+| Voltorb (New Mauville), Electrode (Aqua Hideout) | No text: A facing it |
+| Regirock, Regice, Registeel | No text: A facing it |
+| Latias, Latios (Southern Island) | No text: A facing it |
+| Rayquaza, Deoxys, Mew, Lugia | No text: A facing it |
+| Kyogre, Groudon, Ho-Oh | No text: **Up**, one step away from the tile that starts it |
+| Roaming Latios / Latias | A on the colour you choose on the TV |
+
+Compiled by ZSpica for retailrng.com.
+
+## Earliest Sweet Scent user {#sweet-scent}
+
+**Oddish** on Route 110, which you can reach after delivering the Devon Goods to Captain Stern. A wild Oddish there
+already knows Sweet Scent.
+
+## Explosion and Self-Destruct users {#explosion}
+
+For ending Battle Tower battles quickly when you make a [Battle Record](/pokeguideplus/emerald/safari-zone/#record).
+
+| Pokémon | Learns it at |
+|---|---|
+| Koffing / Weezing | Level 17 |
+| Baltoy / Claydol | Level 19 |
+| Geodude / Graveler | Level 21 |
+| Voltorb / Electrode | Level 27 |
+| Regirock / Regice / Registeel | Move Reminder |

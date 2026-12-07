@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timers and calibration · PokeGuidePlus</title>
+<meta name="description" content="How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Timers and calibration · PokeGuidePlus">
+<meta property="og:description" content="How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Timers and calibration", "description": "How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.", "url": "https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Timers and calibration", "item": "https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/"}]}</script>
+</head>
+<body class="guide-page kind-general">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <span aria-current="page">Timers and calibration</span></nav>
+<h1>Timers and calibration</h1>
+<p class="lead">Set up PokeTimerPlus, read a miss, and correct your timer.</p>
+
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#pick">Pick the right timer</a></li>
+<li><a href="#fields">The fields</a></li>
+<li><a href="#attempt">One attempt</a></li>
+<li><a href="#correct">Correcting the timer</a></li>
+<li><a href="#beeps">Beeps</a></li>
+</ul>
+</div>
+</nav>
+<p>Every guide on this site uses <a href="/poketimerplus/">PokeTimerPlus</a> to time the final press. This page covers what is the
+same in every game; each guide tells you which timer to pick and what to type.</p>
+<h2 id="pick">Pick the right timer<a class="headerlink" href="#pick" title="Link to this section">#</a></h2>
+<ol>
+<li>Open the tab of the console the <strong>game</strong> is made for: <strong>GB / GBA</strong> for Gen 3, <strong>DS</strong> for Gen 4 and 5.</li>
+<li>Choose the <strong>RNG</strong> for your manipulation (for example <em>RSE Static</em>, <em>FRLG Wild</em>, <em>DPPt Static</em>, <em>BW / B2W2</em>).
+   Each RNG keeps its own calibration, because each kind of encounter has its own delay.</li>
+<li>Under <strong>Played on</strong>, choose what you actually play on. A GBA game runs slightly slower on a DS or DS Lite (slot 2)
+   than on a GBA, and a wrong choice makes long timers drift.</li>
+</ol>
+<h2 id="fields">The fields<a class="headerlink" href="#fields" title="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>RNG</th>
+<th>What you type</th>
+<th>Calibration fields</th>
+<th>After a miss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSE Static, RSE Wild, RSE Fishing</td>
+<td><em>Pre-timer</em> (ms), <em>Target frame</em> (the advance)</td>
+<td><em>Calibration</em> (ms)</td>
+<td><em>Frame hit</em></td>
+</tr>
+<tr>
+<td>FRLG Static, FRLG Wild</td>
+<td><em>Seed time</em> (ms) and <em>Target advance</em>, both from PokeFinderPlus</td>
+<td><em>Calibration</em> (ms) for the seed, <em>Calibration (advances)</em> for the advance</td>
+<td><em>Hit</em> for each</td>
+</tr>
+<tr>
+<td>DPPt / HGSS Static and Wild</td>
+<td><em>Target delay</em>, <em>Target second</em></td>
+<td><em>Calibrated delay</em>, <em>Calibrated second</em></td>
+<td><em>Delay hit</em></td>
+</tr>
+<tr>
+<td>BW / B2W2</td>
+<td><em>Mode</em>, <em>Target delay</em>, <em>Target second</em>, <em>Target advances</em></td>
+<td><em>Calibration (all Gen 5)</em>, <em>Entralink calibration</em>, <em>Frame calibration</em></td>
+<td><em>Delay hit</em>, <em>Second hit</em>, <em>Advances hit</em></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>pre-timer</strong> is a short countdown before the real one (5,000 ms is common). It gives you time to put your hands
+on the console: you reset the game on its last beep, and the countdown to your target starts at that moment.</p>
+<h2 id="attempt">One attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
+<ol>
+<li>Type the target, check the calibration, and press <strong>Start</strong> (or Space).</li>
+<li>Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep).</li>
+<li>Get into position (a text box, a menu, facing the Pokémon) and wait.</li>
+<li>Press on the <strong>last beep</strong> of the countdown. The beeps before it are there to give you the rhythm.</li>
+</ol>
+<h2 id="correct">Correcting the timer<a class="headerlink" href="#correct" title="Link to this section">#</a></h2>
+<ol>
+<li>Find which advance (or delay, or seed) you actually hit, with PokeFinderPlus. Each guide shows how.</li>
+<li>Type it in the <em>hit</em> field and press <strong>Update</strong>. PokeTimerPlus moves the calibration by the difference.</li>
+<li>Try again with the new calibration.</li>
+</ol>
+<p>When you land within one advance of the target, stop adjusting: one advance is about 17 ms, inside anyone's
+reaction spread. If you keep landing one early, then one late, around the target, adjust anyway: breaking the pattern
+often helps.</p>
+<p><strong>Save to profile</strong> keeps the calibration of that RNG for next time, so your next target of the same kind starts
+close.</p>
+<h2 id="beeps">Beeps<a class="headerlink" href="#beeps" title="Link to this section">#</a></h2>
+<p>In <strong>Settings</strong>: the number of beeps per target, the interval between them, the sound, the output device and an
+optional screen flash. Use the same settings for every attempt: changing the rhythm changes where you press.</p>
+
+<p class="pagemeta">Written for PokeTimerPlus 0.2.0. Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>
