@@ -1,0 +1,43 @@
+---
+description: "One attempt at the shiny GS Ball Celebi in Crystal VC, press by press, timed from the Virtual Console reset with PokeTimerPlus."
+toc: true
+written_for: PokeTimerPlus 0.2.0
+checked: 2026-12-07
+---
+
+Each attempt starts from the Virtual Console's **Reset** and ends when Celebi's battle starts. PokeTimerPlus beeps
+five times, once per row of the phases table.
+
+## 1. Start the attempt {#start}
+
+1. In the game, open the **Pokégear** and watch the clock.
+2. Set the window's **In-Game Time** to the next minute: the minute you'll reset in. The Next box and PokeTimerPlus
+   follow it.
+3. When the Pokégear minute changes, count the **Reset (s)** seconds from the Next box.
+4. On that second, open the HOME menu → **Reset** and confirm. **Start PokeTimerPlus on the confirm.**
+
+Being a second off is fine. If you miss the minute, set the In-Game Time to the next one and wait again.
+
+## 2. The presses {#presses}
+
+| Beep | Press | How exact |
+|---|---|---|
+| 1 | **CONTINUE** (A) | Easy: it accepts a short window around the beep |
+| 2 | **A on the player info box**, held through the map load | Exact frame. Missing it by one is normal: the window expects it |
+| — | **Hold B** from right after the info box to the end | Start within about a second of releasing A |
+| — | Text boxes 1 to 5 | Free: tap A, mash if you like, but **stop once the 5th box closes** |
+| 3 | A on the **6th prompt** | Exact frame |
+| 4 | **YES** | Exact frame |
+| 5 | The **final A** | Exact frame |
+
+Press on the beep, not after it: calibration absorbs your own lag as long as it's the same every time. See
+[Timers and calibration](/pokeguideplus/timers-and-calibration/#beeps) for the beep settings.
+
+## 3. Read Celebi {#read}
+
+Catch Celebi and open its **summary**: level 30. Type its six stats (HP, Attack, Defense, Sp. Atk, Sp. Def, Speed) in
+the window's **Attempt** box.
+
+Click **Add**. The attempt is saved with the In-Game Time you set, so leave it on the minute you reset in.
+
+Then reset without saving. The next attempt starts from the Pokégear again.

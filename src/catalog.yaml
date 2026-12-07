@@ -62,9 +62,9 @@ gens:
             title: Shiny GS Ball Celebi
             level: advanced
             summary: The shiny Celebi at the Ilex Forest shrine, by timing alone.
-            tools: PokeFinderPlus Gen 2 → Celebi, PokeTimerPlus 3DS → Crystal VC Celebi
-            gap: write for the no-ROM build (gen2-fr-rc packs); the released 4.4.2-plus.2 still asks for a ROM
-            live: false
+            tools: PokeFinderPlus Gen 2 → Celebi (Crystal VC), PokeTimerPlus 3DS → Crystal VC Celebi
+            gap: written 2026-12-07 for the release with built-in tables (branch celebi-release, not released); publish with that release
+            live: true
             pages:
               - {slug: prepare, title: Prepare your save}
               - {slug: setup, title: Setup}

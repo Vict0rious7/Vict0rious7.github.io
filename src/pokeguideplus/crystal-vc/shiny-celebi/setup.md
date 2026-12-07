@@ -1,0 +1,40 @@
+---
+description: "Open PokeFinderPlus's Celebi window, enter your language, roaming beasts and timer, and connect PokeTimerPlus for the Crystal VC Celebi hunt."
+toc: true
+written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2) and PokeTimerPlus 0.2.0
+checked: 2026-12-07
+---
+
+## 1. Open both apps {#open}
+
+1. Open **PokeTimerPlus**. You don't need to pick anything: PokeFinderPlus switches it to **3DS → Crystal VC Celebi**
+   and fills in the phases.
+2. Open **PokeFinderPlus** → **Gen 2** → **Celebi (Crystal VC)**.
+
+## 2. RNG Info {#rng-info}
+
+| Field | What to enter |
+|---|---|
+| Language | Your game's language |
+| Roaming | The beasts still roaming: *Raikou and Entei*, *Entei*, *Raikou* or *None* |
+| Timer (ms) | Leave **1516** the first time. On a later night, start from your last hunt's *Timer* |
+
+These three lock once the night has an attempt. **New** starts a new night (the last one stays saved on your computer).
+
+The window remembers the night: close it and reopen it, and your attempts are still there.
+
+## 3. The Next box {#next}
+
+The **Next** box is the next attempt:
+
+| Field | Meaning |
+|---|---|
+| In-Game Time | The Pokégear minute you'll reset in. You set it before each attempt |
+| Step | *Calibration*, *Plan 1* or *Plan 2* for an attempt; *Wait*, *Re-save*, *Recalibrate*, *Night Over* otherwise |
+| Reset (s) | When to confirm the VC reset: this many seconds after the Pokégear minute changes |
+| Timer (ms) | The calibration PokeTimerPlus uses for this attempt |
+
+Below it, the five **phases** of the attempt: which press, its phase length and the frame it lands on.
+
+PokeFinderPlus sends the phases and timer to PokeTimerPlus every time they change. If that fails (PokeTimerPlus closed,
+or a timer running), **Send** sends again and says why it couldn't; the details are also copied to the clipboard.

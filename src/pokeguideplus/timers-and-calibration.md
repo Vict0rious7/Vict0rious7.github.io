@@ -16,6 +16,9 @@ same in every game; each guide tells you which timer to pick and what to type.
 3. Under **Played on**, choose what you actually play on. A GBA game runs slightly slower on a DS or DS Lite (slot 2)
    than on a GBA, and a wrong choice makes long timers drift.
 
+Crystal on the 3DS Virtual Console is the exception: PokeFinderPlus's Celebi window sets PokeTimerPlus to
+**3DS → Crystal VC Celebi** and fills in the phases itself ([shiny Celebi guide](/pokeguideplus/crystal-vc/shiny-celebi/setup/)).
+
 ## The fields {#fields}
 
 | RNG | What you type | Calibration fields | After a miss |

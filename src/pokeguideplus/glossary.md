@@ -124,4 +124,5 @@ The game and console as sold. Every guide here is written for retail.
 ### Virtual Console {#vc}
 
 Nintendo's re-releases of Game Boy and Game Boy Color games on the 3DS. The game runs in Nintendo's own emulator on
-the console, so its timing follows that emulator, not a real Game Boy.
+the console, so its timing follows that emulator, not a real Game Boy. The [shiny Celebi guide](/pokeguideplus/crystal-vc/shiny-celebi/) times
+Crystal from the Virtual Console's Reset.
