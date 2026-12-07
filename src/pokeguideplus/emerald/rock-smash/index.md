@@ -39,7 +39,7 @@ the fewer on screen, the steadier your timing. Save there.
 PokeTimerPlus: **GB / GBA**, RNG **RSE Wild** (Rock Smash has its own delay: don't save this calibration over your
 Sweet Scent one), *Pre-timer* 5000, *Target frame* = your advance.
 
-1. **Start**, soft reset on the pre-timer's last beep, load your save.
+1. **Start**, soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load your save.
 2. Smash the rock and go through the text up to **"… used ROCK SMASH!"**.
 3. Press A on the last beep.
 

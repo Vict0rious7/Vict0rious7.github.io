@@ -23,18 +23,29 @@ Crystal on the 3DS Virtual Console is the exception: PokeFinderPlus's Celebi win
 
 | RNG | What you type | Calibration fields | After a miss |
 |---|---|---|---|
-| RSE Static, RSE Wild, RSE Fishing | *Pre-timer* (ms), *Target frame* (the advance) | *Calibration* (ms) | *Frame hit* |
+| RSE Static, RSE Wild, RSE Fishing | *Pre-timer* (ms, [0.2.0 only](#pre-timer)), *Target frame* (the advance) | *Calibration* (ms) | *Frame hit* |
 | FRLG Static, FRLG Wild | *Seed time* (ms) and *Target advance*, both from PokeFinderPlus | *Calibration* (ms) for the seed, *Calibration (advances)* for the advance | *Hit* for each |
 | DPPt / HGSS Static and Wild | *Target delay*, *Target second* | *Calibrated delay*, *Calibrated second* | *Delay hit* |
 | BW / B2W2 | *Mode*, *Target delay*, *Target second*, *Target advances* | *Calibration (all Gen 5)*, *Entralink calibration*, *Frame calibration* | *Delay hit*, *Second hit*, *Advances hit* |
 
+### The pre-timer {#pre-timer}
+
 The **pre-timer** is a short countdown before the real one (5,000 ms is common). It gives you time to put your hands
 on the console: you reset the game on its last beep, and the countdown to your target starts at that moment.
+
+You can also do without it, as the Gen 4 timers already do: hold **Start + Select + B** on the console, then press
+**A** (the reset) and PokeTimerPlus's **Start** (Space) together. Many players find that more consistent.
+
+- **PokeTimerPlus 0.2.0:** the RSE timers have a *Pre-timer* field; the guides use 5,000 ms.
+- **The next PokeTimerPlus release:** the field moves to **Settings → Pre-timer**, **off by default**, and applies to
+  every timer except XY TID. Off: press Start as you reset. On: reset on its last beep. Targets and calibrations count
+  from the reset either way, so yours carry over.
 
 ## One attempt {#attempt}
 
 1. Type the target, check the calibration, and press **Start** (or Space).
-2. Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep).
+2. Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep, or as you press
+   Start without one).
 3. Get into position (a text box, a menu, facing the Pokémon) and wait.
 4. Press on the **last beep** of the countdown. The beeps before it are there to give you the rhythm.
 

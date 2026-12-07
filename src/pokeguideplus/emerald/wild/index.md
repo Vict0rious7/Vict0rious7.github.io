@@ -34,7 +34,7 @@ Save **anywhere** in the area, with the Sweet Scent user in your party.
 
 PokeTimerPlus: **GB / GBA**, RNG **RSE Wild**, *Pre-timer* 5000, *Target frame* = your advance.
 
-1. **Start**, and soft reset on the pre-timer's last beep.
+1. **Start**, and soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep.
 2. Load your save, open the Start menu (it freezes the people around you), go to **Pokémon**, pick the Sweet Scent
    user and point at **Sweet Scent**.
 3. Press A on the last beep.

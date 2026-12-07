@@ -30,7 +30,7 @@ the record and your Sweet Scent, and for a slightly late record.
 1. Bring up to 3 Pokémon with Explosion or Self-Destruct: they end the battle fast.
 2. **Save in front of the Battle Tower clerk** (Level 50 or Open Level).
 3. PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Target frame* 160,770, *Pre-timer* 5000.
-4. **Start**, soft reset on the pre-timer's last beep, talk to the clerk and go through the text until the opponent has
+4. **Start**, soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, talk to the clerk and go through the text until the opponent has
    spoken, **without starting the battle**. Then wait (do something else: it's a long one).
 5. Press A to **start the battle on the last beep**. From here time no longer matters.
 6. Finish the battle (win or lose; if you win, **Retire**). Say **YES** when the clerk offers to record it, then save.

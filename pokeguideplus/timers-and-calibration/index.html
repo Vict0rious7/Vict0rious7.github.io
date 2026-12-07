@@ -60,7 +60,7 @@ same in every game; each guide tells you which timer to pick and what to type.</
 <tbody>
 <tr>
 <td>RSE Static, RSE Wild, RSE Fishing</td>
-<td><em>Pre-timer</em> (ms), <em>Target frame</em> (the advance)</td>
+<td><em>Pre-timer</em> (ms, <a href="#pre-timer">0.2.0 only</a>), <em>Target frame</em> (the advance)</td>
 <td><em>Calibration</em> (ms)</td>
 <td><em>Frame hit</em></td>
 </tr>
@@ -84,12 +84,22 @@ same in every game; each guide tells you which timer to pick and what to type.</
 </tr>
 </tbody>
 </table>
+<h3 id="pre-timer">The pre-timer<a class="headerlink" href="#pre-timer" title="Link to this section">#</a></h3>
 <p>The <strong>pre-timer</strong> is a short countdown before the real one (5,000 ms is common). It gives you time to put your hands
 on the console: you reset the game on its last beep, and the countdown to your target starts at that moment.</p>
+<p>You can also do without it, as the Gen 4 timers already do: hold <strong>Start + Select + B</strong> on the console, then press
+<strong>A</strong> (the reset) and PokeTimerPlus's <strong>Start</strong> (Space) together. Many players find that more consistent.</p>
+<ul>
+<li><strong>PokeTimerPlus 0.2.0:</strong> the RSE timers have a <em>Pre-timer</em> field; the guides use 5,000 ms.</li>
+<li><strong>The next PokeTimerPlus release:</strong> the field moves to <strong>Settings → Pre-timer</strong>, <strong>off by default</strong>, and applies to
+  every timer except XY TID. Off: press Start as you reset. On: reset on its last beep. Targets and calibrations count
+  from the reset either way, so yours carry over.</li>
+</ul>
 <h2 id="attempt">One attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
 <ol>
 <li>Type the target, check the calibration, and press <strong>Start</strong> (or Space).</li>
-<li>Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep).</li>
+<li>Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep, or as you press
+   Start without one).</li>
 <li>Get into position (a text box, a menu, facing the Pokémon) and wait.</li>
 <li>Press on the <strong>last beep</strong> of the countdown. The beeps before it are there to give you the rhythm.</li>
 </ol>

@@ -37,7 +37,7 @@ you go, you're doing it right. Rocks, boulders, Cut trees and visible items also
 
 Save outside the Safari Zone entrance. PokeTimerPlus: **RSE Wild**, *Target frame* = your advance.
 
-1. **Start**, reset on the pre-timer's last beep, go in.
+1. **Start**, reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, go in.
 2. Right after entering, open the Start menu and use a **Repel** (so the last step into the grass doesn't start an
    encounter), then walk your path with map refreshes.
 3. At the spot, wait in the party menu on **Sweet Scent** and press A on the last beep.

@@ -16,7 +16,7 @@ Graveler in Victory Road B1F. The method is the [Emerald one](/pokeguideplus/eme
    it has an ability that changes slots. **Generate.**
 2. Smash **every rock but one**, including off screen (rocks, boulders, Cut trees and visible items turn at random and
    move the RNG), stand next to the last one and save.
-3. PokeTimerPlus **RSE Wild** (don't save over your Sweet Scent calibration): reset on the pre-timer, smash the rock,
+3. PokeTimerPlus **RSE Wild** (don't save over your Sweet Scent calibration): reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer), smash the rock,
    wait on **"… used ROCK SMASH!"**, press A on the last beep.
 4. Most advances give nothing: shift the *Target frame* a little at a time until **any** Pokémon appears, catch it,
    and find its advance (Wild Generator, *All wild methods*, [**IV Calculator**](/pokeguideplus/iv-calculator/)). *Frame hit*, **Update**, back to

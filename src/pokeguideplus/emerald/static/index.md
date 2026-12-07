@@ -41,7 +41,7 @@ Which press starts each encounter is in the [Emerald reference](/pokeguideplus/e
 PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Pre-timer* 5000, *Target frame* = your advance, *Calibration* 0 for
 the first try.
 
-1. **Start**, and soft reset on the pre-timer's last beep.
+1. **Start**, and soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep.
 2. Load your save and get ready:
     - **With text** (gifts, "The startled Pokémon attacked!"): talk and stop on the **last text box**.
     - **Without text** (most legendaries): open the **Start menu**. It freezes the people around you, who would

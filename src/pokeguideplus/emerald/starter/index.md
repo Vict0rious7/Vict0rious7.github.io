@@ -24,7 +24,7 @@ of candidates.
 1. Start a new game and stop on the naming screen.
 2. In PokeTimerPlus, open **GB / GBA**, RNG **RSE Static**, set **Played on**, *Pre-timer* 5000, *Target frame*
    **950**, *Calibration* 0.
-3. Press **Start**. On the pre-timer's last beep, confirm your name.
+3. Press **Start**. On the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, confirm your name.
 4. Go through the intro and stop on the **last text box before the truck**. Press A on the last beep.
 5. In the truck, open your Trainer Card and note your **TID**.
 

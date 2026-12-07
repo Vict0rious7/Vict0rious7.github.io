@@ -27,7 +27,7 @@ you have no save yet, start one, change the option, save, then start the real ne
 1. Start a new game and go as far as the naming screen. Type your name but don't confirm it yet.
 2. In PokeTimerPlus, open **GB / GBA**, RNG **RSE Static** (a plain advance timer), set **Played on**,
    *Pre-timer* 5000, *Target frame* **901**, *Calibration* 0.
-3. Press **Start**. On the pre-timer's last beep, confirm your name.
+3. Press **Start**. On the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, confirm your name.
 4. Go through the text until **"Your very own POKéMON legend is about to unfold!"** and press A on the last beep.
 5. In your room, open your Trainer Card and note your **TID**.
 

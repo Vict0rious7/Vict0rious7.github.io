@@ -35,7 +35,7 @@ The final press of each encounter is in the [reference](/pokeguideplus/rs/refere
 
 PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Pre-timer* 5000, *Target frame* = your advance.
 
-1. **Start**, soft reset on the pre-timer's last beep, load your save.
+1. **Start**, soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load your save.
 2. With text: stop on the last text box. Without text: wait in the Start menu (it freezes the people around you),
    close it with B a couple of beeps before the end.
 3. Press A on the last beep.

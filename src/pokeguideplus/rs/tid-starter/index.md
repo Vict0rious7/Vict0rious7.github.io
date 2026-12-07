@@ -36,7 +36,7 @@ matter yet).
 PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, **Played on** your console, *Pre-timer* 5000, *Target frame* = the
 advance from step 2, *Calibration* 0.
 
-1. **Start**, and soft reset (A+B+Start+Select) on the pre-timer's last beep.
+1. **Start**, and soft reset (A+B+Start+Select) on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep.
 2. Go through the intro (gender, name) and stop on the **last text box** before the game starts.
 3. Press A on the last beep, then check your **Trainer Card**.
 

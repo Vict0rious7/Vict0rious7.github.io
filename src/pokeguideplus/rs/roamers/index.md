@@ -29,7 +29,7 @@ shows the bugged IVs for these roamers.
 Save **in front of the TV** in your house. PokeTimerPlus: **RSE Static**, *Pre-timer* 5000, *Target frame* = your
 advance.
 
-1. **Start**, reset on the pre-timer's last beep, load the save and talk to the TV up to the colour question.
+1. **Start**, reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load the save and talk to the TV up to the colour question.
 2. Press A on your answer on the last beep.
 
 ## 3. Find the roamer {#find}

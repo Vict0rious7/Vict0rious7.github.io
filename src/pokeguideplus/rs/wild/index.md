@@ -26,7 +26,7 @@ Grass, caves, surfing and diving, triggered with **Sweet Scent**. The earliest u
 Save anywhere in the area with the Sweet Scent user in the party. PokeTimerPlus: **RSE Wild**, *Pre-timer* 5000,
 *Target frame* = your advance.
 
-1. **Start**, reset on the pre-timer's last beep, load your save.
+1. **Start**, reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load your save.
 2. Start menu → Pokémon → your Sweet Scent user → point at **Sweet Scent**.
 3. Press A on the last beep.
 
