@@ -2,11 +2,16 @@
 
 Home page for Vict0rious7's Pokémon tools: https://vict0rious7.github.io/
 
-Plain HTML, served by GitHub Pages from `main`. After adding a page, list it in `sitemap.xml`.
+Plain HTML, served by GitHub Pages from `main`: pushing to `main` publishes the site.
+
+- Home page `index.html`: one card per project (PokeFinderPlus, PokeTimerPlus, PokeGuidePlus, the availability checker, the NDS Mystery Gift server). The availability checker lives in its own repository (`/Pokemon-availability-checker/`).
+- The plain pages (`index.html`, `pokefinderplus/`, `poketimerplus/`, `nds-mystery-gift/`, `404.html`) share `style.css` and a hand-written header with a Tools / Guides nav: change it in each page.
+- After adding a plain page, list it in `sitemap.xml` (the guide builder rewrites only the `/pokeguideplus/` part).
+- `google16de7f78c52eb6e3.html` verifies the site in Google Search Console: keep it.
 
 ## PokeGuidePlus (`/pokeguideplus/`)
 
-The guides are built from Markdown; never edit `pokeguideplus/**/index.html` by hand.
+Retail RNG guides for PokeFinderPlus and PokeTimerPlus, live at https://vict0rious7.github.io/pokeguideplus/. The guides are built from Markdown; never edit `pokeguideplus/**/index.html` by hand.
 
 - Sources: `src/pokeguideplus/<section>/<guide>/index.md` (+ `<page>.md` for multi-page guides), front matter in YAML.
 - `src/catalog.yaml`: every guide, live or not, by generation and game. Only `live: true` guides are built; a game page is built once it has one.
