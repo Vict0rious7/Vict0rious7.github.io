@@ -72,13 +72,13 @@ gens:
               - {slug: calibrate, title: Calibrate}
               - {slug: hunt, title: Hunt}
               - {slug: troubleshooting, title: When it goes wrong}
-          - slug: tid-sid
-            title: Trainer ID and Secret ID
+          - slug: tid
+            title: Trainer ID
             level: intermediate
-            summary: Choose your IDs on a new save.
-            tools: PokeFinderPlus Gen 2 → IDs
-            gap: one retail hit (so far Azahar only, 2026-11-30)
-            live: false
+            summary: Choose your Trainer ID on a new game, with one or two timed presses.
+            tools: PokeFinderPlus Gen 2 → IDs, PokeTimerPlus 3DS → Custom
+            gap: written 2026-12-07 for the IDs window on PFP master (next release, like the Celebi window). Victor RNG'd his own Gen 2 TID (said 2026-12-07; which tools not recorded)
+            live: true
 
   - id: gen3
     title: Generation 3

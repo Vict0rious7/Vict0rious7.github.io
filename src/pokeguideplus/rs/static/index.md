@@ -1,6 +1,6 @@
 ---
 description: Shiny legendaries, gifts and overworld Pokémon in Pokémon Ruby and Sapphire (dry battery) with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A dry battery, your TID and SID in a Ruby/Sapphire profile, a free party slot, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true

@@ -1,6 +1,6 @@
 ---
 description: Hit a Gen 4 RNG target in Diamond, Pearl, Platinum, HeartGold or SoulSilver without changing the console clock, by picking a seed you can still reach today with PokeFinderPlus's Seed to Time.
-status: method-proven
+status: established
 facts:
   You need: A target search done in PokeFinderPlus (Static or Wild), a console clock set to the real time
 toc: true

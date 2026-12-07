@@ -1,6 +1,6 @@
 ---
 description: Choose your Trainer ID and Secret ID in Pokémon Ruby and Sapphire (dry battery, seed 5A0), then get a shiny starter, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Ruby or Sapphire with a dry battery, a new game
 toc: true

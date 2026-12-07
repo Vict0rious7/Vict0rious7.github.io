@@ -1,6 +1,6 @@
 ---
 description: Shiny starter in Pokémon Emerald on a GBA or DS, and your Secret ID with it, using PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A new game of Emerald
   Time: An evening, most of it calibrating

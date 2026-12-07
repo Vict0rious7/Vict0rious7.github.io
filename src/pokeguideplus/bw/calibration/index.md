@@ -1,6 +1,6 @@
 ---
 description: Calibrate your cartridge and DS for Gen 5 RNG manipulation (VCount, Timer0, GxStat, VFrame) with the save needle, Unova Link needle or IVs, using PokeFinderPlus's Profile Calibrator and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Black, White, Black 2 or White 2 with any save, the console you'll play on and its MAC address
   Time: An evening (20 to 40 short attempts)

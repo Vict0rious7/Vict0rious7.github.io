@@ -1,6 +1,6 @@
 ---
 description: Which Trainer Shiny Value (TSV) to choose in Diamond, Pearl, Platinum, HeartGold and SoulSilver so Cute Charm encounters come out shiny, and which natures each TSV gives.
-status: method-proven
+status: established
 facts:
   You need: IDs you choose on a new game ([ID guide](/pokeguideplus/dppt/tid-starter/)), a Pokémon with Cute Charm
 toc: true

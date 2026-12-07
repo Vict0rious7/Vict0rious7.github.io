@@ -1,6 +1,6 @@
 ---
 description: A static Pokémon in FireRed and LeafGreen with a chosen nature, five or six perfect IVs and Hidden Power, using every initial-seed option (held buttons included), with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: The [static guide](/pokeguideplus/frlg/static/) done once, a free party slot, Game Corner coins or the Celadon Eevee for practice, Rare Candies for low-level targets
 toc: true

@@ -1,6 +1,6 @@
 ---
 description: Shiny legendaries, gifts and overworld Pokémon in Pokémon Emerald by RNG manipulation on a GBA or DS, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID ([starter guide](/pokeguideplus/emerald/starter/)), a free party slot, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true
@@ -32,7 +32,7 @@ Save **right in front** of the Pokémon (or the person who gives it), with a fre
 | Kyogre, Groudon, Ho-Oh | One step before the tile that starts the encounter: you press **Up**, not A |
 | Lileep, Anorith | After giving the fossil, leave the building, come back and save in front of the scientist: the Pokémon is made when you receive it |
 | Castform | It's given right after the Weather Institute battle; it only comes later if your party **and** PC are full |
-| Roaming Latios / Latias | In front of the TV, before choosing the colour: the roamer is generated there. Emerald fixed the roamer IV bug of the other Gen 3 games |
+| Roaming Latios / Latias | In your **bedroom**, before going downstairs: the TV cutscene starts as you leave and can't be paused until you choose the colour, which generates the roamer. Emerald fixed the roamer IV bug of the other Gen 3 games |
 
 Which press starts each encounter is in the [Emerald reference](/pokeguideplus/emerald/reference/#final-press).
 

@@ -1,6 +1,6 @@
 ---
 description: Shiny wild Pokémon in Pokémon Emerald (grass, caves, surfing, diving) with Sweet Scent, PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, a Pokémon that knows Sweet Scent, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true

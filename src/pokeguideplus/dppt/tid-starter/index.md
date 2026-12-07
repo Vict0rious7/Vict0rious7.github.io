@@ -1,6 +1,6 @@
 ---
 description: Choose your Trainer ID and Secret ID on a new game of Pokémon Diamond, Pearl or Platinum, then get a shiny starter, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A new game of Diamond, Pearl or Platinum, a DS, DS Lite, DSi, 3DS or 2DS
   Time: An evening for the IDs, another for the starter

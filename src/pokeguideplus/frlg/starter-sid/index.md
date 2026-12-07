@@ -1,6 +1,6 @@
 ---
 description: Shiny starter in Pokémon FireRed and LeafGreen on a GBA or DS, and your Secret ID with it, using PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A new game of FireRed or LeafGreen, with text speed set to Fast before you start it
   Time: An evening or two, most of it calibrating

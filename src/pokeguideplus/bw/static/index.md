@@ -1,6 +1,6 @@
 ---
 description: Shiny and perfect-IV legendaries, gifts and fossils in Pokémon Black, White, Black 2 and White 2, by RNG manipulation with Chatot, PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile (with your [TID and SID](/pokeguideplus/bw/tid-sid/) for shinies), a save in front of the Pokémon or the person giving it, two Chatot with a recorded Chatter (for IV targets), a Master Ball (optional)
 toc: true

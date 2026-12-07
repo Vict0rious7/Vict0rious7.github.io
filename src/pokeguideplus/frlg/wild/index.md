@@ -1,6 +1,6 @@
 ---
 description: Shiny wild Pokémon in FireRed and LeafGreen (grass, caves, surfing) with Sweet Scent, PokeFinderPlus's initial seeds and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, a Pokémon that knows Sweet Scent, a free party slot, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true

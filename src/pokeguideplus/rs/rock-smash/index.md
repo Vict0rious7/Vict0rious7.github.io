@@ -1,6 +1,6 @@
 ---
 description: Shiny Nosepass, Geodude and Graveler from Rock Smash rocks in Pokémon Ruby and Sapphire (dry battery), with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A dry battery, your TID and SID, a Pokémon with Rock Smash, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true

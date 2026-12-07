@@ -1,6 +1,6 @@
 ---
 description: Safari Zone RNG manipulation in Pokémon Ruby and Sapphire with map refreshing to stop people from moving the RNG, using PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A dry battery, your TID and SID, the Pokéblock Case, a Sweet Scent user, Repels, Rare Candies (optional)
 toc: true

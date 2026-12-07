@@ -1,6 +1,6 @@
 ---
 description: Shiny legendaries, gifts and Game Corner Pokémon in FireRed and LeafGreen by RNG manipulation on a GBA or DS, with PokeFinderPlus's initial seeds and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID ([starter guide](/pokeguideplus/frlg/starter-sid/)), a free party slot, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true

@@ -1,6 +1,6 @@
 ---
 description: A shiny starter in Pokémon Black 2 and White 2 by RNG manipulation, with PokeFinderPlus and PokeTimerPlus, including how to deal with the two people walking near Bianca.
-status: method-proven
+status: established
 facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile with your [TID and SID](/pokeguideplus/bw/tid-sid/), a save in front of Bianca at the Aspertia City lookout, after her first conversation
   Time: Often a dozen attempts or more

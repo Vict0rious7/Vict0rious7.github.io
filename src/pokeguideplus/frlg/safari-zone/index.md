@@ -1,6 +1,6 @@
 ---
 description: Shiny Chansey, Tauros, Kangaskhan and other Safari Zone Pokémon in FireRed and LeafGreen, walking a fixed route from the entrance, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, a Pokémon that knows Sweet Scent, a free party slot, money for the entry fee, a few Rare Candies (optional)
 toc: true

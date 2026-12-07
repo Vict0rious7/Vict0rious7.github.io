@@ -1,6 +1,6 @@
 ---
 description: A shiny Raikou, Entei or Suicune in FireRed and LeafGreen, calibrated on a Game Corner prize first, with PokeFinderPlus and PokeTimerPlus. Covers the roamer IV bug and the Roar bug.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, the Sapphire from the Sevii Islands (not yet given to Celio), Game Corner coins, a free party slot, a Master Ball, many Max Repels
 toc: true

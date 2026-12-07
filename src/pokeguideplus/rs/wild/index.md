@@ -1,6 +1,6 @@
 ---
 description: Shiny wild Pokémon in Pokémon Ruby and Sapphire (dry battery) with Sweet Scent, PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A dry battery, your TID and SID, a Pokémon with Sweet Scent, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true

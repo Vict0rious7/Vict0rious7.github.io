@@ -1,6 +1,6 @@
 ---
 description: Shiny legendaries, gifts and stationary Pokémon in Diamond, Pearl and Platinum by RNG manipulation, with a Chatot to reach the advance, PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID in a PokeFinderPlus profile, a Chatot that knows Chatter (with a recorded cry), a Master Ball for calibrating (optional), the Coin Flip Pokétch app (optional), Rare Candies (optional)
 toc: true

@@ -1,6 +1,6 @@
 ---
 description: RNG manipulation in Emerald's Safari Zone and other places you can't reset in front of, using a Battle Record to bring the RNG back to a saved point. PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, the Frontier Pass (enter the Battle Frontier once), a Sweet Scent user, up to 3 Pokémon with Explosion or Self-Destruct (optional), Rare Candies (optional)
 toc: true

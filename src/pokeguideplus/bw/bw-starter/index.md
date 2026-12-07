@@ -1,6 +1,6 @@
 ---
 description: A shiny starter in Pokémon Black and White by RNG manipulation, with PokeFinderPlus and PokeTimerPlus. Usually a handful of attempts.
-status: method-proven
+status: established
 facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile with your [TID and SID](/pokeguideplus/bw/tid-sid/), a save in front of the starter gift box in your room
 toc: true

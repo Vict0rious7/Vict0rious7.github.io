@@ -1,6 +1,6 @@
 ---
 description: Shiny Nosepass, Shuckle, Geodude and Graveler from Rock Smash rocks in Pokémon Emerald, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, a Pokémon with Rock Smash, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true

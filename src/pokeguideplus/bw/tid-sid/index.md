@@ -1,6 +1,6 @@
 ---
 description: Choose your Trainer ID and Secret ID on a new save of Pokémon Black, White, Black 2 or White 2, optionally so that a perfect-IV starter or roamer will be shiny, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile, a game you're ready to restart (delete the save with Up + Select + B on the title screen)
   Time: An hour or two

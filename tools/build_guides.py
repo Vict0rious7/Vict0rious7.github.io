@@ -33,6 +33,9 @@ STATUS = {
     "retail-players": ("ok", "Tested on retail consoles by several players with these tools"),
     "retail-author": ("mid", "Tested on a retail console with these tools; not yet by other players"),
     "method-proven": ("low", "Method proven on retail; these exact steps not yet run end to end with these tools"),
+    # A method many players have done on retail (retailrng's guides): no badge (Victor, 2026-12-07: a badge only where
+    # no player has done it yet)
+    "established": None,
 }
 MD_EXT = ["toc", "attr_list", "admonition", "tables", "fenced_code", "sane_lists", "md_in_html"]
 MD_CFG = {"toc": {"permalink": "#", "permalink_title": "Link to this section", "toc_depth": "2"}}
@@ -174,6 +177,9 @@ def facts_box(page, meta, catalog):
             rows.append(("Tools", g["tools"]))
     rows += list((meta.get("facts") or {}).items())
     status = meta.get("status")
+    if status is not None and status not in STATUS:
+        raise SystemExit(f"{page['url']}: unknown status {status!r}")
+    status = status if status and STATUS[status] else None
     if not rows and not status:
         return ""
     out = ['<div class="facts">']

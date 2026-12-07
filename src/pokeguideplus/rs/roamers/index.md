@@ -1,6 +1,6 @@
 ---
 description: Shiny roaming Latios or Latias in Pokémon Ruby and Sapphire (dry battery), with the roamer IV bug explained, using PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A dry battery, your TID and SID, the Elite Four beaten, Max Repels, a lead between level 30 and 39, Poké Balls (Master Ball recommended), a few Rare Candies
 toc: true

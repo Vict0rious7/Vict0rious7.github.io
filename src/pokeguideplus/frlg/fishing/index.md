@@ -1,6 +1,6 @@
 ---
 description: Shiny Pokémon from the Old, Good and Super Rod in FireRed and LeafGreen by RNG manipulation, with PokeFinderPlus's initial seeds and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID, the rod for your target registered to Select, a free party slot, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true
