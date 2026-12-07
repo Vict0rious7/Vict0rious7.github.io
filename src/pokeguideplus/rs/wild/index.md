@@ -33,6 +33,6 @@ Save anywhere in the area with the Sweet Scent user in the party. PokeTimerPlus:
 ## 3. Which advance did you hit? {#adjust}
 
 Catch it, whatever it is. Wild Generator: *Method* **All wild methods**, *Pokémon* = what you caught,
-*Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any, **IV Calculator**, **Generate**.
+*Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/), **Generate**.
 Type the advance in *Frame hit*, **Update**, go again. A hit on Wild 2 or Wild 4 means the same timing would have been
 right on Wild 1 another time: keep the advance, not the method.

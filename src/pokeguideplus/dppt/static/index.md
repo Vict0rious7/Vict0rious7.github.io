@@ -75,7 +75,7 @@ Hard to tell the pitches apart? Count the cries instead: target − 1 cries in t
 
 If you missed, catch it and read its stats, nature and **characteristic**.
 
-1. **IV Calculator** (Searcher or Generator): your game, the species, stats, nature, characteristic. Rare Candies add
+1. [**IV Calculator**](/pokeguideplus/iv-calculator/) (Searcher or Generator): your game, the species, stats, nature, characteristic. Rare Candies add
    rows. PokeFinderPlus uses today's characteristic names: "Often dozes off" is *Takes plenty of siestas*, "Often
    scatters things" is *Nods off a lot*.
 2. Searcher: add the nature, ability and gender, delays around your target, **Search**, sort by **Seed**.

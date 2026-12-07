@@ -52,7 +52,7 @@ were calibrated on the prize.
 ## 4. Which seed and advance did you hit? {#adjust}
 
 In the Generator, with the target's seed and settings: *Category* **Roamers**, your beast, *Seed ±* 5, advances
-20 on each side of the target, **IV Calculator** with level and stats. PokeFinderPlus accounts for the IV bug, but
+20 on each side of the target, [**IV Calculator**](/pokeguideplus/iv-calculator/) with level and stats. PokeFinderPlus accounts for the IV bug, but
 several results often fit.
 
 - If one candidate is on your target seed and a few advances off, trust it and the prize calibration.

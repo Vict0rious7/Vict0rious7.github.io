@@ -63,7 +63,7 @@ PokeFinderPlus: **Gen 5 Tools → Profile Calibrator**.
       the Calibrator. Save again, 8 times in all.
     - **Unova Link needle**: Unova Link → Key System → Send and Receive Keys. Note where the needle starts, cancel,
       start again: 8 needles.
-    - **IVs**: Sweet Scent or Honey, catch the Pokémon, and enter it in the IV Calculator.
+    - **IVs**: Sweet Scent or Honey, catch the Pokémon, and enter it in the [IV Calculator](/pokeguideplus/iv-calculator/).
 6. **Search.** You want exactly **one** result. Several: read a 9th needle and search again. None: check the date,
    time, MAC, version, language and console type, and try again.
 

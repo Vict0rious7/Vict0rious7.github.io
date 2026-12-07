@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IV Calculator · PokeGuidePlus</title>
+<meta name="description" content="Work out a Pokémon&#x27;s IVs from its stats with PokeFinderPlus&#x27;s IV Calculator, using Rare Candies or the Pokémon it defeats (EVs), from Gen 3 to Gen 8.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/iv-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IV Calculator · PokeGuidePlus">
+<meta property="og:description" content="Work out a Pokémon&#x27;s IVs from its stats with PokeFinderPlus&#x27;s IV Calculator, using Rare Candies or the Pokémon it defeats (EVs), from Gen 3 to Gen 8.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/iv-calculator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "IV Calculator", "description": "Work out a Pokémon's IVs from its stats with PokeFinderPlus's IV Calculator, using Rare Candies or the Pokémon it defeats (EVs), from Gen 3 to Gen 8.", "url": "https://vict0rious7.github.io/pokeguideplus/iv-calculator/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-07"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "IV Calculator", "item": "https://vict0rious7.github.io/pokeguideplus/iv-calculator/"}]}</script>
+</head>
+<body class="guide-page kind-general">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <span aria-current="page">IV Calculator</span></nav>
+<h1>IV Calculator</h1>
+<p class="lead">Work out IVs from stats, with Rare Candies or the Pokémon you defeat (EVs), Gen 3 to 8.</p>
+
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#open">Open it</a></li>
+<li><a href="#narrow">Narrow the IVs down</a></li>
+<li><a href="#when">When the stats take the EVs</a></li>
+<li><a href="#invalid">"No IVs fit row …"</a></li>
+</ul>
+</div>
+</nav>
+<p>Most guides end the same way: you catch the Pokémon, read its stats, and work out its <a href="/pokeguideplus/glossary/#ivs">IVs</a>
+to find which seed or advance you hit. PokeFinderPlus does this in its <strong>IV Calculator</strong>. This page covers what is the
+same in every game from Gen 3 to Gen 8; each guide tells you when to use it.</p>
+<h2 id="open">Open it<a class="headerlink" href="#open" title="Link to this section">#</a></h2>
+<p>Click <strong>IV Calculator</strong> in the filters of any Searcher or Generator. When you click <strong>Find IVs</strong>, it fills the IV
+filters for you, along with the nature and the species.</p>
+<ol>
+<li><strong>Game</strong>, <strong>Pokémon</strong> (and its form if it has several), <strong>Nature</strong>.</li>
+<li><strong>Characteristic</strong> (Gen 4 onwards): the line under the stats on the summary screen. It narrows the IVs a lot.</li>
+<li><strong>Hidden Power</strong>, if you know its type.</li>
+<li>One row per stat reading: <strong>Level</strong>, then <strong>HP</strong> to <strong>Speed</strong> as the summary screen shows them.</li>
+<li><strong>Find IVs.</strong> Each stat shows the IVs that fit every row. <strong>Next Level</strong> shows the level at which each stat will
+   narrow further.</li>
+</ol>
+<h2 id="narrow">Narrow the IVs down<a class="headerlink" href="#narrow" title="Link to this section">#</a></h2>
+<p>At low levels one IV point often doesn't change a stat, so a single row leaves ranges like 10–14. Each new row
+narrows them. There are two ways to get one.</p>
+<h3 id="rare-candies">Rare Candies<a class="headerlink" href="#rare-candies" title="Link to this section">#</a></h3>
+<p>Use a Rare Candy, read the new stats, and add a row with the new level. A Rare Candy gives no EVs, so nothing else
+needs to be noted. You need enough Rare Candies to reach the level <strong>Next Level</strong> points to.</p>
+<h3 id="kos">Battling (KOs)<a class="headerlink" href="#kos" title="Link to this section">#</a></h3>
+<p>Each Pokémon your Pokémon defeats gives it a few <strong>EVs</strong> (effort values), which raise its stats. The <strong>KOs</strong> column
+accounts for them, so battling narrows the IVs as well as levelling does.</p>
+<ol>
+<li><strong>Row 1</strong> is the stats when you get the Pokémon (caught, hatched or received). It has no EVs yet, so it has no
+   <strong>KOs</strong> button.</li>
+<li>Battle. Note each species defeated and how many.</li>
+<li>Add a row: the current level (the same one if it didn't level up), the new stats, and in <strong>KOs</strong> the Pokémon
+   defeated since the previous row. A horde counts as 5.</li>
+<li><strong>Find IVs.</strong></li>
+</ol>
+<p>The KOs column follows the games' rules, but it hasn't yet been run end to end on a console.</p>
+<p>At level 20, every 4 EVs in a stat moves it like one more IV point, and a single defeated Pokémon gives 1 to 3 EVs. So
+at low levels a few battles, at the same level, can narrow a stat as much as a Rare Candy. The calculator knows how many
+EVs each species gives.</p>
+<p><strong>What counts as a KO:</strong></p>
+<ul>
+<li>A Pokémon your Pokémon battled, as long as yours was still standing when it fainted. If yours fainted first, it gets
+  nothing from that one.</li>
+<li><strong>Gen 3 to 5:</strong> if your Pokémon holds the <strong>Exp. Share</strong>, every Pokémon its team defeats.</li>
+<li><strong>Gen 6 onwards:</strong> with the <strong>Exp. Share</strong> on, every Pokémon the team defeats, <strong>and every Pokémon you catch</strong>.</li>
+<li>Battles that give no Exp. give no EVs either (Battle Tower and Maison, link battles, Max Raids).</li>
+</ul>
+<p><strong>Keep these out of the way</strong>, because the KOs column doesn't know about them: Macho Brace, the Power items, vitamins
+(HP Up, Protein…), wings or feathers, EV-reducing berries, Super Training, and <strong>Pokérus</strong> (a PKRS mark on the summary
+screen; it doubles the EVs).</p>
+<h2 id="when">When the stats take the EVs<a class="headerlink" href="#when" title="Link to this section">#</a></h2>
+<p>The stats you read must already include every KO you list. When that happens depends on the game:</p>
+<table>
+<thead>
+<tr>
+<th>Games</th>
+<th>The stats change</th>
+<th>So read them</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gen 3 (Ruby, Sapphire, Emerald, FireRed, LeafGreen) and Gen 4 (Diamond, Pearl, Platinum, HeartGold, SoulSilver)</td>
+<td>Only at a level-up (in battle or with a Rare Candy), or when the Pokémon is put in the PC</td>
+<td>Right after a level-up. Defeats after it go in the next row. At the same level, put the Pokémon in the PC and take it back first</td>
+</tr>
+<tr>
+<td>Gen 5 (Black, White, Black 2, White 2)</td>
+<td>At the end of every battle</td>
+<td>On the summary screen after the battle. In Black and White, not in the level-up window during the battle: it misses the Pokémon that caused the level-up</td>
+</tr>
+<tr>
+<td>Gen 6 (X, Y, Omega Ruby, Alpha Sapphire) and Gen 8 (Sword, Shield, Brilliant Diamond, Shining Pearl)</td>
+<td>At the end of every battle</td>
+<td>On the summary screen after the battle</td>
+</tr>
+</tbody>
+</table>
+<h2 id="invalid">"No IVs fit row …"<a class="headerlink" href="#invalid" title="Link to this section">#</a></h2>
+<p>When you have entered KOs and a stat has no IV left, the calculator names the first row that doesn't fit. The usual
+causes are:</p>
+<ul>
+<li>A defeated Pokémon you didn't note (or, from Gen 6, a catch).</li>
+<li>Pokérus, or one of the items above.</li>
+<li>A Pokémon counted that your Pokémon didn't battle, or that it battled after fainting.</li>
+<li>Gen 3 and 4: stats read before they took the EVs (see <a href="#when">the table above</a>).</li>
+<li>A typo in a stat, the level or the nature.</li>
+</ul>
+<p>Fix that row's KOs or stats and click <strong>Find IVs</strong> again.</p>
+
+<p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.2 (KOs column from the next release). Last checked 2026-12-07. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

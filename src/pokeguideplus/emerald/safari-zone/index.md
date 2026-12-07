@@ -51,7 +51,7 @@ PokeTimerPlus: **RSE Wild**, *Pre-timer* 0, *Target frame* **2000** (the gap you
 Catch it and read its stats.
 
 1. Wild Generator: *Method* All wild methods, the species you caught, *Initial Advances* = your record's advance
-   (160,770), *Max Advances* 4000, **IV Calculator**, **Generate**.
+   (160,770), *Max Advances* 4000, [**IV Calculator**](/pokeguideplus/iv-calculator/), **Generate**.
 2. Subtract the record's advance from the result (162,652 − 160,770 = 1,882 if you were early), type that in
    *Frame hit* and **Update**.
 

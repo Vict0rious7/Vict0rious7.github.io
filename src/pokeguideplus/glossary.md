@@ -93,7 +93,7 @@ From Gen 3, a Pokémon is shiny when `TID xor SID xor (PID high half) xor (PID l
 ### IVs {#ivs}
 
 Individual values, 0 to 31 per stat (Gen 3 onwards), fixed when the Pokémon is made. You work them out from its stats,
-which is how a caught Pokémon tells you which seed or advance you hit.
+which is how a caught Pokémon tells you which seed or advance you hit (see [IV Calculator](/pokeguideplus/iv-calculator/)).
 
 ### DVs {#dvs}
 

@@ -40,7 +40,7 @@ PokeTimerPlus: **BW / B2W2**, *Mode* Standard, *Target second* from the result; 
 
 ## 3. Not shiny? Check the seed {#check}
 
-Calculate the starter's IVs: **IV Calculator**, the starter, its nature, **characteristic**, level and stats. Compare
+Calculate the starter's IVs: [**IV Calculator**](/pokeguideplus/iv-calculator/), the starter, its nature, **characteristic**, level and stats. Compare
 the IVs with your target's (not the nature: it changes with the advance, the IVs don't).
 
 - **The IVs don't match**: you missed the seed (most often another Timer0). Just try again.

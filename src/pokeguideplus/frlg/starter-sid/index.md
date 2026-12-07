@@ -85,7 +85,7 @@ PokeTimerPlus: **FRLG Static**, *Seed time* and *Target advance* from the result
 ## 6. Which seed and advance did you hit? {#adjust}
 
 1. Read the starter's nature and stats (Pokémon → Summary).
-2. In the Generator: *Shiny* Any, **IV Calculator** with level 5 and the stats, **Generate**.
+2. In the Generator: *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/) with level 5 and the stats, **Generate**.
 3. Level 5 stats leave many matches. Win the rival battle to reach level 6, add a row to the IV Calculator with the
    new stats and generate again. Don't save. Battle wild Pokémon instead if you lost, without gaining more than 3 EVs
    in any stat, or the calculator gets wrong numbers.

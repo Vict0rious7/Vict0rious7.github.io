@@ -54,7 +54,7 @@ the first try.
 Catch it (or receive it) and read its stats and nature.
 
 1. In the Static Generator: *Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any.
-2. **IV Calculator** in the filters: level and stats. A Rare Candy or two gives another row and narrower IVs; they come
+2. [**IV Calculator**](/pokeguideplus/iv-calculator/) in the filters: level and stats. A Rare Candy or two gives another row and narrower IVs; they come
    back when you reset.
 3. **Generate.** One result is your hit. Several: the closest to your target is almost always the one. None: widen
    the range by 1000 each way.

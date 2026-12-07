@@ -89,7 +89,7 @@ Star/Square instead).
 
 After the first battle (Starly in Diamond and Pearl, your rival in Platinum), open your starter's summary.
 
-1. Static **Searcher** → **IV Calculator**: your game, the species, its stats, nature and **characteristic** (the
+1. Static **Searcher** → [**IV Calculator**](/pokeguideplus/iv-calculator/): your game, the species, its stats, nature and **characteristic** (the
    line under the stats; it narrows the IVs a lot at level 5). PokeFinderPlus uses today's names: "Often dozes off" is
    *Takes plenty of siestas*, "Often scatters things" is *Nods off a lot*.
 2. Back in the Searcher: add the nature, *Min Advance* 0, *Max Advance* 5, delays 100 to 200 around your target,

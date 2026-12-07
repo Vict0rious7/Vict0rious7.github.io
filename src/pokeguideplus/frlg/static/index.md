@@ -57,7 +57,7 @@ PokeTimerPlus: **GB / GBA**, RNG **FRLG Static**, *Seed time* and *Target advanc
 
 Catch it (or receive it) and read its nature and stats.
 
-1. Generator: *Shiny* Any, **IV Calculator** with the level and stats. A Rare Candy or two adds a row and narrows the
+1. Generator: *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/) with the level and stats. A Rare Candy or two adds a row and narrows the
    IVs; they come back when you reset.
 2. **Generate.** The result's *Initial Seed* and *Seed Time* tell you which seed you hit, its advance how far you got.
 3. Type the seed time and the advance in PokeTimerPlus's two *Hit* fields, **Update**, and try again.

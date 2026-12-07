@@ -41,7 +41,7 @@ from the result.
 ## 4. Which seed and advance did you hit? {#adjust}
 
 As in the [wild guide](/pokeguideplus/frlg/wild/#adjust): Generator with *Method* All wild methods, *Encounter* your
-rod, the species you caught, **IV Calculator**. Fishing levels vary inside a slot, so the level narrows less than
+rod, the species you caught, [**IV Calculator**](/pokeguideplus/iv-calculator/). Fishing levels vary inside a slot, so the level narrows less than
 usual: Rare Candies help. Type the seed time and advance in the two *Hit* fields, **Update**.
 
 Use only first-cast catches to calibrate the advance. A catch on a later cast still tells you which **seed** you hit:

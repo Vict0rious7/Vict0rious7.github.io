@@ -56,7 +56,7 @@ other shinies nearby.
 
 ## 5. Which advance did you hit? {#adjust}
 
-Static Generator: *Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any, **IV Calculator** with level 5
+Static Generator: *Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/) with level 5
 and the stats, **Generate**. Level 5 stats match several advances: take the one close to your target (the next match
 is usually minutes away, and the gender helps). *Frame hit*, **Update**, try again.
 

@@ -47,7 +47,7 @@ PokeTimerPlus: **GB / GBA**, RNG **FRLG Wild**, *Seed time* and *Target advance*
 
 Catch it, even if it's the wrong species: its stats tell you where you landed.
 
-1. Generator: *Method* **All wild methods**, *Pokémon* = what you caught, *Shiny* Any, **IV Calculator** with level
+1. Generator: *Method* **All wild methods**, *Pokémon* = what you caught, *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/) with level
    and stats, **Generate**.
 2. Wild Pokémon in these games can come from method 1, 2 or 4: same nature and shininess, different IVs. The
    *Method* column shows which one you got; it is out of your hands.

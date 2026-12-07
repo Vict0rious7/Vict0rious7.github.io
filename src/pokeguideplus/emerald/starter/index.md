@@ -58,7 +58,7 @@ In PokeFinderPlus: **Gen 3 → IDs**, tab **FRLGE**.
 ## 5. Which advance did you hit? {#adjust}
 
 1. In the Static Generator: *Initial Advances* = target − 50, *Max Advances* 100, *Shiny* Any.
-2. Click **IV Calculator** in the filters, enter the level (5) and the stats, and let it fill the IVs and nature.
+2. Click [**IV Calculator**](/pokeguideplus/iv-calculator/) in the filters, enter the level (5) and the stats, and let it fill the IVs and nature.
 3. **Generate.** If nothing matches, widen the range.
 4. Type that advance in PokeTimerPlus's *Frame hit* and press **Update**, then try again.
 

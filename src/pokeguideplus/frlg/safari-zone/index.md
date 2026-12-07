@@ -45,7 +45,7 @@ result → **Calibrate in Generator**. PokeTimerPlus: **FRLG Wild**, *Seed time*
 ## 4. Which seed and advance did you hit? {#adjust}
 
 As in the [wild guide](/pokeguideplus/frlg/wild/#adjust). You can only identify what you catch: try to catch the
-first misses (Safari Balls and bait), and use Rare Candies after the catch to narrow the results.
+first misses (Safari Balls and bait), and use Rare Candies after the catch to [narrow the results](/pokeguideplus/iv-calculator/#narrow).
 
 A miss on the advance here can come from the walk as well as from your press: if it jumps around, check that you
 walk exactly the same route at the same speed.

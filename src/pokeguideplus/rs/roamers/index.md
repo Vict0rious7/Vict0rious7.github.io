@@ -44,6 +44,6 @@ advance.
 
 With only the HP and Attack IVs and the nature to go on, several advances can match. Use Rare Candies until the HP and
 Attack IVs are exact (three are often enough), then: Static Generator, *Initial Advances* = target − 1000,
-*Max Advances* 2000, *Shiny* Any, **IV Calculator**, **Generate**. Take the closest match, *Frame hit*, **Update**.
+*Max Advances* 2000, *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/), **Generate**. Take the closest match, *Frame hit*, **Update**.
 
 If several matches stay close together, aim at the middle of them next time: you will find out which side you are on.

@@ -51,5 +51,5 @@ Most attempts end with an empty rock. You can't calibrate from nothing, so move 
 ## 5. Which advance did you hit? {#adjust}
 
 As in the [wild guide](/pokeguideplus/emerald/wild/#adjust): Wild Generator with *Method* All wild methods, the
-species you caught, *Initial Advances* = target − 1000, *Max Advances* 2000, **IV Calculator**, **Generate**. Put
+species you caught, *Initial Advances* = target − 1000, *Max Advances* 2000, [**IV Calculator**](/pokeguideplus/iv-calculator/), **Generate**. Put
 that advance in *Frame hit* (relative to the target you just used), **Update**, and go back to your real target.

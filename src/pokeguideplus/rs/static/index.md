@@ -42,6 +42,6 @@ PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Pre-timer* 5000, *Target frame
 
 ## 4. Which advance did you hit? {#adjust}
 
-Static Generator: *Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any, **IV Calculator** (level and
+Static Generator: *Initial Advances* = target − 1000, *Max Advances* 2000, *Shiny* Any, [**IV Calculator**](/pokeguideplus/iv-calculator/) (level and
 stats; Rare Candies narrow it down and come back when you reset), **Generate**. Type the closest match in
 *Frame hit*, **Update**, and go again.

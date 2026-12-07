@@ -45,7 +45,7 @@ Catch it, even if it's the wrong species: its stats tell you where you landed.
 
 1. In the Wild Generator: *Method* **All wild methods**, *Pokémon* = what you caught, *Shiny* Any,
    *Initial Advances* = target − 1000, *Max Advances* 2000.
-2. **IV Calculator**: level and stats (Rare Candies narrow it down).
+2. [**IV Calculator**](/pokeguideplus/iv-calculator/): level and stats (Rare Candies narrow it down).
 3. **Generate.** The method column tells you which method you hit; the advance goes into PokeTimerPlus's *Frame hit*.
    **Update** and go again.
 

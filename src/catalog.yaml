@@ -33,6 +33,10 @@ general:
     title: Timers and calibration
     summary: Set up PokeTimerPlus, read a miss, and correct your timer.
     live: true
+  - slug: iv-calculator
+    title: IV Calculator
+    summary: Work out IVs from stats, with Rare Candies or the Pokémon you defeat (EVs), Gen 3 to 8.
+    live: true
   - slug: variable-targets
     title: Variable targets
     summary: Timing a target you only learn once the timer is running (Teachy TV, Jirachi, Paint).
