@@ -3,6 +3,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}
 header{padding-top:28px;font-weight:600}header a{color:var(--fg);text-decoration:none}
+header:not(.site){display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}header nav{display:flex;gap:18px;font-weight:500;font-size:.95rem}header nav a{color:var(--muted)}header nav a:hover{color:var(--fg)}
 h1{font-size:2rem;line-height:1.2;margin:28px 0 8px}h2{font-size:1.25rem;margin:36px 0 8px}
 .lead{font-size:1.15rem;color:var(--muted);margin:0 0 20px}a{color:var(--accent)}
 .hero{display:flex;gap:20px;align-items:center}.hero img{width:96px;height:96px}
