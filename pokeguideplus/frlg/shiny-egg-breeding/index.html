@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shiny egg breeding · FireRed and LeafGreen RNG · PokeGuidePlus</title>
+<meta name="description" content="Breed a shiny egg in FireRed and LeafGreen on a GBA or DS by RNG manipulation, with PokeFinderPlus&#x27;s Gen 3 Eggs window and PokeTimerPlus&#x27;s FRLG Egg timer, in two sessions saved in front of the Day-Care Man.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/frlg/shiny-egg-breeding/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shiny egg breeding · FireRed and LeafGreen RNG · PokeGuidePlus">
+<meta property="og:description" content="Breed a shiny egg in FireRed and LeafGreen on a GBA or DS by RNG manipulation, with PokeFinderPlus&#x27;s Gen 3 Eggs window and PokeTimerPlus&#x27;s FRLG Egg timer, in two sessions saved in front of the Day-Care Man.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/frlg/shiny-egg-breeding/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Shiny egg breeding", "description": "Breed a shiny egg in FireRed and LeafGreen on a GBA or DS by RNG manipulation, with PokeFinderPlus's Gen 3 Eggs window and PokeTimerPlus's FRLG Egg timer, in two sessions saved in front of the Day-Care Man.", "url": "https://vict0rious7.github.io/pokeguideplus/frlg/shiny-egg-breeding/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-09"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "FireRed and LeafGreen", "item": "https://vict0rious7.github.io/pokeguideplus/frlg/"}, {"@type": "ListItem", "position": 4, "name": "Shiny egg breeding", "item": "https://vict0rious7.github.io/pokeguideplus/frlg/shiny-egg-breeding/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/frlg/">FireRed and LeafGreen</a> › <span aria-current="page">Shiny egg breeding</span></nav>
+<h1>Shiny egg breeding</h1>
+<p class="lead">Breed a shiny on a cartridge, one session at a time.</p>
+<div class="facts">
+<dl><dt>Game</dt><dd>FireRed and LeafGreen (GBA)</dd><dt>Level</dt><dd>Advanced</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 3 Eggs, PokeTimerPlus FRLG Egg</dd><dt>You need</dt><dd>Your TID and SID, both parents' exact IVs, access to the Four Island Day-Care, the Super Rod, a free party slot, a Pokémon with Flame Body or Magma Armor (optional, hatches faster)</dd><dt>Time</dt><dd>An evening or two per egg</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#how">How an egg is made</a></li>
+<li><a href="#before">1. Before you start</a></li>
+<li><a href="#setup">2. Set up PokeFinderPlus and PokeTimerPlus</a></li>
+<li><a href="#held">3. Held, and the save</a></li>
+<li><a href="#pickup">4. Pickup</a></li>
+<li><a href="#adjust">5. Which Held and Pickup did you hit?</a></li>
+<li><a href="#problems">When it goes wrong</a></li>
+</ul>
+</div>
+</nav>
+<p>Do the <a href="/pokeguideplus/frlg/static/">static guide</a> first: an egg is two of its attempts, on two boots. You need to be
+able to hit a seed time already.</p>
+<h2 id="how">How an egg is made<a class="headerlink" href="#how" title="Link to this section">#</a></h2>
+<p>Two timed moments make the egg, and each sets half of its PID:</p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>What it is</th>
+<th>What it sets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Held</strong></td>
+<td>The step on which the Day-Care makes the egg</td>
+<td>The PID's lower half: <strong>gender</strong> and <strong>ability</strong></td>
+</tr>
+<tr>
+<td><strong>Pickup</strong></td>
+<td>Taking the egg from the Day-Care Man</td>
+<td>The PID's upper half, and the <strong>IVs</strong> (from the parents' IVs)</td>
+</tr>
+</tbody>
+</table>
+<p>Shininess and nature need both halves. But for almost any Held result, a few Pickup advances still give a shiny. So
+Held doesn't have to be perfect: you save right after it, find out which Held you got, and aim Pickup at a shiny for
+that one. Held is done once; you retry Pickup as many times as you need.</p>
+<p>Two things that don't work in FireRed and LeafGreen: the Everstone doesn't pass the nature down (that starts with
+Emerald), and eggs always hatch in a Poké Ball.</p>
+<h2 id="before">1. Before you start<a class="headerlink" href="#before" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>Exact IVs of both parents.</strong> The egg's IVs come from them. For a parent you RNG'd, its result in PokeFinderPlus
+  gives them; otherwise use the <a href="/pokeguideplus/iv-calculator/">IV Calculator</a> with Rare Candies until each stat has
+  one value. A Ditto with known IVs pairs with every project.</li>
+<li>Leave both parents at the <strong>Four Island</strong> Day-Care, and check what the Day-Care Man says about them (it's the
+  <em>Compatibility</em> in PokeFinderPlus).</li>
+<li>The <strong>Super Rod</strong>: a fished Pokémon tells you which seed you hit (step 3).</li>
+</ul>
+<p>The four in-game trade Pokémon have fixed IVs, so they can be parents without any calculation:</p>
+<table>
+<thead>
+<tr>
+<th>Pokémon</th>
+<th>IVs (HP / Atk / Def / SpA / SpD / Spe)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mr. Mime</td>
+<td>20 / 15 / 17 / 23 / 22 / 24</td>
+</tr>
+<tr>
+<td>Lickitung</td>
+<td>24 / 19 / 21 / 23 / 21 / 15</td>
+</tr>
+<tr>
+<td>Jynx</td>
+<td>18 / 17 / 18 / 25 / 21 / 22</td>
+</tr>
+<tr>
+<td>Farfetch'd</td>
+<td>20 / 25 / 21 / 15 / 20 / 24</td>
+</tr>
+</tbody>
+</table>
+<h2 id="setup">2. Set up PokeFinderPlus and PokeTimerPlus<a class="headerlink" href="#setup" title="Link to this section">#</a></h2>
+<p>PokeFinderPlus: <strong>Gen 3 → Eggs</strong>, tab <strong>RS/FRLG</strong>, with your FireRed/LeafGreen profile.</p>
+<ul>
+<li><strong>Settings:</strong> <em>Parent A</em> and <em>Parent B</em> IVs, <em>Egg Specie</em>, and the <em>Compatibility</em> the Day-Care Man gave.</li>
+<li><strong>Seed (Held / Pickup):</strong> the seeds you'll aim at. Use seeds you can already hit: the Wild or Static Generator
+  shows each seed's <em>Seed Time</em> in its <em>Initial Seed</em> and <em>Seed Time</em> columns (with your FRLG initial seed box set and
+  <em>Seed ±</em>).</li>
+<li><strong>Method:</strong> Normal. When looking up an egg you hatched (step 5), try all four (Normal, Split, Alternate, Mixed):
+  the game picks one at random.</li>
+</ul>
+<p>PokeTimerPlus: <strong>GB / GBA</strong>, RNG <strong>FRLG Egg</strong>. It has two sections, <strong>Held</strong> and <strong>Pickup</strong>, each with a <em>Seed time</em>
+and a <em>Target advance</em>, and their own calibrations:</p>
+<ul>
+<li><em>Calibration</em> (ms): your seed calibration from the static guide, in both.</li>
+<li><em>Calibration (advances)</em>: start with <strong>−18</strong> for Held and <strong>−3</strong> for Pickup. If you keep missing, try −17 or −19,
+  and −2 or −4. Then let the <em>Hit</em> fields correct it.</li>
+</ul>
+<h2 id="held">3. Held, and the save<a class="headerlink" href="#held" title="Link to this section">#</a></h2>
+<ol>
+<li>Deposit both parents and walk <strong>254 steps</strong>, then save. Your next step is the 255th, the one that can make the egg.</li>
+<li>In the Eggs window, pick a <strong>Held</strong> advance: any row, a short wait after loading. PokeTimerPlus <strong>Held</strong>: its seed
+   time and advance.</li>
+<li>Power on, hit the seed at the title screen, load your save, and take that step on the last beep.</li>
+<li>Fish with the <strong>Super Rod</strong> next to the Day-Care and catch the first Pokémon. On Four Island the Super Rod only
+   gives level 15–35 Pokémon, enough to tell the seeds apart; surfing works too but is mostly level 5–15 there.</li>
+<li>Look it up as in the <a href="/pokeguideplus/frlg/wild/#adjust">wild guide</a>: Wild Generator, <em>Encounter</em> Super Rod,
+   <em>Location</em> Four Island, your seed with <em>Seed ±</em>, and a wide advance range (about 3,600 advances a minute since you
+   loaded; double it to be safe). Its <em>Initial Seed</em> is the Held seed you hit.</li>
+<li>Walk up to the Day-Care Man <strong>without talking to him</strong>, and <strong>save in front of him</strong>.</li>
+</ol>
+<p>This save keeps your Held for good. If you hit another seed than planned, that's fine: use the one you hit from now on.</p>
+<h2 id="pickup">4. Pickup<a class="headerlink" href="#pickup" title="Link to this section">#</a></h2>
+<ol>
+<li>In the Eggs window: <em>Seed (Held / Pickup)</em> = the Held seed you hit and a Pickup seed you can hit; <em>Held Advances</em> =
+   your Held target; a Pickup range; filter <strong>Shiny</strong> (and a nature if you want one). Pick a row.</li>
+<li>PokeTimerPlus <strong>Pickup</strong>: its seed time and Pickup advance.</li>
+<li>Power on, hit the seed, load the save, talk to the Day-Care Man, and accept the egg on the last beep.</li>
+<li>Fish and catch a Pokémon again, and look it up: this time <strong>knowing the Pickup seed is a must</strong>, or the egg can't be
+   looked up.</li>
+<li>Hatch the egg <strong>without saving</strong>. A Pokémon with Flame Body or Magma Armor in the party halves the steps.</li>
+</ol>
+<p>If it's shiny, save. If not, go to step 5 and reset: the save is still in front of the Day-Care Man.</p>
+<h2 id="adjust">5. Which Held and Pickup did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<p>Read the hatched Pokémon's nature, gender and stats (a Rare Candy or two narrows its IVs; they come back when you
+reset).</p>
+<ol>
+<li>Eggs window: <em>Seed (Held / Pickup)</em> = the two seeds you confirmed, Held and Pickup ranges a few hundred advances
+   around your targets, the nature and IVs as filters. Try each <em>Method</em>.</li>
+<li>The row that matches gives the <strong>Held</strong> advance you really got (it's in your save for good) and the <strong>Pickup</strong>
+   advance you hit.</li>
+<li>New target: the same search with <em>Held Advances</em> set to that one Held advance, filter <strong>Shiny</strong>, and pick the
+   nearest Pickup row.</li>
+<li>PokeTimerPlus <strong>Pickup</strong>: type the Pickup advance you hit in its <em>Hit</em> field and press <strong>Update</strong>, then do
+   <a href="#pickup">Pickup</a> again.</li>
+</ol>
+<p>Every egg from the same save has the same gender and ability: Held decides them. If one doesn't, the Held you found
+was wrong; look it up again with both eggs.</p>
+<h2 id="problems">When it goes wrong<a class="headerlink" href="#problems" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>No row matches:</strong> check the parents' IVs and the <em>Compatibility</em>, widen both advance ranges, and try every
+  <em>Method</em>.</li>
+<li><strong>Your calibration drifts for no reason:</strong> some places run the RNG twice as fast after you open the menu, save or
+  change area, and it can switch back the same way. Saving and reloading on the spot usually sets it back. This is why
+  you save in front of the Day-Care Man and never cross a door between the timed press and the save.</li>
+<li><strong>He has no egg for you:</strong> the Held step missed the egg. Start again from <a href="#held">Held</a>.</li>
+<li><strong>One save, one shiny.</strong> For another shiny egg, start again from <a href="#held">Held</a> with a new save.</li>
+</ul>
+
+<p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-09. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

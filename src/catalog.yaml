@@ -205,8 +205,8 @@ gens:
             level: "advanced"
             summary: "Breed a shiny on a cartridge, one session at a time."
             tools: "PokeFinderPlus Gen 3 Eggs, PokeTimerPlus FRLG Egg"
-            gap: "ours (Living Dex procedure); strip the private roster and parent data"
-            live: false
+            gap: "written 2026-12-09 from Victor's Living Dex procedure (private roster and parent data left out) and his notes; seed check by Super Rod (Four Island tables checked in PFP's data)"
+            live: true
           - slug: "reference"
             title: "Reference"
             level: "reference"
