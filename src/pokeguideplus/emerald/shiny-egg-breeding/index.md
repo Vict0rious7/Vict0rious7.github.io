@@ -53,21 +53,22 @@ corrected with Spinda below.
    gender). Spinda lives on Route 113. In PokeFinderPlus, *Egg Specie* Spinda.
 2. Right after leaving the second parent, use a **Max Repel** and walk **inside the Day-Care building** until it wears
    off: that's 250 steps. Take **4 more** (254) and save, still inside.
-   When you save, **face a free tile**, and walk that step without holding B: a press in another direction only turns you,
-   a press into a wall counts no step, and running makes the egg 8 frames sooner than walking.
-3. Generate the Held list and pick any row with 0 *Redraws*: its *Advance*. PokeTimerPlus **Held**: that advance.
+   When you save, make sure you are **facing a free tile**.
+3. Generate the Held list and pick any row: its *Advance*. PokeTimerPlus **Held**: that advance. Be ready to open and
+   close the Pokédex as many times as the row's *Redraws* before the step.
 4. Soft reset as in the [static guide](/pokeguideplus/emerald/static/#attempt), skip the intro and the title screen
-   at once, load your save and wait in the game. Take one step inside the building on the last beep.
+   at once and load your save. Open and close the Pokédex as many times as the row's *Redraws*, then take one step
+   inside the building on the last beep.
 5. Take the egg from the Day-Care Man (no timing) and hatch it.
-6. Compare its spots with the rows around your target: a **Spinda painter** (a web page that draws Spinda's spots
-   from a PID) shows each row's Spinda. The row that matches is the advance you hit.
+6. Find its PID with PokeFinderPlus's **Spinda Painter** (**Gen 3 Tools**): drag the four spots until they match your
+   Spinda, and read the PID. Look for that PID in the Held list: its row is the advance you hit.
 7. Type it in **Held**'s *Frame hit* and press **Update**. Reset and do it again until you hit your target, then keep
    that calibration.
 
 ## 3. The shiny egg {#held}
 
 1. Leave the real parents (taking the Spinda pair back resets the step count). Max Repel, 250 + 4 steps inside the
-   Day-Care building, and save facing a free tile; walk the timed step, as in Spinda's step 2.
+   Day-Care building, and save facing a free tile.
 2. In the Held list, filter **Shiny** (and a nature, gender or ability) and pick a row. PokeTimerPlus **Held**: its
    advance.
 3. Soft reset, skip the intro and the title screen at once, and load. Open and close the Pokédex as many times as the row's *Redraws* (before the last beep), then

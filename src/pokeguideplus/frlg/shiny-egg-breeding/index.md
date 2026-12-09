@@ -70,8 +70,7 @@ and a *Target advance*, and their own calibrations:
 1. Deposit both parents, use a **Max Repel** at once, and walk **inside the Day-Care building** until it wears off:
    that's 250 steps. Take **4 more** (254), then save, still inside. Your next step is the 255th since you left the
    second parent, the one that can make the egg (and then every 256 steps after).
-   When you save, **face a free tile**, and walk that step without holding B: a press in another direction only turns you,
-   a press into a wall counts no step, and running makes the egg 8 frames sooner than walking.
+   When you save, make sure you are **facing a free tile**.
 2. In the Eggs window, pick a **Held** advance: any row, a short wait after loading. PokeTimerPlus **Held**: its seed
    time and advance.
 3. Power on, hit the seed at the title screen, load your save, and take that step (inside the building) on the last

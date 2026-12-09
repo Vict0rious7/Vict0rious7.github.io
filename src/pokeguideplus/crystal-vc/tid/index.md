@@ -45,7 +45,7 @@ Pick the easiest plan whose time you're willing to wait. A Hold A or Window plan
 
 ## 2. Set up PokeTimerPlus {#timer}
 
-1. **3DS** tab. **Played on**: *Custom frame rate*, **59.8312** fps (the Virtual Console's Game Boy Color rate).
+1. **3DS** tab. **Played on**: **3DS game (native)**.
 2. RNG: **Custom**. Set the phases, unit **Advances**:
 
 | Plan | Phase 1 | Phase 2 |
