@@ -37,6 +37,8 @@ The two timed presses of an egg (Route 117 Day-Care). From the game's code (pret
 | Held | The **255th step** after you leave the second parent, then every 256 steps (an egg only comes if the Day-Care's roll succeeds on that step) | the whole PID: shininess, nature, gender and ability |
 | Pickup | A on **"Take good care of it."**: after **YES** and "received the EGG", not on YES | the IVs |
 
+How to use them: [Shiny egg breeding](/pokeguideplus/emerald/shiny-egg-breeding/).
+
 ## Earliest Sweet Scent user {#sweet-scent}
 
 **Oddish** on Route 110, which you can reach after delivering the Devon Goods to Captain Stern. A wild Oddish there
