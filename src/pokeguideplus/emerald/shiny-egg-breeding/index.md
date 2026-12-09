@@ -32,7 +32,9 @@ eggs, then keep that calibration for every egg after it, of any species.
 PokeFinderPlus: **Gen 3 → Eggs**, tab **Emerald**, with your Emerald profile.
 
 - **Held Advances:** a range you can wait for (a minute is about 3,600). Leave **Calibration** at 18 and **Redraws** at
-  0 to 5.
+  0 to 5. A **redraw** is opening and closing the Pokédex once after loading the save (START → POKéDEX → A, then
+  B). Each one moves Held by 3 frames, so more redraws give more rows to pick from: a row's *Redraws* column says how
+  many to do before the step.
 - **Settings:** the *Egg Specie*, the *Compatibility* the Day-Care Man gave, and each parent's held item (for the
   Everstone).
 - **Method:** Normal.
@@ -47,7 +49,7 @@ corrected with Spinda below.
    gender). Spinda lives on Route 113. In PokeFinderPlus, *Egg Specie* Spinda.
 2. Right after leaving the second parent, use a **Max Repel** and walk **inside the Day-Care building** until it wears
    off: that's 250 steps. Take **4 more** (254) and save, still inside.
-3. Generate the Held list and pick any row: its *Advance*. PokeTimerPlus **Held**: that advance.
+3. Generate the Held list and pick any row with 0 *Redraws*: its *Advance*. PokeTimerPlus **Held**: that advance.
 4. Soft reset as in the [static guide](/pokeguideplus/emerald/static/#attempt), load your save, and take one step
    inside the building on the last beep.
 5. Take the egg from the Day-Care Man (no timing) and hatch it.
@@ -62,7 +64,8 @@ corrected with Spinda below.
    Day-Care building, and save.
 2. In the Held list, filter **Shiny** (and a nature, gender or ability) and pick a row. PokeTimerPlus **Held**: its
    advance.
-3. Soft reset, load, and take the step on the last beep.
+3. Soft reset and load. Open and close the Pokédex as many times as the row's *Redraws* (before the last beep), then
+   take the step on the last beep.
 
 What's next depends on the IVs:
 
@@ -86,8 +89,8 @@ Only once your save in front of the Day-Care Man has a shiny egg waiting.
 
 ## When it goes wrong {#problems}
 
-- **No Spinda row matches:** widen *Held Advances* and *Redraws*, check the *Compatibility*, and do exactly the same
-  things between loading the save and the step every time.
+- **No Spinda row matches:** widen *Held Advances* and *Redraws*, check the *Compatibility*, and count your Pokédex openings
+  between loading the save and the step: each one is a redraw. Don't open other menus there.
 - **He has no egg for you:** the step missed the egg (the Day-Care's roll failed). Reset and try again.
 - **The shiny row came out not shiny, with Held calibrated:** your step was a frame or two off. Do the step the same
   way every time, and check the calibration with a Spinda egg again if it keeps
