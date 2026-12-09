@@ -1,3 +1,5 @@
 # Every PokeGuidePlus URL an app links to ("Guide ↗" buttons, help text, error messages).
 # Old app builds keep these links forever: never remove a line, only add. The build fails if one stops resolving.
 # Format: /pokeguideplus/<path>/#<anchor>   # app, window
+# An app's own plain page (/pokegiftplus/) is checked too.
+/pokegiftplus/   # PokeGiftPlus, Guide ↗ in the header of every tab and the first-launch screen

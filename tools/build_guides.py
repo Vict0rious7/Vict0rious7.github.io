@@ -326,9 +326,13 @@ def check(built):
         if not line or line.startswith("#"):
             continue
         target, _, frag = line.partition("#")
-        if target not in built:
+        doc = built.get(target)
+        static = ROOT / target.strip("/") / "index.html"
+        if doc is None and target.endswith("/") and static.is_file():
+            doc = static.read_text(encoding="utf-8")  # a plain page (an app's own page, e.g. /pokegiftplus/)
+        if doc is None:
             errors.append(f"app-links: missing page {line}")
-        elif frag and frag not in ids_in(built[target]):
+        elif frag and frag not in ids_in(doc):
             errors.append(f"app-links: missing anchor {line}")
     return errors
 
