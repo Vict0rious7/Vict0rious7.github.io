@@ -3,3 +3,10 @@
 # Format: /pokeguideplus/<path>/#<anchor>   # app, window
 # An app's own plain page (/pokegiftplus/) is checked too.
 /pokegiftplus/   # PokeGiftPlus, Guide ↗ in the header of every tab and the first-launch screen
+/pokeguideplus/timers-and-calibration/   # PokeTimerPlus, Guide ↗ in the header (Custom timers)
+/pokeguideplus/timers-and-calibration/#fields   # PokeTimerPlus, Guide ↗ in the header (RSE, FRLG, DPPt, HGSS, BW timers)
+/pokeguideplus/timers-and-calibration/#pre-timer   # PokeTimerPlus, Settings, Guide ↗ beside Pre-timer
+/pokeguideplus/emerald/shiny-egg-breeding/   # PokeTimerPlus, Guide ↗ in the header (Emerald Egg)
+/pokeguideplus/rs/shiny-egg-breeding/   # PokeTimerPlus, Guide ↗ in the header (RS Egg)
+/pokeguideplus/frlg/shiny-egg-breeding/   # PokeTimerPlus, Guide ↗ in the header (FRLG Egg)
+/pokeguideplus/crystal-vc/shiny-celebi/   # PokeTimerPlus, Guide ↗ in the header (Crystal VC Celebi)
