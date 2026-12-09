@@ -1,6 +1,6 @@
 ---
 description: "Shiny GS Ball Celebi in Pokémon Crystal on the 3DS Virtual Console, on a retail console by timing alone, with PokeFinderPlus's Celebi window and PokeTimerPlus. What you need and how a night goes."
-status: method-proven
+status: established
 facts:
   You need: Crystal on the 3DS Virtual Console with the GS Ball, a computer next to the 3DS, about four in-game hours one night
   Languages: French and German tables today; Italian, Spanish and English to follow. Not Japanese
@@ -36,7 +36,8 @@ You don't need to understand any of it: after every attempt the **Next** box say
 - Pokémon Crystal on the 3DS Virtual Console, with the **GS Ball** given back by Kurt ([Prepare your save](prepare/)).
 - [PokeFinderPlus](/pokefinderplus/) and [PokeTimerPlus](/poketimerplus/) on a computer next to the 3DS, with
   sound.
-- A few Poké Balls in the bag. You never save, so they come back with every reset.
+- A **Master Ball** is highly recommended: you'll catch Celebi a dozen times or more. You never save, so it comes back
+  with every reset.
 - One night of in-game time, **00:00 to 03:59** on the Pokégear. Every attempt is made inside that window.
 
 ## A night, in short {#night}
@@ -45,7 +46,8 @@ You don't need to understand any of it: after every attempt the **Next** box say
 2. [Setup](setup/): open the Celebi window, tell it your language and the roaming beasts, connect PokeTimerPlus.
 3. [The presses](presses/): one attempt is five beeps, from the VC reset to Celebi's cry.
 4. [Calibrate](calibrate/): attempts until the window says *Calibrated*.
-5. [Hunt](hunt/): attempts on the plan it gives you, until the shiny.
+5. [Hunt](hunt/): attempts on the plan it gives you, until the shiny. No shiny by 04:00? Save again and start over
+   another night.
 
 [When it goes wrong](troubleshooting/) lists the usual mistakes and what each message means.
 
@@ -53,8 +55,8 @@ You don't need to understand any of it: after every attempt the **Next** box say
 
 In simulations of the tool (not yet other players' nights), **94 to 98 %** of players got the shiny within one
 night, depending on how precise their presses were. Half of them needed **11 to 19 attempts** or fewer, calibration
-included. An attempt takes a minute or two. Players who are often a frame late on the same press do worse: if the
+included. An attempt takes two or three minutes. Players who are often a frame late on the same press do worse: if the
 window keeps asking you to calibrate again, see [Steady late presses](troubleshooting/#late).
 
-The method gave a shiny Celebi on a French retail 3DS by timing alone (2026-11-30). This version of the window has not
-yet been run end to end on a console: if you try it, tell us how it went, shiny or not.
+The method and the window gave a shiny Celebi on a French retail 3DS by timing alone. If you try it, tell us how it
+went, shiny or not.

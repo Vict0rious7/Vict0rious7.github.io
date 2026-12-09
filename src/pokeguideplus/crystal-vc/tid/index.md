@@ -11,7 +11,14 @@ checked: 2026-12-07
 
 In Crystal, the [Trainer ID](/pokeguideplus/glossary/#tid-sid) of a new game depends on two presses only: the press that
 skips the intro, and **NEW GAME**. The clock, your old save and your options change nothing. PokeFinderPlus has a table
-of every ID in every language, so you can choose any of the 65,536. Crystal has no Secret ID.
+of every ID in every language, so you can choose any of the 65,536. Crystal's Secret ID is hidden and plays no part:
+shininess comes from the [DVs](/pokeguideplus/glossary/#dvs).
+
+!!! warning "NEW GAME changes your old save"
+    Choosing **NEW GAME** writes to the save at once, even if you never save the new game. The PC box selected in your
+    old game is **emptied**, all **mail** (held and in the PC mailbox) is deleted, and if you haven't picked up the
+    GS Ball in Goldenrod yet, that event is lost until you enter the Hall of Fame again. To keep your old game, switch
+    its PC to an empty box first (changing box saves the game) and take off any mail.
 
 !!! note "Which PokeFinderPlus"
     The IDs window comes with the PokeFinderPlus release after 4.4.2-plus.2. Until then it is only in builds of the
@@ -66,7 +73,8 @@ The beeps count down to the end of each phase: press on the last one. See
    quick tap can be missed.
 5. Go through Professor Oak's talk and name yourself. Open the trainer card (**START** → your name) to read the ID.
 
-Don't save until you have the ID you want: reset and try again. Your old game is only lost once you save the new one.
+Don't save until you have the ID you want: reset and try again. Apart from the warning at the top, your old game is
+only overwritten once you save the new one.
 
 ## 4. After a miss {#miss}
 

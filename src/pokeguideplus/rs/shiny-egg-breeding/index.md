@@ -41,9 +41,11 @@ PokeTimerPlus: **GB / GBA**, RNG **RS Egg**. Its **Held** and **Pickup** section
 
 ## 3. Held, and the save {#held}
 
-1. Deposit both parents and walk **254 steps**, then save. Your next step is the 255th, the one that can make the egg.
+1. Deposit both parents, use a **Max Repel** at once, and walk **inside the Day-Care building** until it wears off:
+   that's 250 steps. Take **4 more** (254), then save, still inside. Your next step is the 255th, the one that can make
+   the egg.
 2. PokeTimerPlus **Held**: the Held advance. Soft reset as in the [static guide](/pokeguideplus/rs/static/#attempt),
-   load your save, and take that step on the last beep.
+   load your save, and take that step (inside the building) on the last beep.
 3. Walk up to the Day-Care Man **without talking to him** and **save in front of him**. This save keeps your Held.
 
 ## 4. Pickup {#pickup}

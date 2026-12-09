@@ -5,7 +5,7 @@ written_for: PokeTimerPlus 0.2.0
 checked: 2026-12-07
 ---
 
-Each attempt starts from the Virtual Console's **Reset** and ends when Celebi's battle starts. PokeTimerPlus beeps
+Each attempt starts from the Virtual Console's **Reset** and ends when you've read Celebi's stats on its summary. PokeTimerPlus beeps
 five times, once per row of the phases table.
 
 ## 1. Start the attempt {#start}
@@ -13,8 +13,9 @@ five times, once per row of the phases table.
 1. In the game, open the **Pokégear** and watch the clock.
 2. Set the window's **In-Game Time** to the next minute: the minute you'll reset in. The Next box and PokeTimerPlus
    follow it.
-3. When the Pokégear minute changes, count the **Reset (s)** seconds from the Next box.
-4. On that second, open the HOME menu → **Reset** and confirm. **Start PokeTimerPlus on the confirm.**
+3. When the Pokégear minute changes, start a **stopwatch** (a phone is fine).
+4. When the stopwatch reaches the **Reset (s)** second from the Next box, open the HOME menu → **Reset** and confirm.
+   **Start PokeTimerPlus on the confirm.**
 
 Being a second off is fine. If you miss the minute, set the In-Game Time to the next one and wait again.
 
@@ -23,10 +24,10 @@ Being a second off is fine. If you miss the minute, set the In-Game Time to the 
 | Beep | Press | How exact |
 |---|---|---|
 | 1 | **CONTINUE** (A) | Easy: it accepts a short window around the beep |
-| 2 | **A on the player info box**, held through the map load | Exact frame. Missing it by one is normal: the window expects it |
-| — | **Hold B** from right after the info box to the end | Start within about a second of releasing A |
-| — | Text boxes 1 to 5 | Free: tap A, mash if you like, but **stop once the 5th box closes** |
-| 3 | A on the **6th prompt** | Exact frame |
+| 2 | **A on the player info box**, held through the map load until the shrine's text starts | Exact frame. Missing it by one is normal: the window expects it |
+| — | **Hold B**: press it before you release A, and keep it held to the end | — |
+| — | Text boxes 1 to 5 | Free: tap A, mash if you like, but **stop and wait** at "…GS BALL would fit inside it." (that box in your game's language) |
+| 3 | A on that box, the **6th prompt** | Exact frame |
 | 4 | **YES** | Exact frame |
 | 5 | The **final A** | Exact frame |
 

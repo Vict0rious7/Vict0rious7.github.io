@@ -16,11 +16,11 @@ hands it back, Celebi waits at the shrine in Ilex Forest. Don't start the event 
 
 In **Options**, set:
 
-| Option | Set to |
-|---|---|
-| Text speed | **Fast** |
-| Sound | **Mono** |
-| Frame | **Type 1** |
+| Option | French, Italian, Spanish, English | German |
+|---|---|---|
+| Text speed | **Fast** | **Fast** |
+| Sound | **Mono** | **Mono** |
+| Frame | **Type 1** | **Type 3** |
 
 Other options (battle scene, battle style, menu account, printer) don't matter.
 

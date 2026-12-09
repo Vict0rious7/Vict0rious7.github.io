@@ -17,8 +17,8 @@ and may:
 - **move your timer** a frame or two (the *Timer (ms)* changes);
 - **switch plan**, from Plan 1 to Plan 2 or back.
 
-Both happen on their own: PokeTimerPlus gets the new phases. Keep going until the *Shiny Celebi!* message. Then catch it
-and **save**: that's the only save of the hunt.
+Both happen on their own: PokeTimerPlus gets the new phases. Keep going until you catch a shiny Celebi, then **save**,
+or until the Pokégear's 00:00–03:59 window is over ([Another night](#another-night)).
 
 ## When the Step isn't a plan {#asks}
 
@@ -27,9 +27,11 @@ and **save**: that's the only save of the hunt.
 | Wait | No attempt this minute. Try in the next one |
 | Re-save | Reset, CONTINUE, and **save straight away** without moving. Then click **Re-saved** and carry on |
 | Recalibrate | Your last attempts don't fit the plan. Click **OK**: the next attempts are calibration attempts again |
-| Night Over | It's 04:00 in-game. Stop for tonight |
+| Night Over | It's 04:00 in-game. Save again and stop for tonight ([Another night](#another-night)) |
 
 ## Another night {#another-night}
 
-If the night ends without the shiny, click **New** on a later night, set **Timer (ms)** to your last *Timer*, and start
-again with calibration. The save changes a little every in-game day, so each night calibrates again.
+No shiny by 04:00? **Save the game again**: reset, CONTINUE, and save straight away without moving. On another night,
+click **New**, set **Timer (ms)** to your last *Timer*, and start over from the beginning, calibration included. The
+new save and a fresh calibration give you a new set of plans: in simulations, every player had the shiny within four
+nights.

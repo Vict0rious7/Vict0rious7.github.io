@@ -67,11 +67,13 @@ and a *Target advance*, and their own calibrations:
 
 ## 3. Held, and the save {#held}
 
-1. Deposit both parents and walk **254 steps**, then save. Your next step is the 255th since you left the second
-   parent, the one that can make the egg (and then every 256 steps after).
+1. Deposit both parents, use a **Max Repel** at once, and walk **inside the Day-Care building** until it wears off:
+   that's 250 steps. Take **4 more** (254), then save, still inside. Your next step is the 255th since you left the
+   second parent, the one that can make the egg (and then every 256 steps after).
 2. In the Eggs window, pick a **Held** advance: any row, a short wait after loading. PokeTimerPlus **Held**: its seed
    time and advance.
-3. Power on, hit the seed at the title screen, load your save, and take that step on the last beep.
+3. Power on, hit the seed at the title screen, load your save, and take that step (inside the building) on the last
+   beep.
 4. Fish with the **Super Rod** next to the Day-Care and catch the first Pokémon. On Four Island the Super Rod only
    gives level 15–35 Pokémon, enough to tell the seeds apart; surfing works too but is mostly level 5–15 there.
 5. Look it up as in the [wild guide](/pokeguideplus/frlg/wild/#adjust): Wild Generator, *Encounter* Super Rod,
@@ -116,9 +118,6 @@ was wrong; look it up again with both eggs.
 
 - **No row matches:** check the parents' IVs and the *Compatibility*, widen both advance ranges, and try every
   *Method*.
-- **Your calibration drifts for no reason:** some places run the RNG twice as fast after you open the menu, save or
-  change area, and it can switch back the same way. Saving and reloading on the spot usually sets it back. This is why
-  you save in front of the Day-Care Man and never cross a door between the timed press and the save.
 - **He has no egg for you:** the Held step missed the egg. Start again from [Held](#held).
 - **One save, one shiny.** For another shiny egg, take both parents back and leave them again (the step count starts
   over), then start from [Held](#held).
