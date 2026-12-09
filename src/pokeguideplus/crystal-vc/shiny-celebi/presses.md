@@ -11,8 +11,8 @@ five times, once per row of the phases table.
 ## 1. Start the attempt {#start}
 
 1. In the game, open the **Pokégear** and watch the clock.
-2. Set the window's **In-Game Time** to the next minute: the minute you'll reset in. The Next box and PokeTimerPlus
-   follow it.
+2. Set the window's **In-Game Time** to the next minute: the minute you'll reset in. Check the Next box and press
+   **Send** (with Auto Send ticked, PokeTimerPlus already has it).
 3. When the Pokégear minute changes, start a **stopwatch** (a phone is fine).
 4. When the stopwatch reaches the **Reset (s)** second from the Next box, open the HOME menu → **Reset** and confirm.
    **Start PokeTimerPlus on the confirm.**

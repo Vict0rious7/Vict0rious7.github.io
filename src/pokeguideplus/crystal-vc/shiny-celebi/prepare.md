@@ -37,6 +37,9 @@ she is.
 **Save on a day with no swarm.** If you got a phone call about a Dunsparce or Yanma swarm that in-game day, wait for the
 next day before saving.
 
+**Check the play time** on the CONTINUE screen: if its minutes are **:59**, the hour rolls over during the attempt and
+changes Celebi. Play one more minute and save again. The time of day you save at doesn't matter.
+
 This is your hunting save. **Never save again** during the hunt unless the window asks you to re-save.
 
 ## 5. When to hunt {#when}

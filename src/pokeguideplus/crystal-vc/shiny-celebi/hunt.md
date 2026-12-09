@@ -25,7 +25,7 @@ or until the Pokégear's 00:00–03:59 window is over ([Another night](#another-
 | Step | What to do |
 |---|---|
 | Wait | No attempt this minute. Try in the next one |
-| Re-save | Reset, CONTINUE, and **save straight away** without moving. Then click **Re-saved** and carry on |
+| Re-save | Reset, CONTINUE, and **save straight away** without moving (if the play time shows :59, wait a minute first). Then click **Re-saved** and carry on |
 | Recalibrate | Your last attempts don't fit the plan. Click **OK**: the next attempts are calibration attempts again |
 | Night Over | It's 04:00 in-game. Save again and stop for tonight ([Another night](#another-night)) |
 

@@ -36,5 +36,6 @@ The **Next** box is the next attempt:
 
 Below it, the five **phases** of the attempt: which press, its phase length and the frame it lands on.
 
-PokeFinderPlus sends the phases and timer to PokeTimerPlus every time they change. If that fails (PokeTimerPlus closed,
-or a timer running), **Send** sends again and says why it couldn't; the details are also copied to the clipboard.
+**Send** puts the phases (in frames) and the timer into PokeTimerPlus and brings it to the front. Tick **Auto Send** to have
+them sent whenever they change, without switching windows. If PokeTimerPlus is closed or running a timer, Send says so
+and copies the details to the clipboard.
