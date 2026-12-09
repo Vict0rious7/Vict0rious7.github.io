@@ -10,3 +10,10 @@
 /pokeguideplus/rs/shiny-egg-breeding/   # PokeTimerPlus, Guide ↗ in the header (RS Egg)
 /pokeguideplus/frlg/shiny-egg-breeding/   # PokeTimerPlus, Guide ↗ in the header (FRLG Egg)
 /pokeguideplus/crystal-vc/shiny-celebi/   # PokeTimerPlus, Guide ↗ in the header (Crystal VC Celebi)
+/pokeguideplus/#gen2   # PokeFinderPlus, Guide ↗ in the main window header (Gen 2 tab)
+/pokeguideplus/#gen3   # PokeFinderPlus, Guide ↗ in the main window header (Gen 3 tab) and in Gen 3 Eggs, IDs, Static, Wild
+/pokeguideplus/#gen4   # PokeFinderPlus, Guide ↗ in the main window header (Gen 4 tab) and in Gen 4 IDs, Static
+/pokeguideplus/#gen5   # PokeFinderPlus, Guide ↗ in the main window header (Gen 5 tab) and in Gen 5 IDs, Static
+/pokeguideplus/crystal-vc/shiny-celebi/   # PokeFinderPlus, Guide ↗ in Gen 2 Celebi
+/pokeguideplus/crystal-vc/tid/   # PokeFinderPlus, Guide ↗ in Gen 2 IDs
+/pokeguideplus/bw/calibration/   # PokeFinderPlus, Guide ↗ in Gen 5 Tools → Profile Calibrator
