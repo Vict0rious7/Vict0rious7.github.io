@@ -267,6 +267,13 @@ gens:
             summary: "A static encounter with the best IVs."
             based_on: "/emerald/advanced/perfectstatic/"
             live: false
+          - slug: "shiny-egg-breeding"
+            title: "Shiny egg breeding"
+            level: "advanced"
+            summary: "Calibrate once with Spinda eggs, then breed shinies; Pickup chooses the IVs."
+            tools: "PokeFinderPlus Gen 3 Eggs, PokeTimerPlus Emerald Egg"
+            gap: "written 2026-12-09 from Victor's notes (Spinda calibration, keep it); Held = whole PID (Random2 seeded from vblankCounter2), Pickup = IVs, checked in pokeemerald"
+            live: true
           - slug: "reference"
             title: "Reference"
             level: "reference"
