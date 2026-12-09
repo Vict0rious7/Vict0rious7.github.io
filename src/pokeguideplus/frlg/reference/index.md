@@ -1,5 +1,5 @@
 ---
-description: FireRed and LeafGreen RNG reference - the final button press for every static encounter and gift, and the earliest Sweet Scent users.
+description: FireRed and LeafGreen RNG reference - the final button press for every static encounter and gift, the Day-Care egg presses and the earliest Sweet Scent users.
 toc: true
 checked: 2026-12-06
 ---
@@ -29,6 +29,17 @@ and press A on the last beep.
 | Raikou, Entei, Suicune | A on Celio's "Thanks to you, my dream came true…" ([roamers](/pokeguideplus/frlg/roamers/)) |
 
 Compiled by the retailrng.com team.
+
+## Day-Care eggs {#daycare}
+
+The two timed presses of an egg (Four Island Day-Care). From the game's code (pret decompilation), checked 2026-12-09.
+
+| Moment | Press | What it decides |
+|---|---|---|
+| Held | The **255th step** after you leave the second parent, then every 256 steps (an egg only comes if the Day-Care's roll succeeds on that step) | the PID's lower half: gender and ability |
+| Pickup | A on **"Take good care of it."**: after **YES** and "received the EGG", not on YES | the PID's upper half (with Held: shininess and nature) and the IVs |
+
+How to use them: [Shiny egg breeding](/pokeguideplus/frlg/shiny-egg-breeding/).
 
 ## Earliest Sweet Scent users {#sweet-scent}
 

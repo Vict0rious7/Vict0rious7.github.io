@@ -19,13 +19,14 @@ Two timed moments make the egg, and each sets half of its PID:
 | Moment | What it is | What it sets |
 |---|---|---|
 | **Held** | The step on which the Day-Care makes the egg | The PID's lower half: **gender** and **ability** |
-| **Pickup** | Taking the egg from the Day-Care Man | The PID's upper half, and the **IVs** (from the parents' IVs) |
+| **Pickup** | The A that closes "Take good care of it." after you take the egg | The PID's upper half, and the **IVs** (from the parents' IVs) |
 
 Shininess and nature need both halves. But for almost any Held result, a few Pickup advances still give a shiny. So
 Held doesn't have to be perfect: you save right after it, find out which Held you got, and aim Pickup at a shiny for
 that one. Held is done once; you retry Pickup as many times as you need.
 
-Two things that don't work in FireRed and LeafGreen: the Everstone doesn't pass the nature down (that starts with
+Both presses are also in the [reference](/pokeguideplus/frlg/reference/#daycare). Two things that don't work in FireRed
+and LeafGreen: the Everstone doesn't pass the nature down (that starts with
 Emerald), and eggs always hatch in a Poké Ball.
 
 ## 1. Before you start {#before}
@@ -66,7 +67,8 @@ and a *Target advance*, and their own calibrations:
 
 ## 3. Held, and the save {#held}
 
-1. Deposit both parents and walk **254 steps**, then save. Your next step is the 255th, the one that can make the egg.
+1. Deposit both parents and walk **254 steps**, then save. Your next step is the 255th since you left the second
+   parent, the one that can make the egg (and then every 256 steps after).
 2. In the Eggs window, pick a **Held** advance: any row, a short wait after loading. PokeTimerPlus **Held**: its seed
    time and advance.
 3. Power on, hit the seed at the title screen, load your save, and take that step on the last beep.
@@ -84,7 +86,9 @@ This save keeps your Held for good. If you hit another seed than planned, that's
 1. In the Eggs window: *Seed (Held / Pickup)* = the Held seed you hit and a Pickup seed you can hit; *Held Advances* =
    your Held target; a Pickup range; filter **Shiny** (and a nature if you want one). Pick a row.
 2. PokeTimerPlus **Pickup**: its seed time and Pickup advance.
-3. Power on, hit the seed, load the save, talk to the Day-Care Man, and accept the egg on the last beep.
+3. Power on, hit the seed, load the save and talk to the Day-Care Man. Answer **YES**, press A through "received the
+   EGG", and stop on **"Take good care of it."** Press A on that box on the last beep: the egg is made on that press,
+   not on YES.
 4. Fish and catch a Pokémon again, and look it up: this time **knowing the Pickup seed is a must**, or the egg can't be
    looked up.
 5. Hatch the egg **without saving**. A Pokémon with Flame Body or Magma Armor in the party halves the steps.
@@ -116,4 +120,5 @@ was wrong; look it up again with both eggs.
   change area, and it can switch back the same way. Saving and reloading on the spot usually sets it back. This is why
   you save in front of the Day-Care Man and never cross a door between the timed press and the save.
 - **He has no egg for you:** the Held step missed the egg. Start again from [Held](#held).
-- **One save, one shiny.** For another shiny egg, start again from [Held](#held) with a new save.
+- **One save, one shiny.** For another shiny egg, take both parents back and leave them again (the step count starts
+  over), then start from [Held](#held).

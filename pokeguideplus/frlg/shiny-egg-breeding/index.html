@@ -59,7 +59,7 @@ able to hit a seed time already.</p>
 </tr>
 <tr>
 <td><strong>Pickup</strong></td>
-<td>Taking the egg from the Day-Care Man</td>
+<td>The A that closes "Take good care of it." after you take the egg</td>
 <td>The PID's upper half, and the <strong>IVs</strong> (from the parents' IVs)</td>
 </tr>
 </tbody>
@@ -67,7 +67,8 @@ able to hit a seed time already.</p>
 <p>Shininess and nature need both halves. But for almost any Held result, a few Pickup advances still give a shiny. So
 Held doesn't have to be perfect: you save right after it, find out which Held you got, and aim Pickup at a shiny for
 that one. Held is done once; you retry Pickup as many times as you need.</p>
-<p>Two things that don't work in FireRed and LeafGreen: the Everstone doesn't pass the nature down (that starts with
+<p>Both presses are also in the <a href="/pokeguideplus/frlg/reference/#daycare">reference</a>. Two things that don't work in FireRed
+and LeafGreen: the Everstone doesn't pass the nature down (that starts with
 Emerald), and eggs always hatch in a Poké Ball.</p>
 <h2 id="before">1. Before you start<a class="headerlink" href="#before" title="Link to this section">#</a></h2>
 <ul>
@@ -124,7 +125,8 @@ and a <em>Target advance</em>, and their own calibrations:</p>
 </ul>
 <h2 id="held">3. Held, and the save<a class="headerlink" href="#held" title="Link to this section">#</a></h2>
 <ol>
-<li>Deposit both parents and walk <strong>254 steps</strong>, then save. Your next step is the 255th, the one that can make the egg.</li>
+<li>Deposit both parents and walk <strong>254 steps</strong>, then save. Your next step is the 255th since you left the second
+   parent, the one that can make the egg (and then every 256 steps after).</li>
 <li>In the Eggs window, pick a <strong>Held</strong> advance: any row, a short wait after loading. PokeTimerPlus <strong>Held</strong>: its seed
    time and advance.</li>
 <li>Power on, hit the seed at the title screen, load your save, and take that step on the last beep.</li>
@@ -141,7 +143,9 @@ and a <em>Target advance</em>, and their own calibrations:</p>
 <li>In the Eggs window: <em>Seed (Held / Pickup)</em> = the Held seed you hit and a Pickup seed you can hit; <em>Held Advances</em> =
    your Held target; a Pickup range; filter <strong>Shiny</strong> (and a nature if you want one). Pick a row.</li>
 <li>PokeTimerPlus <strong>Pickup</strong>: its seed time and Pickup advance.</li>
-<li>Power on, hit the seed, load the save, talk to the Day-Care Man, and accept the egg on the last beep.</li>
+<li>Power on, hit the seed, load the save and talk to the Day-Care Man. Answer <strong>YES</strong>, press A through "received the
+   EGG", and stop on <strong>"Take good care of it."</strong> Press A on that box on the last beep: the egg is made on that press,
+   not on YES.</li>
 <li>Fish and catch a Pokémon again, and look it up: this time <strong>knowing the Pickup seed is a must</strong>, or the egg can't be
    looked up.</li>
 <li>Hatch the egg <strong>without saving</strong>. A Pokémon with Flame Body or Magma Armor in the party halves the steps.</li>
@@ -170,7 +174,8 @@ was wrong; look it up again with both eggs.</p>
   change area, and it can switch back the same way. Saving and reloading on the spot usually sets it back. This is why
   you save in front of the Day-Care Man and never cross a door between the timed press and the save.</li>
 <li><strong>He has no egg for you:</strong> the Held step missed the egg. Start again from <a href="#held">Held</a>.</li>
-<li><strong>One save, one shiny.</strong> For another shiny egg, start again from <a href="#held">Held</a> with a new save.</li>
+<li><strong>One save, one shiny.</strong> For another shiny egg, take both parents back and leave them again (the step count starts
+  over), then start from <a href="#held">Held</a>.</li>
 </ul>
 
 <p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-09. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>

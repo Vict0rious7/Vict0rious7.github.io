@@ -135,10 +135,17 @@ gens:
             summary: "Safari Zone encounters and resetting the map's RNG calls."
             based_on: "/rs/intermediate/safarizone/"
             live: true
+          - slug: "shiny-egg-breeding"
+            title: "Shiny egg breeding"
+            level: "advanced"
+            summary: "Breed a shiny on a dry battery: Held once and saved, then Pickup until it's shiny."
+            tools: "PokeFinderPlus Gen 3 Eggs, PokeTimerPlus RS Egg"
+            gap: "written 2026-12-09: FRLG's method on seed 5A0 (Victor's notes); press moments checked in pokeruby"
+            live: true
           - slug: "reference"
             title: "Reference"
             level: "reference"
-            summary: "Final button press of each static encounter, and the earliest Sweet Scent users."
+            summary: "Final button press of each static encounter, the Day-Care egg presses, and the earliest Sweet Scent users."
             based_on: "/rs/extra credit/final-a-press-list/"
             live: true
 
@@ -210,7 +217,7 @@ gens:
           - slug: "reference"
             title: "Reference"
             level: "reference"
-            summary: "Final button press of each static encounter and gift, and the earliest Sweet Scent users."
+            summary: "Final button press of each static encounter and gift, the Day-Care egg presses, and the earliest Sweet Scent users."
             based_on: "/frlg/extra credit/final-a-press-list/"
             live: true
 
@@ -263,7 +270,7 @@ gens:
           - slug: "reference"
             title: "Reference"
             level: "reference"
-            summary: "Final button press of each static encounter, the earliest Sweet Scent user, Explosion users for Battle Records."
+            summary: "Final button press of each static encounter, the Day-Care egg presses, the earliest Sweet Scent user, Explosion users for Battle Records."
             based_on: "/emerald/extra credit/final-a-press-list/"
             live: true
 

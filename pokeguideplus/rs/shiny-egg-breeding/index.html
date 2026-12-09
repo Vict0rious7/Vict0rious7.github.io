@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shiny egg breeding · Ruby and Sapphire RNG · PokeGuidePlus</title>
+<meta name="description" content="Breed a shiny egg in Pokémon Ruby and Sapphire (dry battery) by RNG manipulation, with PokeFinderPlus&#x27;s Gen 3 Eggs window and PokeTimerPlus&#x27;s RS Egg timer, saved in front of the Day-Care Man.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/rs/shiny-egg-breeding/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shiny egg breeding · Ruby and Sapphire RNG · PokeGuidePlus">
+<meta property="og:description" content="Breed a shiny egg in Pokémon Ruby and Sapphire (dry battery) by RNG manipulation, with PokeFinderPlus&#x27;s Gen 3 Eggs window and PokeTimerPlus&#x27;s RS Egg timer, saved in front of the Day-Care Man.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/rs/shiny-egg-breeding/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Shiny egg breeding", "description": "Breed a shiny egg in Pokémon Ruby and Sapphire (dry battery) by RNG manipulation, with PokeFinderPlus's Gen 3 Eggs window and PokeTimerPlus's RS Egg timer, saved in front of the Day-Care Man.", "url": "https://vict0rious7.github.io/pokeguideplus/rs/shiny-egg-breeding/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-09"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 3", "item": "https://vict0rious7.github.io/pokeguideplus/#gen3"}, {"@type": "ListItem", "position": 3, "name": "Ruby and Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/rs/"}, {"@type": "ListItem", "position": 4, "name": "Shiny egg breeding", "item": "https://vict0rious7.github.io/pokeguideplus/rs/shiny-egg-breeding/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen3">Generation 3</a> › <a href="/pokeguideplus/rs/">Ruby and Sapphire</a> › <span aria-current="page">Shiny egg breeding</span></nav>
+<h1>Shiny egg breeding</h1>
+<p class="lead">Breed a shiny on a dry battery: Held once and saved, then Pickup until it&#x27;s shiny.</p>
+<div class="facts">
+<dl><dt>Game</dt><dd>Ruby and Sapphire (GBA)</dd><dt>Level</dt><dd>Advanced</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 3 Eggs, PokeTimerPlus RS Egg</dd><dt>You need</dt><dd>A dry battery, your TID and SID in a Ruby/Sapphire profile, both parents' exact IVs, a free party slot, a Pokémon with Flame Body or Magma Armor (optional, hatches faster)</dd><dt>Time</dt><dd>An evening or two per egg</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#before">1. Before you start</a></li>
+<li><a href="#target">2. Pick the target</a></li>
+<li><a href="#held">3. Held, and the save</a></li>
+<li><a href="#pickup">4. Pickup</a></li>
+<li><a href="#adjust">5. Which Held and Pickup did you hit?</a></li>
+<li><a href="#problems">When it goes wrong</a></li>
+</ul>
+</div>
+</nav>
+<p>Eggs work as in <a href="/pokeguideplus/frlg/shiny-egg-breeding/#how">FireRed and LeafGreen</a>, with one thing easier: on a
+dry battery the seed is always <strong>5A0</strong>, so both presses are only an advance to hit. Do the
+<a href="/pokeguideplus/rs/static/">static guide</a> first.</p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Press</th>
+<th>What it sets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Held</strong></td>
+<td>The 255th step after you leave the second parent</td>
+<td>The PID's lower half: <strong>gender</strong> and <strong>ability</strong></td>
+</tr>
+<tr>
+<td><strong>Pickup</strong></td>
+<td>The A that closes <strong>"Take good care of it."</strong> after you take the egg (not YES)</td>
+<td>The PID's upper half, and the <strong>IVs</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Shininess and nature need both halves. Held is done once and saved; you retry Pickup until the egg is shiny. Eggs
+always hatch in a Poké Ball, and the Everstone doesn't pass the nature down in Ruby and Sapphire.</p>
+<h2 id="before">1. Before you start<a class="headerlink" href="#before" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>Exact IVs of both parents</strong>: from your RNG result, or the <a href="/pokeguideplus/iv-calculator/">IV Calculator</a> with Rare
+  Candies until each stat has one value.</li>
+<li>Leave both parents at the <strong>Route 117</strong> Day-Care and note what the Day-Care Man says about them.</li>
+</ul>
+<h2 id="target">2. Pick the target<a class="headerlink" href="#target" title="Link to this section">#</a></h2>
+<p>PokeFinderPlus: <strong>Gen 3 → Eggs</strong>, tab <strong>RS/FRLG</strong>, with your Ruby/Sapphire profile (Dead Battery ticked: both seeds
+become <strong>5A0</strong>).</p>
+<ol>
+<li><strong>Settings:</strong> <em>Parent A</em> and <em>Parent B</em> IVs, <em>Egg Specie</em>, the <em>Compatibility</em> the Day-Care Man gave.</li>
+<li><em>Held Advances</em> and <em>Pickup Advances</em>: ranges you can wait for (a minute is about 3,600). <em>Method</em> Normal.</li>
+<li>Filter <strong>Shiny</strong> (and a nature or IVs if you want). <strong>Generate</strong>, and pick a row: its Held and Pickup advances.</li>
+</ol>
+<p>PokeTimerPlus: <strong>GB / GBA</strong>, RNG <strong>RS Egg</strong>. Its <strong>Held</strong> and <strong>Pickup</strong> sections each have a <em>Target frame</em>, a
+<em>Calibration</em> and a <em>Frame hit</em>. Start both calibrations from your static one.</p>
+<h2 id="held">3. Held, and the save<a class="headerlink" href="#held" title="Link to this section">#</a></h2>
+<ol>
+<li>Deposit both parents and walk <strong>254 steps</strong>, then save. Your next step is the 255th, the one that can make the egg.</li>
+<li>PokeTimerPlus <strong>Held</strong>: the Held advance. Soft reset as in the <a href="/pokeguideplus/rs/static/#attempt">static guide</a>,
+   load your save, and take that step on the last beep.</li>
+<li>Walk up to the Day-Care Man <strong>without talking to him</strong> and <strong>save in front of him</strong>. This save keeps your Held.</li>
+</ol>
+<h2 id="pickup">4. Pickup<a class="headerlink" href="#pickup" title="Link to this section">#</a></h2>
+<ol>
+<li>PokeTimerPlus <strong>Pickup</strong>: the Pickup advance.</li>
+<li>Soft reset, load the save and talk to the Day-Care Man. Answer <strong>YES</strong>, press A through "received the EGG", and stop
+   on <strong>"Take good care of it."</strong> Press A on that box on the last beep.</li>
+<li>Hatch the egg <strong>without saving</strong>. If it's shiny, save. If not, look it up and reset: the save is still in front of
+   the Day-Care Man.</li>
+</ol>
+<h2 id="adjust">5. Which Held and Pickup did you hit?<a class="headerlink" href="#adjust" title="Link to this section">#</a></h2>
+<ol>
+<li>Read the hatched Pokémon's nature, gender and stats (a Rare Candy or two narrows its IVs; they come back when you
+   reset).</li>
+<li>Eggs window: Held and Pickup ranges a few hundred advances around your targets, the nature and IVs as filters, no
+   shiny filter. Try each <em>Method</em> (Normal, Split, Alternate, Mixed): the game picks one at random.</li>
+<li>The matching row gives the <strong>Held</strong> advance in your save for good, and the <strong>Pickup</strong> advance you hit.</li>
+<li>If that Held isn't your target, search again with <em>Held Advances</em> set to it and <strong>Shiny</strong>, and pick the nearest
+   Pickup row.</li>
+<li>Type the Pickup advance you hit in <strong>Pickup</strong>'s <em>Frame hit</em>, press <strong>Update</strong>, and do <a href="#pickup">Pickup</a> again.</li>
+</ol>
+<p>Every egg from the same save has the same gender and ability. If one doesn't, the Held you found was wrong; look it
+up again with both eggs.</p>
+<h2 id="problems">When it goes wrong<a class="headerlink" href="#problems" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>No row matches:</strong> check the parents' IVs and the <em>Compatibility</em>, widen both ranges, try every <em>Method</em>.</li>
+<li><strong>He has no egg for you:</strong> the Held step missed the egg. Start again from <a href="#held">Held</a>.</li>
+<li><strong>One save, one shiny.</strong> For another shiny egg, take both parents back and leave them again (the step count starts
+  over), then start from <a href="#held">Held</a>.</li>
+</ul>
+<p>Both presses are also in the <a href="/pokeguideplus/rs/reference/#daycare">reference</a>.</p>
+
+<p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0. Last checked 2026-12-09. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>
