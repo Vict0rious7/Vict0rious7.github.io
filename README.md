@@ -4,8 +4,8 @@ Home page for Vict0rious7's Pokémon tools: https://vict0rious7.github.io/
 
 Plain HTML, served by GitHub Pages from `main`: pushing to `main` publishes the site.
 
-- Home page `index.html`: one card per project (PokeFinderPlus, PokeTimerPlus, PokeGuidePlus, the availability checker, the NDS Mystery Gift server). The availability checker lives in its own repository (`/Pokemon-availability-checker/`).
-- The plain pages (`index.html`, `pokefinderplus/`, `poketimerplus/`, `nds-mystery-gift/`, `404.html`) share `style.css` and a hand-written header with a Tools / Guides nav: change it in each page.
+- Home page `index.html`: one card per project (PokeFinderPlus, PokeTimerPlus, PokeGuidePlus, PokeGiftPlus, the availability checker). The availability checker lives in its own repository (`/Pokemon-availability-checker/`).
+- The plain pages (`index.html`, `pokefinderplus/`, `poketimerplus/`, `pokegiftplus/`, `nds-mystery-gift/` (the old v1 server), `404.html`) share `style.css` and a hand-written header with a Tools / Guides nav: change it in each page.
 - After adding a plain page, list it in `sitemap.xml` (the guide builder rewrites only the `/pokeguideplus/` part).
 - `google16de7f78c52eb6e3.html` verifies the site in Google Search Console: keep it.
 

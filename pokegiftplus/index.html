@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PokeGiftPlus: Pokémon Mystery Gift events on a real DS (Gen 4 and Gen 5)</title>
+<meta name="description" content="PokeGiftPlus is a free app that sends a Mystery Gift event to Pokémon Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2 on a real DS over Wi-Fi, from your own computer. Windows, macOS and Linux.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokegiftplus/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PokeGiftPlus: Pokémon Mystery Gift events on a real DS (Gen 4 and Gen 5)">
+<meta property="og:description" content="PokeGiftPlus is a free app that sends a Mystery Gift event to Pokémon Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2 on a real DS over Wi-Fi, from your own computer. Windows, macOS and Linux.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokegiftplus/">
+<meta property="og:image" content="https://vict0rious7.github.io/img/pokegiftplus.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/pokegiftplus.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PokeGiftPlus", "description": "PokeGiftPlus is a free app that sends a Mystery Gift event to Pokémon Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2 on a real DS over Wi-Fi, from your own computer. Windows, macOS and Linux.", "url": "https://vict0rious7.github.io/pokegiftplus/", "applicationCategory": "GameApplication", "operatingSystem": "Windows, macOS, Linux", "image": "https://vict0rious7.github.io/img/pokegiftplus.png", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "codeRepository": "https://github.com/Vict0rious7/PokeGiftPlus", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}}</script>
+</head>
+<body>
+<header><a href="/">Vict0rious7</a><nav aria-label="Site"><a href="/">Tools</a><a href="/pokeguideplus/">Guides</a></nav></header>
+<main>
+<div class="hero"><img src="/img/pokegiftplus.png" alt="PokeGiftPlus logo" width="96" height="96"><div><h1>PokeGiftPlus</h1><p class="lead">Mystery Gift events on a real DS, from your own computer.</p></div></div>
+<p>Nintendo's Wi-Fi servers are gone. PokeGiftPlus plays them on your computer, on your own network, so your DS can receive the Mystery Gift event you choose. One app: no Docker, no Python, no terminal. Work in progress: report bugs in <a href="https://github.com/Vict0rious7/PokeGiftPlus/issues">the issues</a>.</p>
+<div class="btns"><a class="btn primary" href="https://github.com/Vict0rious7/PokeGiftPlus/releases/latest">Download</a><a class="btn" href="https://github.com/Vict0rious7/PokeGiftPlus">Source on GitHub</a></div>
+<h2>What it does</h2>
+<ul>
+<li>Gen 4 and Gen 5: Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2, every language. Tested on a real DS: French Platinum received Regigigas and French Black 2 received Meloetta (8 December 2026).</li>
+<li>Import event files (<code>.myg</code>, <code>.pcd</code>, <code>.wc4</code>, <code>.pgf</code>, <code>.wc5</code>, <code>.bin</code>, or a <code>.zip</code> or folder of them), pick your game, its language and an event, and press <strong>Activate event</strong>. Only that game and language get it.</li>
+<li>The <strong>Live</strong> tab shows each step as your DS goes through it, with ✓ or ✗. When a step fails, it says which one and what to check.</li>
+</ul>
+<h2>What you need</h2>
+<ul>
+<li><strong>A 2.4 GHz access point, open (no password) or WEP.</strong> DS games can't use WPA. It needs no internet: an old router works. Your computer must be on the same network.</li>
+<li><strong>Your Wii's certificate</strong> (<code>WII_NWC_1_CERT.p12</code>), taken from your own Wii: see <a href="https://flewkey.com/blog/2020-07-12-nds-constraint.html">flewkey's write-up</a>. The app asks for it the first time.</li>
+<li><strong>The event files.</strong> The app doesn't ship or download any: get them from <a href="https://github.com/InternalLoss/DLS1-Files">DLS1-Files</a> or the <a href="https://github.com/projectpokemon/EventsGallery">Project Pokémon Events Gallery</a>.</li>
+</ul>
+<p>On the DS, in the game's Nintendo WFC settings, type the address the app shows as Primary and Secondary DNS, then go to Mystery Gift and receive over Wi-Fi. A Black, White, Black 2 or White 2 save that has been online before also needs its Friend Code typed in the app (DS setup tab).</p>
+<h2>Before you start: Gen 5 saves</h2>
+<p>A Black, White, Black 2 or White 2 save registered on another console shows <strong>“user info doesn't match”</strong> before it connects. Updating it is the only way on, and it <strong>erases the Pal Pad</strong>. No server can avoid this: <strong>back up your save first</strong> if your friends list matters.</p>
+<h2>Download</h2>
+<p>Get the latest version on the <a href="https://github.com/Vict0rious7/PokeGiftPlus/releases/latest">Releases page</a>, under Assets.</p>
+<ul>
+<li><strong>Windows 10 / 11:</strong> <code>PokeGiftPlus-windows.zip</code>. Unzip and run <code>PokeGiftPlus.exe</code>. If Windows shows &quot;Windows protected your PC&quot;, click More info → Run anyway. When the firewall asks, allow it on private networks.</li>
+<li><strong>macOS (Intel or Apple Silicon):</strong> <code>PokeGiftPlus-macos.zip</code>. Move the app to Applications and open it. The first time, macOS refuses: open System Settings → Privacy &amp; Security and click Open Anyway. Allow incoming connections if asked.</li>
+<li><strong>Linux (x86-64):</strong> <code>PokeGiftPlus-linux-x86_64.AppImage</code>. Make it executable and run it; the app shows the one command that lets it use the DS's ports.</li>
+</ul>
+<h2>License and credits</h2>
+<p>GPL-3.0. Built on what the AltWFC server, PKHeX, MysteryGiftConvert and the nds-constraint research found; the full credits are in the <a href="https://github.com/Vict0rious7/PokeGiftPlus#readme">README</a>. The <a href="/nds-mystery-gift/">old Docker server (v1)</a> is still documented.</p>
+</main>
+<footer><p>Made by <a href="https://github.com/Vict0rious7">Vict0rious7</a>. Free and open source.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These projects are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>
