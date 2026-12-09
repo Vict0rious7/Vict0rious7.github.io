@@ -49,6 +49,8 @@ corrected with Spinda below.
    gender). Spinda lives on Route 113. In PokeFinderPlus, *Egg Specie* Spinda.
 2. Right after leaving the second parent, use a **Max Repel** and walk **inside the Day-Care building** until it wears
    off: that's 250 steps. Take **4 more** (254) and save, still inside.
+   When you save, **face a free tile**, and walk that step without holding B: a press in another direction only turns you,
+   a press into a wall counts no step, and running makes the egg 8 frames sooner than walking.
 3. Generate the Held list and pick any row with 0 *Redraws*: its *Advance*. PokeTimerPlus **Held**: that advance.
 4. Soft reset as in the [static guide](/pokeguideplus/emerald/static/#attempt), load your save, and take one step
    inside the building on the last beep.
@@ -61,7 +63,7 @@ corrected with Spinda below.
 ## 3. The shiny egg {#held}
 
 1. Leave the real parents (taking the Spinda pair back resets the step count). Max Repel, 250 + 4 steps inside the
-   Day-Care building, and save.
+   Day-Care building, and save facing a free tile; walk the timed step, as in Spinda's step 2.
 2. In the Held list, filter **Shiny** (and a nature, gender or ability) and pick a row. PokeTimerPlus **Held**: its
    advance.
 3. Soft reset and load. Open and close the Pokédex as many times as the row's *Redraws* (before the last beep), then

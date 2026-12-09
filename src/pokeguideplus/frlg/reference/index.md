@@ -39,6 +39,9 @@ The two timed presses of an egg (Four Island Day-Care). From the game's code (pr
 | Held | The **255th step** after you leave the second parent, then every 256 steps (an egg only comes if the Day-Care's roll succeeds on that step) | the PID's lower half: gender and ability |
 | Pickup | A on **"Take good care of it."**: after **YES** and "received the EGG", not on YES | the PID's upper half (with Held: shininess and nature) and the IVs |
 
+The Held step counts when you arrive on the next tile: about 16 frames after the press walking, 8 running. Save
+**facing a free tile**: a press in another direction only turns you, and a press into a wall counts no step.
+
 How to use them: [Shiny egg breeding](/pokeguideplus/frlg/shiny-egg-breeding/).
 
 ## Earliest Sweet Scent users {#sweet-scent}
