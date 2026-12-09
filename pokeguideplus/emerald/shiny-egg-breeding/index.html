@@ -67,12 +67,16 @@ shininess, nature, gender and ability are all set on one step. Pickup only sets 
 <h2 id="how">How it's calibrated<a class="headerlink" href="#how" title="Link to this section">#</a></h2>
 <p>Held's timer can't be checked from the IVs, since Pickup sets them. It is checked with <strong>Spinda</strong>: its spots are drawn
 from its PID, so a hatched Spinda tells you exactly which Held advance you hit. You calibrate Held once with Spinda
-eggs, then keep that calibration for every egg after it, of any species.</p>
+eggs, then keep that calibration for every egg after it, of any species. PokeFinderPlus's <em>Calibration</em> follows your
+save (the roaming Latios or Latias, the day): it's set below.</p>
 <h2 id="setup">1. Set up PokeFinderPlus and PokeTimerPlus<a class="headerlink" href="#setup" title="Link to this section">#</a></h2>
 <p>PokeFinderPlus: <strong>Gen 3 → Eggs</strong>, tab <strong>Emerald</strong>, with your Emerald profile.</p>
 <ul>
-<li><strong>Held Advances:</strong> a range you can wait for (a minute is about 3,600). Leave <strong>Calibration</strong> at 18 and <strong>Redraws</strong> at
-  0 to 5. A <strong>redraw</strong> is opening and closing the Pokédex once after loading the save (START → POKéDEX → A, then
+<li><strong>Held Advances:</strong> a range you can wait for (a minute is about 3,600). <strong>Redraws:</strong> 0 to 5.</li>
+<li><strong>Calibration</strong> (not the default 18): <strong>19</strong>, or <strong>20</strong> while Latios or Latias is roaming (released by the TV after
+  the Elite Four, not yet caught or defeated). Add <strong>1</strong> if you made the save on an earlier day than today, by the
+  game's clock.</li>
+<li>A <strong>redraw</strong> is opening and closing the Pokédex once after loading the save (START → POKéDEX → A, then
   B). Each one moves Held by 3 frames, so more redraws give more rows to pick from: a row's <em>Redraws</em> column says how
   many to do before the step.</li>
 <li><strong>Settings:</strong> the <em>Egg Specie</em>, the <em>Compatibility</em> the Day-Care Man gave, and each parent's held item (for the
@@ -91,8 +95,8 @@ corrected with Spinda below.</p>
    When you save, <strong>face a free tile</strong>, and walk that step without holding B: a press in another direction only turns you,
    a press into a wall counts no step, and running makes the egg 8 frames sooner than walking.</li>
 <li>Generate the Held list and pick any row with 0 <em>Redraws</em>: its <em>Advance</em>. PokeTimerPlus <strong>Held</strong>: that advance.</li>
-<li>Soft reset as in the <a href="/pokeguideplus/emerald/static/#attempt">static guide</a>, load your save, and take one step
-   inside the building on the last beep.</li>
+<li>Soft reset as in the <a href="/pokeguideplus/emerald/static/#attempt">static guide</a>, skip the intro and the title screen
+   at once, load your save and wait in the game. Take one step inside the building on the last beep.</li>
 <li>Take the egg from the Day-Care Man (no timing) and hatch it.</li>
 <li>Compare its spots with the rows around your target: a <strong>Spinda painter</strong> (a web page that draws Spinda's spots
    from a PID) shows each row's Spinda. The row that matches is the advance you hit.</li>
@@ -105,7 +109,7 @@ corrected with Spinda below.</p>
    Day-Care building, and save facing a free tile; walk the timed step, as in Spinda's step 2.</li>
 <li>In the Held list, filter <strong>Shiny</strong> (and a nature, gender or ability) and pick a row. PokeTimerPlus <strong>Held</strong>: its
    advance.</li>
-<li>Soft reset and load. Open and close the Pokédex as many times as the row's <em>Redraws</em> (before the last beep), then
+<li>Soft reset, skip the intro and the title screen at once, and load. Open and close the Pokédex as many times as the row's <em>Redraws</em> (before the last beep), then
    take the step on the last beep.</li>
 </ol>
 <p>What's next depends on the IVs:</p>
@@ -129,8 +133,13 @@ corrected with Spinda below.</p>
 </ol>
 <h2 id="problems">When it goes wrong<a class="headerlink" href="#problems" title="Link to this section">#</a></h2>
 <ul>
-<li><strong>No Spinda row matches:</strong> widen <em>Held Advances</em> and <em>Redraws</em>, check the <em>Compatibility</em>, and count your Pokédex openings
-  between loading the save and the step: each one is a redraw. Don't open other menus there.</li>
+<li><strong>No Spinda row matches:</strong> check <em>Calibration</em> first (19, 20 with Latios or Latias roaming, 1 more for a save from
+  an earlier day), then try 1 more. Widen <em>Held Advances</em> and <em>Redraws</em>, check the <em>Compatibility</em>, and count your
+  Pokédex openings between loading the save and the step: each one is a redraw. Other menu screens (Pokémon, Bag…)
+  count as redraws too, so don't open them.</li>
+<li><strong>Calibration worked before and is now 1 off:</strong> something in the save changed. Latios or Latias was released or
+  caught, the save is from an earlier day, or a berry tree you watered became ripe since you saved (1 per tree). A
+  title screen left up for more than a minute and a half replays the intro, which also adds 1.</li>
 <li><strong>He has no egg for you:</strong> the step missed the egg (the Day-Care's roll failed). Reset and try again.</li>
 <li><strong>The shiny row came out not shiny, with Held calibrated:</strong> your step was a frame or two off. Do the step the same
   way every time, and check the calibration with a Spinda egg again if it keeps

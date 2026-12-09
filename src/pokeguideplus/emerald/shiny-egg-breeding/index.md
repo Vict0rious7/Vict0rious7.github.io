@@ -25,14 +25,18 @@ Both presses are also in the [reference](/pokeguideplus/emerald/reference/#dayca
 
 Held's timer can't be checked from the IVs, since Pickup sets them. It is checked with **Spinda**: its spots are drawn
 from its PID, so a hatched Spinda tells you exactly which Held advance you hit. You calibrate Held once with Spinda
-eggs, then keep that calibration for every egg after it, of any species.
+eggs, then keep that calibration for every egg after it, of any species. PokeFinderPlus's *Calibration* follows your
+save (the roaming Latios or Latias, the day): it's set below.
 
 ## 1. Set up PokeFinderPlus and PokeTimerPlus {#setup}
 
 PokeFinderPlus: **Gen 3 → Eggs**, tab **Emerald**, with your Emerald profile.
 
-- **Held Advances:** a range you can wait for (a minute is about 3,600). Leave **Calibration** at 18 and **Redraws** at
-  0 to 5. A **redraw** is opening and closing the Pokédex once after loading the save (START → POKéDEX → A, then
+- **Held Advances:** a range you can wait for (a minute is about 3,600). **Redraws:** 0 to 5.
+- **Calibration** (not the default 18): **19**, or **20** while Latios or Latias is roaming (released by the TV after
+  the Elite Four, not yet caught or defeated). Add **1** if you made the save on an earlier day than today, by the
+  game's clock.
+- A **redraw** is opening and closing the Pokédex once after loading the save (START → POKéDEX → A, then
   B). Each one moves Held by 3 frames, so more redraws give more rows to pick from: a row's *Redraws* column says how
   many to do before the step.
 - **Settings:** the *Egg Specie*, the *Compatibility* the Day-Care Man gave, and each parent's held item (for the
@@ -52,8 +56,8 @@ corrected with Spinda below.
    When you save, **face a free tile**, and walk that step without holding B: a press in another direction only turns you,
    a press into a wall counts no step, and running makes the egg 8 frames sooner than walking.
 3. Generate the Held list and pick any row with 0 *Redraws*: its *Advance*. PokeTimerPlus **Held**: that advance.
-4. Soft reset as in the [static guide](/pokeguideplus/emerald/static/#attempt), load your save, and take one step
-   inside the building on the last beep.
+4. Soft reset as in the [static guide](/pokeguideplus/emerald/static/#attempt), skip the intro and the title screen
+   at once, load your save and wait in the game. Take one step inside the building on the last beep.
 5. Take the egg from the Day-Care Man (no timing) and hatch it.
 6. Compare its spots with the rows around your target: a **Spinda painter** (a web page that draws Spinda's spots
    from a PID) shows each row's Spinda. The row that matches is the advance you hit.
@@ -66,7 +70,7 @@ corrected with Spinda below.
    Day-Care building, and save facing a free tile; walk the timed step, as in Spinda's step 2.
 2. In the Held list, filter **Shiny** (and a nature, gender or ability) and pick a row. PokeTimerPlus **Held**: its
    advance.
-3. Soft reset and load. Open and close the Pokédex as many times as the row's *Redraws* (before the last beep), then
+3. Soft reset, skip the intro and the title screen at once, and load. Open and close the Pokédex as many times as the row's *Redraws* (before the last beep), then
    take the step on the last beep.
 
 What's next depends on the IVs:
@@ -91,8 +95,13 @@ Only once your save in front of the Day-Care Man has a shiny egg waiting.
 
 ## When it goes wrong {#problems}
 
-- **No Spinda row matches:** widen *Held Advances* and *Redraws*, check the *Compatibility*, and count your Pokédex openings
-  between loading the save and the step: each one is a redraw. Don't open other menus there.
+- **No Spinda row matches:** check *Calibration* first (19, 20 with Latios or Latias roaming, 1 more for a save from
+  an earlier day), then try 1 more. Widen *Held Advances* and *Redraws*, check the *Compatibility*, and count your
+  Pokédex openings between loading the save and the step: each one is a redraw. Other menu screens (Pokémon, Bag…)
+  count as redraws too, so don't open them.
+- **Calibration worked before and is now 1 off:** something in the save changed. Latios or Latias was released or
+  caught, the save is from an earlier day, or a berry tree you watered became ripe since you saved (1 per tree). A
+  title screen left up for more than a minute and a half replays the intro, which also adds 1.
 - **He has no egg for you:** the step missed the egg (the Day-Care's roll failed). Reset and try again.
 - **The shiny row came out not shiny, with Held calibrated:** your step was a frame or two off. Do the step the same
   way every time, and check the calibration with a Spinda egg again if it keeps

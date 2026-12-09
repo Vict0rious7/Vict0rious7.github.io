@@ -40,6 +40,11 @@ The two timed presses of an egg (Route 117 Day-Care). From the game's code (pret
 The Held step counts when you arrive on the next tile: about 16 frames after the press walking, 8 running. Save
 **facing a free tile**: a press in another direction only turns you, and a press into a wall counts no step.
 
+PokeFinderPlus's Emerald egg *Calibration* (checked 2026-12-09 in the code and in an emulator): **19**, **20** while
+Latios or Latias is roaming, **1 more** when the save was made on an earlier day (the lottery number is redrawn on
+each load). 19 is the 12 frames the game counts before its frame counter starts, plus 6 random numbers on the way to
+the step, plus 1. Each redraw adds 3: any menu screen that leaves the map (Pokédex, Pokémon, Bag…) is one.
+
 How to use them: [Shiny egg breeding](/pokeguideplus/emerald/shiny-egg-breeding/).
 
 ## Earliest Sweet Scent user {#sweet-scent}
