@@ -35,8 +35,13 @@ It takes two tools:
 2. Open **PokeTimerPlus** → **3DS** tab → **XY TID**. Under **Protagonist**, pick **Boy** or **Girl**: the one you'll
    choose in the game. The timings differ, so it must match.
 3. Delete your save: on the title screen, hold **Up + B + X** and confirm.
-4. Start a new game and play until the professor talks to you on screen. **Stop there**: don't press A. He blinks every
-   3 to 9 seconds.
+4. Start a new game and play through the professor's speech, past the Pokémon montage, until his face fills the
+   screen on **"We live together with these Pokémon, lending our strength to one another to live and prosper."**: his
+   last line before the boy and girl choice. **Stop there**: don't press A. He blinks every 3 to 9 seconds.
+
+!!! warning "Not on his first lines"
+    Tap the blinks on that close-up only. On the earlier screens other characters blink too (the Pokémon of the montage),
+    for as long as you stay on them, and the ID list goes wrong by as many blinks.
 
 ## 2. Find the seed {#seed}
 
@@ -77,7 +82,7 @@ At each of these moments, press **A on the console and Space on the computer tog
 
 | Next step | In the game |
 |---|---|
-| 1. Professor blinking screen | The A that closes the professor's view. Then choose your character and appearance. |
+| 1. Professor blinking screen | The A on "We live together with these Pokémon…", the close-up where you tapped. Then choose your character and appearance. |
 | 2. "Tell me your name?" | The A on "Would you tell me your name?". Then type your name and put the cursor on the Enter arrow. |
 | 3. Name entered | The A on the Enter arrow |
 | 4. Name right? "Yes" | The A on **Yes** at "Did I get that right?" |
