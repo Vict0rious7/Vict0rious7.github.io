@@ -62,7 +62,8 @@ The beeps count down to the end of each phase: press on the last one. See
 
 ## 3. The attempt {#attempt}
 
-1. Open the HOME menu → **Reset** and confirm. **Start PokeTimerPlus on the confirm.**
+1. **Tap the bottom screen** to open the Virtual Console menu and choose **Reset**. With PokeTimerPlus as the window in
+   front, press **A on the 3DS and Space on the computer together**: A confirms the reset, Space starts the timer.
 2. The first press:
     - **Hold A** plan: hold A at once, and keep holding until the main menu (CONTINUE / NEW GAME) shows.
     - **Window** and **Exact Frame** plans: touch nothing after the reset. On phase 1's last beep, press A and hold it

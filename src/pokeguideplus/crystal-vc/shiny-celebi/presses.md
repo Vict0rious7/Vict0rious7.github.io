@@ -14,8 +14,10 @@ five times, once per row of the phases table.
 2. Set the window's **In-Game Time** to the next minute: the minute you'll reset in. Check the Next box and press
    **Send** (with Auto Send ticked, PokeTimerPlus already has it).
 3. When the Pokégear minute changes, start a **stopwatch** (a phone is fine).
-4. When the stopwatch reaches the **Reset (s)** second from the Next box, open the HOME menu → **Reset** and confirm.
-   **Start PokeTimerPlus on the confirm.**
+4. A few seconds before the **Reset (s)** second from the Next box, **tap the bottom screen** to open the Virtual
+   Console menu and choose **Reset**. Stop at the confirmation. (It's not the HOME menu, and not a button combo.)
+5. Click PokeTimerPlus so it's the window in front. When the stopwatch reaches the **Reset (s)** second, press **A on the
+   3DS and Space on the computer together**: A confirms the reset, Space starts the timer.
 
 Being a second off is fine. If you miss the minute, set the In-Game Time to the next one and wait again.
 
