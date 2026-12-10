@@ -5,8 +5,8 @@ written_for: PokeTimerPlus 0.3.0
 checked: 2026-12-07
 ---
 
-Each attempt starts from the Virtual Console's **Reset** and ends when you've read Celebi's stats on its summary. PokeTimerPlus beeps
-five times, once per row of the phases table.
+Each attempt starts from the Virtual Console's **Reset** and ends when you've read Celebi's stats on its summary. PokeTimerPlus
+counts down to five presses, one per row of the phases table.
 
 ## 1. Start the attempt {#start}
 
@@ -23,7 +23,7 @@ Being a second off is fine. If you miss the minute, set the In-Game Time to the 
 
 ## 2. The presses {#presses}
 
-| Beep | Press | How exact |
+| Countdown | Press | How exact |
 |---|---|---|
 | 1 | **CONTINUE** (A) | Easy: it accepts a short window around the beep |
 | 2 | **A on the player info box**, held through the map load until the shrine's text starts | Exact frame. Missing it by one is normal: the window expects it |
@@ -33,7 +33,10 @@ Being a second off is fine. If you miss the minute, set the In-Game Time to the 
 | 4 | **YES** | Exact frame |
 | 5 | The **final A** | Exact frame |
 
-Press on the beep, not after it: calibration absorbs your own lag as long as it's the same every time. See
+**YES comes about 2 seconds after the 6th prompt**, so set PokeTimerPlus to **4 beeps per target**, or fewer
+([Setup](../setup/#beeps)).
+
+Press on the last beep of each countdown, not after it: calibration absorbs your own lag as long as it's the same every time. See
 [Timers and calibration](/pokeguideplus/timers-and-calibration/#beeps) for the beep settings.
 
 ## 3. Read Celebi {#read}

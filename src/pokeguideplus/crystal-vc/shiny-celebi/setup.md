@@ -39,3 +39,11 @@ Below it, the five **phases** of the attempt: which press, its phase length and 
 **Send** puts the phases (in frames) and the timer into PokeTimerPlus and brings it to the front. Tick **Auto Send** to have
 them sent whenever they change, without switching windows. If PokeTimerPlus is closed or running a timer, Send says so
 and copies the details to the clipboard.
+
+## 4. Fewer beeps {#beeps}
+
+In PokeTimerPlus, open **Settings…** and set **Beeps per target** to **4**. The 6th prompt and YES are only about 2
+seconds apart: with the default 6 beeps, the countdown to YES starts as you press the 6th prompt, and it's hard to tell
+which beep is which. If it still feels rushed, try 3 or 2.
+
+Choose before you calibrate, and keep the same number for the whole night.

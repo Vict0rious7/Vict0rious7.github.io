@@ -44,7 +44,7 @@ You don't need to understand any of it: after every attempt the **Next** box say
 
 1. [Prepare your save](prepare/) once: the options, the spot, the right day.
 2. [Setup](setup/): open the Celebi window, tell it your language and the roaming beasts, connect PokeTimerPlus.
-3. [The presses](presses/): one attempt is five beeps, from the VC reset to Celebi's cry.
+3. [The presses](presses/): one attempt is five timed presses, from the VC reset to Celebi's cry.
 4. [Calibrate](calibrate/): attempts until the window says *Calibrated*.
 5. [Hunt](hunt/): attempts on the plan it gives you, until the shiny. No shiny by 04:00? Save again and start over
    another night.
