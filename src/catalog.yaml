@@ -435,7 +435,7 @@ gens:
             level: "intermediate"
             summary: "Time the new-game blinks."
             tools: "PokeFinderPlus Gen 6 IDs, PokeTimerPlus 3DS → XY TID"
-            gap: "drafted 2026-12-10; Victor hit his Y ID with PFP + PTP on 2026-11-12 with the old (6genTidSearch) timeline; 0.3.0 default (game timeline) not yet run on a console: status method-proven until it is"
+            gap: "hit on retail Y (original 2DS) 2026-12-10 with PTP 0.3.0's timeline: boy, A press -1265 ms, blink offset 20; girl tries agree (Docs/Research/gen6-xy-rng/XY-TID-VIDEO-RESULTS.md)"
             live: true
           - slug: "oras-sid-tsv"
             title: "Find your SID and TSV (ORAS)"

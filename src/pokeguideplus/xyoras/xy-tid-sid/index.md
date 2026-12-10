@@ -1,6 +1,6 @@
 ---
 description: "Choose your Trainer ID and Secret ID on a new game of Pokémon X or Y: tap along with the professor's blinks in PokeFinderPlus, then let PokeTimerPlus time your four presses and the last A."
-status: method-proven
+status: retail-author
 facts:
   You need: X or Y on a 3DS or 2DS, a computer next to it with sound, PokeFinderPlus and PokeTimerPlus
   Time: About 10 minutes per try, plus the wait for the ID you pick
@@ -34,8 +34,10 @@ It takes two tools:
 1. Open **PokeFinderPlus** → **Gen 6** → **IDs**, tab **X/Y**.
 2. Open **PokeTimerPlus** → **3DS** tab → **XY TID**. Under **Protagonist**, pick **Boy** or **Girl**: the one you'll
    choose in the game. The timings differ, so it must match.
-3. Delete your save: on the title screen, hold **Up + B + X** and confirm.
-4. Start a new game and play through the professor's speech, past the Pokémon montage, until his face fills the
+3. Under **Calibration**, start with **A press** −1265 ms and **Blink offset** 20 frames: the values that hit on an
+   original 2DS, for the boy and the girl alike. **Save to profile**.
+4. Delete your save: on the title screen, hold **Up + B + X** and confirm.
+5. Start a new game and play through the professor's speech, past the Pokémon montage, until his face fills the
    screen on **"We live together with these Pokémon, lending our strength to one another to live and prosper."**: his
    last line before the boy and girl choice. **Stop there**: don't press A. He blinks every 3 to 9 seconds.
 
@@ -109,15 +111,20 @@ Press **A on the last beep**. Your TID is on your trainer card as soon as the in
 ## 7. After a miss {#miss}
 
 1. In PokeTimerPlus, type the TID you got in **Hit** and click **Update**. It corrects **A press** by the frames you
-   were early or late ("2 frames late. A press: …"). **Save to profile**.
+   were early or late. **Save to profile**.
 2. Reset the game (**L + R + Start**) and play to the professor again.
 3. In PokeFinderPlus, tap the blinks again, choose **Near Base Seed** and **Search**: it only looks after your base
    seed, so it takes seconds. Then go on from [step 3](#choose).
 
 What the TID you got says:
 
-- **A row or two from your target:** the last A was early or late. **Update** takes care of it.
-- **"not near the target":** the opening went wrong (a press missed, a tap off, the wrong protagonist). Keep the
-  calibration and try again.
+- **A row or two from your target:** the last A was early or late. **Update** takes care of it. If your misses then
+  jump from one side of the target to the other, Update went too far: set **A press** halfway between your last two
+  values.
+- **Many rows off, or "not near the target":** the opening went wrong. Most often the blinks were tapped, or press 1
+  made, on another of the professor's lines than the close-up; or a press was missed, or the wrong protagonist picked.
+  Keep the calibration and try again.
+
+Narrow windows are the best test of your calibration: a hit on one says your A press is right to a few frames.
 
 Only save once your trainer card shows the ID you wanted.

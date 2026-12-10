@@ -24,7 +24,7 @@
 <h1>Choose your TID and SID (X and Y)</h1>
 <p class="lead">Time the new-game blinks.</p>
 <div class="facts">
-<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<p class="status mid">Tested on a retail console with these tools; not yet by other players</p>
 <dl><dt>Game</dt><dd>X, Y, Omega Ruby and Alpha Sapphire (3DS)</dd><dt>Level</dt><dd>Intermediate</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 6 IDs, PokeTimerPlus 3DS → XY TID</dd><dt>You need</dt><dd>X or Y on a 3DS or 2DS, a computer next to it with sound, PokeFinderPlus and PokeTimerPlus</dd><dt>Time</dt><dd>About 10 minutes per try, plus the wait for the ID you pick</dd></dl>
 </div>
 
@@ -66,6 +66,8 @@ game, nothing is saved until you save it yourself: you can reset and try again a
 <li>Open <strong>PokeFinderPlus</strong> → <strong>Gen 6</strong> → <strong>IDs</strong>, tab <strong>X/Y</strong>.</li>
 <li>Open <strong>PokeTimerPlus</strong> → <strong>3DS</strong> tab → <strong>XY TID</strong>. Under <strong>Protagonist</strong>, pick <strong>Boy</strong> or <strong>Girl</strong>: the one you'll
    choose in the game. The timings differ, so it must match.</li>
+<li>Under <strong>Calibration</strong>, start with <strong>A press</strong> −1265 ms and <strong>Blink offset</strong> 20 frames: the values that hit on an
+   original 2DS, for the boy and the girl alike. <strong>Save to profile</strong>.</li>
 <li>Delete your save: on the title screen, hold <strong>Up + B + X</strong> and confirm.</li>
 <li>Start a new game and play through the professor's speech, past the Pokémon montage, until his face fills the
    screen on <strong>"We live together with these Pokémon, lending our strength to one another to live and prosper."</strong>: his
@@ -172,17 +174,21 @@ away. Very long waits drift, and an ID less than a few seconds away is refused (
 <h2 id="miss">7. After a miss<a class="headerlink" href="#miss" title="Link to this section">#</a></h2>
 <ol>
 <li>In PokeTimerPlus, type the TID you got in <strong>Hit</strong> and click <strong>Update</strong>. It corrects <strong>A press</strong> by the frames you
-   were early or late ("2 frames late. A press: …"). <strong>Save to profile</strong>.</li>
+   were early or late. <strong>Save to profile</strong>.</li>
 <li>Reset the game (<strong>L + R + Start</strong>) and play to the professor again.</li>
 <li>In PokeFinderPlus, tap the blinks again, choose <strong>Near Base Seed</strong> and <strong>Search</strong>: it only looks after your base
    seed, so it takes seconds. Then go on from <a href="#choose">step 3</a>.</li>
 </ol>
 <p>What the TID you got says:</p>
 <ul>
-<li><strong>A row or two from your target:</strong> the last A was early or late. <strong>Update</strong> takes care of it.</li>
-<li><strong>"not near the target":</strong> the opening went wrong (a press missed, a tap off, the wrong protagonist). Keep the
-  calibration and try again.</li>
+<li><strong>A row or two from your target:</strong> the last A was early or late. <strong>Update</strong> takes care of it. If your misses then
+  jump from one side of the target to the other, Update went too far: set <strong>A press</strong> halfway between your last two
+  values.</li>
+<li><strong>Many rows off, or "not near the target":</strong> the opening went wrong. Most often the blinks were tapped, or press 1
+  made, on another of the professor's lines than the close-up; or a press was missed, or the wrong protagonist picked.
+  Keep the calibration and try again.</li>
 </ul>
+<p>Narrow windows are the best test of your calibration: a hit on one says your A press is right to a few frames.</p>
 <p>Only save once your trainer card shows the ID you wanted.</p>
 
 <p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.3 (Gen 6 → IDs) and PokeTimerPlus 0.3.0 (3DS → XY TID). Last checked 2026-12-10. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
