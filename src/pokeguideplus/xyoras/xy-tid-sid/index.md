@@ -5,6 +5,7 @@ facts:
   You need: X or Y on a 3DS or 2DS, a computer next to it with sound, PokeFinderPlus and PokeTimerPlus
   Time: About 10 minutes per try, plus the wait for the ID you pick
 toc: true
+credit: "Method and timeline values: BZL's 6genTidSearch, used with his permission ([his X/Y guide](https://blog.bzl-web.com/entry/2020/08/31/202306), in Japanese)."
 written_for: PokeFinderPlus 4.4.2-plus.3 (Gen 6 → IDs) and PokeTimerPlus 0.3.0 (3DS → XY TID)
 checked: 2026-12-10
 ---
@@ -24,10 +25,6 @@ It takes two tools:
 !!! warning "A new game deletes your save"
     This guide starts from an empty save. Move anything you want to keep to Pokémon Bank first. Once you're in the new
     game, nothing is saved until you save it yourself: you can reset and try again as often as you like.
-
-!!! note "Credits"
-    Method and timeline values: BZL's 6genTidSearch, used with his permission
-    ([his X/Y guide](https://blog.bzl-web.com/entry/2020/08/31/202306), in Japanese).
 
 ## 1. Before you start {#setup}
 

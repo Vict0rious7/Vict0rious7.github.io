@@ -249,6 +249,8 @@ def render(page, catalog):
         src_url = RETAILRNG + entry["based_on"].replace(" ", "%20")
         foot.append(f'Covers the method of the <a href="{esc(src_url)}">retailrng.com guide</a>, rewritten for '
                     f'PokeFinderPlus and PokeTimerPlus.')
+    if meta.get("credit"):  # front matter, one line of inline Markdown (whose method this is, when not retailrng's)
+        foot.append(re.sub(r"^<p>|</p>$", "", markdown.markdown(str(meta["credit"])).strip()))
     if meta.get("written_for"):
         foot.append(f"Written for {esc(meta['written_for'])}.")
     if meta.get("checked"):

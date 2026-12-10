@@ -5,6 +5,7 @@ facts:
   You need: Omega Ruby or Alpha Sapphire on a 3DS or 2DS, a computer next to it, PokeFinderPlus
   Time: About 4 new games of a few minutes each, then seconds
 toc: true
+credit: "Method: BZL's 6genTidSearch, used with his permission ([his OR/AS guide](https://blog.bzl-web.com/entry/2020/08/24/225424), in Japanese)."
 written_for: PokeFinderPlus 4.4.2-plus.3 (Gen 6 → IDs, OR/AS tab)
 checked: 2026-12-10
 ---
@@ -26,10 +27,6 @@ TSV, which is what shiny RNG needs.
 !!! warning "A new game deletes your save"
     This guide starts from an empty save, and the method only works while there's none. Move anything you want to keep
     to Pokémon Bank first, and don't save until the last step.
-
-!!! note "Credits"
-    Method: BZL's 6genTidSearch, used with his permission
-    ([his OR/AS guide](https://blog.bzl-web.com/entry/2020/08/24/225424), in Japanese).
 
 ## 1. Delete your save {#save}
 
