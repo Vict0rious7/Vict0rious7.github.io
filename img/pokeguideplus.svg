@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- PokeGuidePlus logo: an open guide book with the suite's +. Brand orange #F15A24, navy #1B1464. Made by tools/make_icons.py. -->
+  <rect x="12" y="70" width="232" height="148" rx="18" fill="#1B1464"/>
+  <rect x="28" y="42" width="95" height="158" rx="12" fill="#F15A24"/>
+  <rect x="133" y="42" width="95" height="158" rx="12" fill="#F15A24"/>
+  <rect x="46" y="74" width="59" height="14" rx="7" fill="#1B1464"/>
+  <rect x="46" y="102" width="59" height="14" rx="7" fill="#1B1464"/>
+  <rect x="46" y="130" width="59" height="14" rx="7" fill="#1B1464"/>
+  <rect x="46" y="158" width="42" height="14" rx="7" fill="#1B1464"/>
+  <ellipse cx="181.0" cy="121.0" rx="35.0" ry="35.0" fill="#1B1464"/>
+  <rect x="173" y="101" width="16" height="40" rx="3" fill="#F15A24"/>
+  <rect x="161" y="113" width="40" height="16" rx="3" fill="#F15A24"/>
+</svg>

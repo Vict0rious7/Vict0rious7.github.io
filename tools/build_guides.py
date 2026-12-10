@@ -281,7 +281,7 @@ def render(page, catalog):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE}{page['url']}">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="/img/favicon.svg">
+<link rel="icon" href="/img/pokeguideplus.svg">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/guides.css">
 {ld_html}
