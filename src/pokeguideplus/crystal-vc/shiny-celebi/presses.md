@@ -18,6 +18,7 @@ counts down to five presses, one per row of the phases table.
    Console menu and choose **Reset**. Stop at the confirmation. (It's not the HOME menu, and not a button combo.)
 5. Click PokeTimerPlus so it's the window in front. When the stopwatch reaches the **Reset (s)** second, press **A on the
    3DS and Space on the computer together**: A confirms the reset, Space starts the timer.
+6. **Don't let go of A.** Keep holding it through the whole intro, until the main menu with **CONTINUE** shows.
 
 Being a second off is fine. If you miss the minute, set the In-Game Time to the next one and wait again.
 
@@ -25,7 +26,8 @@ Being a second off is fine. If you miss the minute, set the In-Game Time to the 
 
 | Countdown | Press | How exact |
 |---|---|---|
-| 1 | **CONTINUE** (A) | Easy: it accepts a short window around the beep |
+| — | **Hold A** from the reset until the **CONTINUE** menu shows, then release it | Hold without a break: it skips the intro the same way every time |
+| 1 | **A on CONTINUE**, about a second after the menu shows | Easy: it accepts a short window around the beep |
 | 2 | **A on the player info box**, held through the map load until the shrine's text starts | Exact frame. Missing it by one is normal: the window expects it |
 | — | **Hold B**: press it before you release A, and keep it held to the end | — |
 | — | Text boxes 1 to 5 | Free: tap A, mash if you like, but **stop and wait** at "…GS BALL would fit inside it." (that box in your game's language) |
