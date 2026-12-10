@@ -40,6 +40,7 @@ You can also do without it, as the Gen 4 timers already do: hold **Start + Selec
 - **PokeTimerPlus 0.3.0 and later:** the field moves to **Settings → Pre-timer**, **off by default**, and applies to
   every timer except XY TID. Off: press Start as you reset. On: reset on its last beep. Targets and calibrations count
   from the reset either way, so yours carry over.
+  Where a guide says *Pre-timer* 5000, tick **Pre-timer** in Settings and set it to 5000 ms.
 
 ## One attempt {#attempt}
 
