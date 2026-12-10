@@ -3,10 +3,10 @@ description: "Shiny GS Ball Celebi in Pokémon Crystal on the 3DS Virtual Consol
 status: established
 facts:
   You need: Crystal on the 3DS Virtual Console with the GS Ball, a computer next to the 3DS, about four in-game hours one night
-  Languages: French and German tables today; Italian, Spanish and English to follow. Not Japanese
+  Languages: French, German, Italian, Spanish and English. Not Japanese
 toc: true
-written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2) and PokeTimerPlus 0.2.0
-checked: 2026-12-07
+written_for: PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.0
+checked: 2026-12-10
 ---
 
 The Celebi at the Ilex Forest shrine is made the moment the event starts, so its
@@ -15,8 +15,8 @@ your last press. This guide times every attempt from the **Reset** of the Virtua
 3DS, with no homebrew, no save editing and no game files on your computer.
 
 !!! note "Which PokeFinderPlus"
-    This guide is for the PokeFinderPlus release that ships the Celebi tables. In 4.4.2-plus.2 the Celebi window still
-    asks for your game files and works differently.
+    This guide needs PokeFinderPlus 4.4.2-plus.3 or later, which ships the Celebi tables, and PokeTimerPlus 0.3.0 or
+    later. In 4.4.2-plus.2 the Celebi window still asks for your game files and works differently.
 
 ## How it works {#how}
 
@@ -53,8 +53,8 @@ You don't need to understand any of it: after every attempt the **Next** box say
 
 ## What to expect {#expect}
 
-In simulations of the tool (not yet other players' nights), **94 to 98 %** of players got the shiny within one
-night, depending on how precise their presses were. Half of them needed **11 to 19 attempts** or fewer, calibration
+In simulations of the tool (not yet other players' nights), **97 to 99 %** of players got the shiny within one
+night, depending on the game's language. Half of them needed **8 to 13 attempts** or fewer, calibration
 included. An attempt takes two or three minutes. Players who are often a frame late on the same press do worse: if the
 window keeps asking you to calibrate again, see [Steady late presses](troubleshooting/#late).
 

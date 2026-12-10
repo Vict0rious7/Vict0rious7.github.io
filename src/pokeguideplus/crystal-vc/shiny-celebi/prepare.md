@@ -1,7 +1,7 @@
 ---
 description: "Get a Crystal VC save ready for the shiny GS Ball Celebi hunt: the GS Ball, the options, where to save, and on which day to hunt."
 toc: true
-written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2)
+written_for: PokeFinderPlus 4.4.2-plus.3
 checked: 2026-12-07
 ---
 

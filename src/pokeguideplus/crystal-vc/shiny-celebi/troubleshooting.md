@@ -1,7 +1,7 @@
 ---
 description: "Fix the usual problems of the Crystal VC shiny Celebi hunt: saving by mistake, wrong minute, mistyped stats, PokeTimerPlus not receiving, repeated recalibration."
 toc: true
-written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2) and PokeTimerPlus 0.2.0
+written_for: PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.0
 checked: 2026-12-07
 ---
 

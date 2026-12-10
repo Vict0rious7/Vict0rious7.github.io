@@ -1,7 +1,7 @@
 ---
 description: How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.
 toc: true
-written_for: PokeTimerPlus 0.2.0
+written_for: PokeTimerPlus 0.3.0 (0.2.0 where it differs)
 checked: 2026-12-06
 ---
 
@@ -37,7 +37,7 @@ You can also do without it, as the Gen 4 timers already do: hold **Start + Selec
 **A** (the reset) and PokeTimerPlus's **Start** (Space) together. Many players find that more consistent.
 
 - **PokeTimerPlus 0.2.0:** the RSE timers have a *Pre-timer* field; the guides use 5,000 ms.
-- **The next PokeTimerPlus release:** the field moves to **Settings → Pre-timer**, **off by default**, and applies to
+- **PokeTimerPlus 0.3.0 and later:** the field moves to **Settings → Pre-timer**, **off by default**, and applies to
   every timer except XY TID. Off: press Start as you reset. On: reset on its last beep. Targets and calibrations count
   from the reset either way, so yours carry over.
 

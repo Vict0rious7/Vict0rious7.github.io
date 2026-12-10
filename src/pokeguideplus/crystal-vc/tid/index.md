@@ -5,7 +5,7 @@ facts:
   You need: Crystal on the 3DS Virtual Console (any language), a computer next to the 3DS, with sound
   Time: A few minutes per try, plus about 2½ minutes to read the ID
 toc: true
-written_for: the PokeFinderPlus release after 4.4.2-plus.2 (Gen 2 → IDs) and PokeTimerPlus 0.2.0
+written_for: PokeFinderPlus 4.4.2-plus.3 (Gen 2 → IDs) and PokeTimerPlus 0.2.0
 checked: 2026-12-07
 ---
 
@@ -21,8 +21,7 @@ shininess comes from the [DVs](/pokeguideplus/glossary/#dvs).
     its PC to an empty box first (changing box saves the game) and take off any mail.
 
 !!! note "Which PokeFinderPlus"
-    The IDs window comes with the PokeFinderPlus release after 4.4.2-plus.2. Until then it is only in builds of the
-    `master` branch.
+    The IDs window is in PokeFinderPlus 4.4.2-plus.3 and later.
 
 ## 1. Find a plan {#plan}
 

@@ -1,7 +1,7 @@
 ---
 description: "Hunt the shiny GS Ball Celebi in Crystal VC with PokeFinderPlus's plans, and what to do when the window asks to wait, re-save or recalibrate."
 toc: true
-written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2)
+written_for: PokeFinderPlus 4.4.2-plus.3
 checked: 2026-12-07
 ---
 

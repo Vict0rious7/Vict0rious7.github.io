@@ -1,7 +1,7 @@
 ---
 description: Work out a Pokémon's IVs from its stats with PokeFinderPlus's IV Calculator, using Rare Candies or the Pokémon it defeats (EVs), from Gen 3 to Gen 8.
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 (KOs column from the next release)
+written_for: PokeFinderPlus 4.4.2-plus.3
 checked: 2026-12-07
 ---
 

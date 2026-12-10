@@ -1,7 +1,7 @@
 ---
 description: "Calibrate the Crystal VC shiny Celebi hunt: attempts on the calibration plan until PokeFinderPlus's Celebi window has found your timer and save."
 toc: true
-written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2)
+written_for: PokeFinderPlus 4.4.2-plus.3
 checked: 2026-12-07
 ---
 

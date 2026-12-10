@@ -20,7 +20,7 @@ Everything on this site is done that way.
 - **Your game, on the console the guide is written for.** Timing differs between consoles (a GBA game on a GBA, a DS or
   a Game Boy Player is not timed the same), so tell PokeTimerPlus what you play on.
 - **A computer** running [PokeFinderPlus](/pokefinderplus/) (Windows, macOS, Linux) and
-  [PokeTimerPlus](/poketimerplus/) (Windows, macOS). Both are free. From PokeFinderPlus's next release, **Guide ↗** at
+  [PokeTimerPlus](/poketimerplus/) (Windows, macOS). Both are free. Since PokeFinderPlus 4.4.2-plus.3, **Guide ↗** at
   the top of its windows opens the guides for that generation or tool, and **Settings…** (bottom right, or ⌘, /
   Ctrl+,) holds the theme, the language and your profiles file.
 - **Sound you can hear while you play**: you press on the beeps.

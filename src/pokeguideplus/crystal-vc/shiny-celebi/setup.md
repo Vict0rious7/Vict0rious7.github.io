@@ -1,7 +1,7 @@
 ---
 description: "Open PokeFinderPlus's Celebi window, enter your language, roaming beasts and timer, and connect PokeTimerPlus for the Crystal VC Celebi hunt."
 toc: true
-written_for: the PokeFinderPlus release with built-in Celebi tables (after 4.4.2-plus.2) and PokeTimerPlus 0.2.0
+written_for: PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.0
 checked: 2026-12-07
 ---
 

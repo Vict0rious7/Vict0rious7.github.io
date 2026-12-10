@@ -63,7 +63,7 @@ gens:
             level: advanced
             summary: The shiny Celebi at the Ilex Forest shrine, by timing alone.
             tools: PokeFinderPlus Gen 2 → Celebi (Crystal VC), PokeTimerPlus 3DS → Crystal VC Celebi
-            gap: written 2026-12-07 for the release with built-in tables (branch celebi-release, not released); publish with that release
+            gap: written 2026-12-07 for the release with built-in tables; released in 4.4.2-plus.3 (2026-12-10, all five languages)
             live: true
             pages:
               - {slug: prepare, title: Prepare your save}
@@ -77,7 +77,7 @@ gens:
             level: intermediate
             summary: Choose your Trainer ID on a new game, with one or two timed presses.
             tools: PokeFinderPlus Gen 2 → IDs, PokeTimerPlus 3DS → Custom
-            gap: written 2026-12-07 for the IDs window on PFP master (next release, like the Celebi window). Victor RNG'd his own Gen 2 TID (said 2026-12-07; which tools not recorded)
+            gap: written 2026-12-07 for the IDs window, released in 4.4.2-plus.3 (2026-12-10). Victor RNG'd his own Gen 2 TID (said 2026-12-07; which tools not recorded)
             live: true
 
   - id: gen3

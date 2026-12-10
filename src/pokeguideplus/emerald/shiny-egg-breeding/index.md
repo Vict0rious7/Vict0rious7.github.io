@@ -33,7 +33,7 @@ save (the roaming Latios or Latias, the day): it's set below.
 PokeFinderPlus: **Gen 3 → Eggs**, tab **Emerald**, with your Emerald profile.
 
 - **Held Advances:** a range you can wait for (a minute is about 3,600). **Redraws:** 0 to 5.
-- **Calibration:** **19** (4.4.2-plus.2 starts at 18: change it; later versions start at 19), or **20** while
+- **Calibration:** **19** (4.4.2-plus.2 starts at 18: change it; 4.4.2-plus.3 and later start at 19), or **20** while
   Latios or Latias is roaming (released by the TV after the Elite Four, not yet caught or defeated). Add **1** if you
   made the save on an earlier day than today, by the game's clock.
 - A **redraw** is opening and closing the Pokédex once after loading the save (START → POKéDEX → A, then

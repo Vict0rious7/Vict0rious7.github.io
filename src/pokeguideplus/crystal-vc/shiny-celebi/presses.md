@@ -1,7 +1,7 @@
 ---
 description: "One attempt at the shiny GS Ball Celebi in Crystal VC, press by press, timed from the Virtual Console reset with PokeTimerPlus."
 toc: true
-written_for: PokeTimerPlus 0.2.0
+written_for: PokeTimerPlus 0.3.0
 checked: 2026-12-07
 ---
 
