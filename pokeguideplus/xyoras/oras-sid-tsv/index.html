@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find your SID and TSV (ORAS) · X, Y, Omega Ruby and Alpha Sapphire RNG · PokeGuidePlus</title>
+<meta name="description" content="Find the Secret ID and TSV of a new Omega Ruby or Alpha Sapphire game: launch a few new games, note when and which Trainer ID, and PokeFinderPlus works out the rest.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/xyoras/oras-sid-tsv/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Find your SID and TSV (ORAS) · X, Y, Omega Ruby and Alpha Sapphire RNG · PokeGuidePlus">
+<meta property="og:description" content="Find the Secret ID and TSV of a new Omega Ruby or Alpha Sapphire game: launch a few new games, note when and which Trainer ID, and PokeFinderPlus works out the rest.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/xyoras/oras-sid-tsv/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/pokeguideplus.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Find your SID and TSV (ORAS)", "description": "Find the Secret ID and TSV of a new Omega Ruby or Alpha Sapphire game: launch a few new games, note when and which Trainer ID, and PokeFinderPlus works out the rest.", "url": "https://vict0rious7.github.io/pokeguideplus/xyoras/oras-sid-tsv/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-10"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 6", "item": "https://vict0rious7.github.io/pokeguideplus/#gen6"}, {"@type": "ListItem", "position": 3, "name": "X, Y, Omega Ruby and Alpha Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/xyoras/"}, {"@type": "ListItem", "position": 4, "name": "Find your SID and TSV (ORAS)", "item": "https://vict0rious7.github.io/pokeguideplus/xyoras/oras-sid-tsv/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen6">Generation 6</a> › <a href="/pokeguideplus/xyoras/">X, Y, Omega Ruby and Alpha Sapphire</a> › <span aria-current="page">Find your SID and TSV (ORAS)</span></nav>
+<h1>Find your SID and TSV (ORAS)</h1>
+<p class="lead">On a new Omega Ruby or Alpha Sapphire save.</p>
+<div class="facts">
+<p class="status mid">Tested on a retail console with these tools; not yet by other players</p>
+<dl><dt>Game</dt><dd>X, Y, Omega Ruby and Alpha Sapphire (3DS)</dd><dt>Level</dt><dd>Beginner</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 6 IDs</dd><dt>You need</dt><dd>Omega Ruby or Alpha Sapphire on a 3DS or 2DS, a computer next to it, PokeFinderPlus</dd><dt>Time</dt><dd>About 4 new games of a few minutes each, then seconds</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#save">1. Delete your save</a></li>
+<li><a href="#launches">2. Launch new games</a></li>
+<li><a href="#base-seed">3. Find your base seed</a></li>
+<li><a href="#sid-tsv">4. Your SID and TSV</a></li>
+</ul>
+</div>
+</nav>
+<p>Your <a href="/pokeguideplus/glossary/#tsv">TSV</a> is what every shiny you RNG must match, and it comes from your
+<a href="/pokeguideplus/glossary/#tid-sid">Secret ID</a>, which the game never shows. In Omega Ruby and Alpha Sapphire you can
+work it out on a new game, with no Pokémon to catch.</p>
+<p>With no save on the cartridge, the RNG that draws your ID starts from a fixed number plus the moment you launch the
+game, in milliseconds. So:</p>
+<ol>
+<li>You launch a few new games and note <strong>when</strong> you launched each one and <strong>which TID</strong> it gave. PokeFinderPlus finds
+   the fixed number, your <strong>base seed</strong>.</li>
+<li>For the game you keep, its launch time and TID give its <strong>SID and TSV</strong>.</li>
+</ol>
+<p>The TID itself is whatever you get: choosing it needs a launch on the exact millisecond. This guide finds your SID and
+TSV, which is what shiny RNG needs.</p>
+<div class="admonition warning">
+<p class="admonition-title">A new game deletes your save</p>
+<p>This guide starts from an empty save, and the method only works while there's none. Move anything you want to keep
+to Pokémon Bank first, and don't save until the last step.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Credits</p>
+<p>Method: BZL's 6genTidSearch, used with his permission
+(<a href="https://blog.bzl-web.com/entry/2020/08/24/225424">his OR/AS guide</a>, in Japanese).</p>
+</div>
+<h2 id="save">1. Delete your save<a class="headerlink" href="#save" title="Link to this section">#</a></h2>
+<p>On the title screen, hold <strong>Up + B + X</strong> and confirm. Then close the game (<strong>HOME</strong> → <strong>Close</strong>).</p>
+<h2 id="launches">2. Launch new games<a class="headerlink" href="#launches" title="Link to this section">#</a></h2>
+<ol>
+<li>Open <strong>PokeFinderPlus</strong> → <strong>Gen 6</strong> → <strong>IDs</strong>, tab <strong>OR/AS</strong>.</li>
+<li>In the HOME menu, select the game. Press <strong>A on the console and Space on the computer together</strong> (Space is the
+   <strong>Launch (Space)</strong> button). The first launch counts as 0 ms; each next one is timed from it.</li>
+<li>Play the intro. At the name, answer <strong>Yes</strong> the first time: a "No" moves the RNG and the ID with it. Your TID is on
+   your trainer card as soon as the intro ends.</li>
+<li>Type the TID in the <strong>TID</strong> column of that launch.</li>
+<li><strong>Don't save.</strong> HOME → <strong>Close</strong>, and launch again with A + Space.</li>
+</ol>
+<p>Do this <strong>4 times</strong>. Fewer launches give many possible seeds; PokeFinderPlus asks before searching with fewer.</p>
+<p>Pressed Space by mistake? Select the row and click <strong>Remove</strong>.</p>
+<h2 id="base-seed">3. Find your base seed<a class="headerlink" href="#base-seed" title="Link to this section">#</a></h2>
+<p>Click <strong>Search</strong>. Each result is a <strong>Base Seed</strong> that explains every launch; the <strong>Launch</strong> columns say how many ms
+each launch was off.</p>
+<ul>
+<li><strong>One result:</strong> that's it.</li>
+<li><strong>Several:</strong> pick the one whose offsets are small, or launch once more and search again.</li>
+<li><strong>No result</strong> ("No base seed explains these launches."): a TID was mistyped, or a launch was further off than
+  <strong>Tolerance (ms)</strong> (500 by default, so half a second either way). Check the TIDs, or raise it to 1000.</li>
+</ul>
+<h2 id="sid-tsv">4. Your SID and TSV<a class="headerlink" href="#sid-tsv" title="Link to this section">#</a></h2>
+<p>Keep the <strong>last</strong> game you launched: it's still running.</p>
+<p>Click the base seed. The <strong>SID Finder</strong> is filled from your last launch (<strong>Launch Time (ms)</strong> and <strong>TID Obtained</strong>)
+and finds its ID at once:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Seed</td>
+<td>The seed your launch used</td>
+</tr>
+<tr>
+<td>Off (ms)</td>
+<td>How far your launch was from where PokeFinderPlus expected it</td>
+</tr>
+<tr>
+<td>TID, SID, TSV, TRV</td>
+<td>Your IDs. <strong>TSV</strong> is the one shiny RNG asks for (TRV plays no part in shininess)</td>
+</tr>
+</tbody>
+</table>
+<p>If you answered "No" at the name in that game, type how many times in <strong>Name "No" Count</strong> and click <strong>Find</strong> again.</p>
+<p>One row: that's your SID and TSV. Save the game, and put your TID and SID in a Gen 6 profile in PokeFinderPlus
+(<strong>Gen 6 Tools</strong> → <strong>Profile Manager</strong>).</p>
+<p>Two rows or more (rare: the same TID twice within the tolerance): close the game without saving and launch one more
+new game with A + Space. It becomes the last launch.</p>
+<p>Prefer another TID? Close without saving and launch again: every new launch with its TID works with the same base
+seed.</p>
+
+<p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.3 (Gen 6 → IDs, OR/AS tab). Last checked 2026-12-10. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

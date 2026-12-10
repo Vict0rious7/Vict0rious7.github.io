@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose your TID and SID (X and Y) · X, Y, Omega Ruby and Alpha Sapphire RNG · PokeGuidePlus</title>
+<meta name="description" content="Choose your Trainer ID and Secret ID on a new game of Pokémon X or Y: tap along with the professor&#x27;s blinks in PokeFinderPlus, then let PokeTimerPlus time your four presses and the last A.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/xyoras/xy-tid-sid/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Choose your TID and SID (X and Y) · X, Y, Omega Ruby and Alpha Sapphire RNG · PokeGuidePlus">
+<meta property="og:description" content="Choose your Trainer ID and Secret ID on a new game of Pokémon X or Y: tap along with the professor&#x27;s blinks in PokeFinderPlus, then let PokeTimerPlus time your four presses and the last A.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/xyoras/xy-tid-sid/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/pokeguideplus.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Choose your TID and SID (X and Y)", "description": "Choose your Trainer ID and Secret ID on a new game of Pokémon X or Y: tap along with the professor's blinks in PokeFinderPlus, then let PokeTimerPlus time your four presses and the last A.", "url": "https://vict0rious7.github.io/pokeguideplus/xyoras/xy-tid-sid/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-10"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 6", "item": "https://vict0rious7.github.io/pokeguideplus/#gen6"}, {"@type": "ListItem", "position": 3, "name": "X, Y, Omega Ruby and Alpha Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/xyoras/"}, {"@type": "ListItem", "position": 4, "name": "Choose your TID and SID (X and Y)", "item": "https://vict0rious7.github.io/pokeguideplus/xyoras/xy-tid-sid/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen6">Generation 6</a> › <a href="/pokeguideplus/xyoras/">X, Y, Omega Ruby and Alpha Sapphire</a> › <span aria-current="page">Choose your TID and SID (X and Y)</span></nav>
+<h1>Choose your TID and SID (X and Y)</h1>
+<p class="lead">Time the new-game blinks.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>X, Y, Omega Ruby and Alpha Sapphire (3DS)</dd><dt>Level</dt><dd>Intermediate</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 6 IDs, PokeTimerPlus 3DS → XY TID</dd><dt>You need</dt><dd>X or Y on a 3DS or 2DS, a computer next to it with sound, PokeFinderPlus and PokeTimerPlus</dd><dt>Time</dt><dd>About 10 minutes per try, plus the wait for the ID you pick</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#setup">1. Before you start</a></li>
+<li><a href="#seed">2. Find the seed</a></li>
+<li><a href="#choose">3. Choose your ID</a></li>
+<li><a href="#beeps">4. Line up the beeps</a></li>
+<li><a href="#presses">5. The four presses</a></li>
+<li><a href="#last-a">6. The last A</a></li>
+<li><a href="#miss">7. After a miss</a></li>
+</ul>
+</div>
+</nav>
+<p>In X and Y, your <a href="/pokeguideplus/glossary/#tid-sid">Trainer ID and Secret ID</a> come from one number, drawn a few
+seconds after you accept your name. The RNG that draws it moves every time a character on screen <strong>blinks</strong>, so the
+ID depends on how long the opening lasts. You can choose both numbers, and with them your
+<a href="/pokeguideplus/glossary/#tsv">TSV</a>: the value every shiny you RNG later must match.</p>
+<p>It takes two tools:</p>
+<ul>
+<li><strong>PokeFinderPlus</strong> finds where the RNG is from about ten blinks of the professor that you tap along with, and lists
+  the IDs ahead.</li>
+<li><strong>PokeTimerPlus</strong> follows the blinks from there, takes a key press at four moments of the opening, then counts down
+  to the A press that gives your ID.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">A new game deletes your save</p>
+<p>This guide starts from an empty save. Move anything you want to keep to Pokémon Bank first. Once you're in the new
+game, nothing is saved until you save it yourself: you can reset and try again as often as you like.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Credits</p>
+<p>Method and timeline values: BZL's 6genTidSearch, used with his permission
+(<a href="https://blog.bzl-web.com/entry/2020/08/31/202306">his X/Y guide</a>, in Japanese).</p>
+</div>
+<h2 id="setup">1. Before you start<a class="headerlink" href="#setup" title="Link to this section">#</a></h2>
+<ol>
+<li>Open <strong>PokeFinderPlus</strong> → <strong>Gen 6</strong> → <strong>IDs</strong>, tab <strong>X/Y</strong>.</li>
+<li>Open <strong>PokeTimerPlus</strong> → <strong>3DS</strong> tab → <strong>XY TID</strong>. Under <strong>Protagonist</strong>, pick <strong>Boy</strong> or <strong>Girl</strong>: the one you'll
+   choose in the game. The timings differ, so it must match.</li>
+<li>Delete your save: on the title screen, hold <strong>Up + B + X</strong> and confirm.</li>
+<li>Start a new game and play until the professor talks to you on screen. <strong>Stop there</strong>: don't press A. He blinks every
+   3 to 9 seconds.</li>
+</ol>
+<h2 id="seed">2. Find the seed<a class="headerlink" href="#seed" title="Link to this section">#</a></h2>
+<ol>
+<li>In PokeFinderPlus, press <strong>Space</strong> (or <strong>Blink (Space)</strong>) each time the professor blinks. The first press starts
+   the clock; each next one adds the gap in frames to <strong>Blink Gaps</strong>. Tap about <strong>10 blinks</strong> (the box says "10
+   gaps"). Click on an empty part of the window if Space types into a field.</li>
+<li>Leave <strong>Min Blink Advance</strong> and <strong>Max Blink Advance</strong> at 5 and 20. Choose <strong>All Seeds</strong> and click <strong>Search</strong>. It
+   tries every seed and can take several minutes; leave the game on the professor meanwhile.</li>
+<li>Most of the time one seed comes out. <strong>Click it</strong>: the Generator's <strong>State</strong> and <strong>First Tap</strong> are filled, and so is
+   <strong>Base Seed</strong> for your next tries.<ul>
+<li><strong>Several seeds:</strong> keep tapping a few more blinks (the list goes on) and search again.</li>
+<li><strong>No seed:</strong> a tap was off. <strong>Clear</strong>, and tap again.</li>
+</ul>
+</li>
+</ol>
+<h2 id="choose">3. Choose your ID<a class="headerlink" href="#choose" title="Link to this section">#</a></h2>
+<ol>
+<li>In the <strong>Generator</strong>, under <strong>Filters</strong>, pick what you want (<strong>TID</strong>, <strong>SID</strong>, <strong>TID/SID</strong> or <strong>TSV</strong>) and type it,
+   one per line (<code>12345/54321</code> for TID/SID). Leave it empty to list everything.</li>
+<li><strong>Max Advances</strong>: 5000 by default. Each blink of any character is one advance; 5000 can be more than an hour away.</li>
+<li>Click <strong>Generate</strong>, select the ID you want, and click <strong>Send to PokeTimerPlus</strong>.</li>
+</ol>
+<p>PokeTimerPlus switches to XY TID and <strong>starts at once</strong>, beeping on the professor's blinks. If it says "Not sent", the
+details are on the clipboard: in PokeTimerPlus click <strong>Paste</strong>, then <strong>Start</strong>.</p>
+<h2 id="beeps">4. Line up the beeps<a class="headerlink" href="#beeps" title="Link to this section">#</a></h2>
+<p>Watch the professor. Each beep should land on a blink:</p>
+<ul>
+<li>Beep <strong>after</strong> the blink: <strong>Faster</strong>.</li>
+<li>Beep <strong>before</strong> the blink: <strong>Slower</strong>.</li>
+</ul>
+<p>Each click moves the beeps by one frame. <strong>Blink offset</strong> keeps the total, and <strong>Save to profile</strong> keeps it for your
+next try. The beeps are only a guide: if they drift a little later on, that's fine.</p>
+<h2 id="presses">5. The four presses<a class="headerlink" href="#presses" title="Link to this section">#</a></h2>
+<p>At each of these moments, press <strong>A on the console and Space on the computer together</strong>, with PokeTimerPlus in front.
+<strong>Next step</strong> names the one that's coming:</p>
+<table>
+<thead>
+<tr>
+<th>Next step</th>
+<th>In the game</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Professor blinking screen</td>
+<td>The A that closes the professor's view. Then choose your character and appearance.</td>
+</tr>
+<tr>
+<td>2. "Tell me your name?"</td>
+<td>The A on "Would you tell me your name?". Then type your name and put the cursor on the Enter arrow.</td>
+</tr>
+<tr>
+<td>3. Name entered</td>
+<td>The A on the Enter arrow</td>
+</tr>
+<tr>
+<td>4. Name right? "Yes"</td>
+<td>The A on <strong>Yes</strong> at "Did I get that right?"</td>
+</tr>
+</tbody>
+</table>
+<p>Take your time between them: only the moment of each press counts. Choose the character you picked in
+PokeTimerPlus, and always answer <strong>Yes</strong> to your name: a "No" breaks the plan.</p>
+<h2 id="last-a">6. The last A<a class="headerlink" href="#last-a" title="Link to this section">#</a></h2>
+<p>After the fourth press, the game waits for your A: don't touch it. PokeTimerPlus lists every ID you can still get:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TID, SID, TSV, TRV</td>
+<td>The ID that row gives (TRV plays no part in shininess)</td>
+</tr>
+<tr>
+<td>Wait (f)</td>
+<td>Frames from your fourth press to the A press</td>
+</tr>
+<tr>
+<td>Window (f)</td>
+<td>How many frames the A can land in and still give that ID</td>
+</tr>
+<tr>
+<td>A in</td>
+<td>Time left before the A press; "passed" when it's too late</td>
+</tr>
+</tbody>
+</table>
+<p>The ID you sent is already selected. If it has passed, pick another row: one with a wide <strong>Window</strong>, a few minutes
+away. Very long waits drift, and an ID less than a few seconds away is refused ("Too soon: pick a later ID").</p>
+<p>Press <strong>A on the last beep</strong>. Your TID is on your trainer card as soon as the intro ends.</p>
+<h2 id="miss">7. After a miss<a class="headerlink" href="#miss" title="Link to this section">#</a></h2>
+<ol>
+<li>In PokeTimerPlus, type the TID you got in <strong>Hit</strong> and click <strong>Update</strong>. It corrects <strong>A press</strong> by the frames you
+   were early or late ("2 frames late. A press: …"). <strong>Save to profile</strong>.</li>
+<li>Reset the game (<strong>L + R + Start</strong>) and play to the professor again.</li>
+<li>In PokeFinderPlus, tap the blinks again, choose <strong>Near Base Seed</strong> and <strong>Search</strong>: it only looks after your base
+   seed, so it takes seconds. Then go on from <a href="#choose">step 3</a>.</li>
+</ol>
+<p>What the TID you got says:</p>
+<ul>
+<li><strong>A row or two from your target:</strong> the last A was early or late. <strong>Update</strong> takes care of it.</li>
+<li><strong>"not near the target":</strong> the opening went wrong (a press missed, a tap off, the wrong protagonist). Keep the
+  calibration and try again.</li>
+</ul>
+<p>Only save once your trainer card shows the ID you wanted.</p>
+
+<p class="pagemeta">Written for PokeFinderPlus 4.4.2-plus.3 (Gen 6 → IDs) and PokeTimerPlus 0.3.0 (3DS → XY TID). Last checked 2026-12-10. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

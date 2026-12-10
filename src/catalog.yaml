@@ -435,14 +435,15 @@ gens:
             level: "intermediate"
             summary: "Time the new-game blinks."
             tools: "PokeFinderPlus Gen 6 IDs, PokeTimerPlus 3DS → XY TID"
-            live: false
+            gap: "drafted 2026-12-10; Victor hit his Y ID with PFP + PTP on 2026-11-12 with the old (6genTidSearch) timeline; 0.3.0 default (game timeline) not yet run on a console: status method-proven until it is"
+            live: true
           - slug: "oras-sid-tsv"
             title: "Find your SID and TSV (ORAS)"
             level: "beginner"
             summary: "On a new Omega Ruby or Alpha Sapphire save."
             tools: "PokeFinderPlus Gen 6 IDs"
-            gap: "not yet done on retail"
-            live: false
+            gap: "drafted 2026-12-10; Victor found his Alpha Sapphire IDs with PokeFinderPlus"
+            live: true
           - slug: "shiny-reshiram-zekrom"
             title: "Shiny Reshiram and Zekrom"
             level: "intermediate"
