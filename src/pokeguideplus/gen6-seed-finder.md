@@ -13,7 +13,7 @@ over every seed finds your *base seed*. Then, on every boot, a **Quick search** 
 guide tells you which fossils to revive and when.
 
 Work out each Pokémon's IVs from its stats with the [IV Calculator](/pokeguideplus/iv-calculator/) (**IV Calculator**
-button on each row). At level 20 ranges like 25–29 are normal: the Seed Finder takes them as they are.
+button on each row; it opens on the fossil and level picked in the window). At level 20 ranges like 25–29 are normal: the Seed Finder takes them as they are.
 
 ## Settings {#settings}
 
