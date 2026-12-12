@@ -37,6 +37,12 @@ general:
     title: IV Calculator
     summary: Work out IVs from stats, with Rare Candies or the Pokémon you defeat (EVs), Gen 3 to 8.
     live: true
+  - slug: gen6-seed-finder
+    title: Gen 6 Seed Finder
+    summary: Your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils, then the timer frame of the next revival.
+    tools: PokeFinderPlus Gen 6 Seed Finder (IVs), PokeTimerPlus
+    replaces: poke6-seed-finder, gen6-gpu-tools
+    live: true
   - slug: variable-targets
     title: Variable targets
     summary: Timing a target you only learn once the timer is running (Teachy TV, Jirachi, Paint).
