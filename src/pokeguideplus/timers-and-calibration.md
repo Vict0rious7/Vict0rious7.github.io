@@ -1,8 +1,8 @@
 ---
 description: How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.
 toc: true
-written_for: PokeTimerPlus 0.3.0 (0.2.0 where it differs)
-checked: 2026-12-06
+written_for: PokeTimerPlus 0.3.2 (0.2.0 where it differs)
+checked: 2026-12-12
 ---
 
 Every guide on this site uses [PokeTimerPlus](/poketimerplus/) to time the final press. This page covers what is the
@@ -62,6 +62,28 @@ often helps.
 
 **Save to profile** keeps the calibration of that RNG for next time, so your next target of the same kind starts
 close.
+
+## Continuous targets (Custom) {#continuous}
+
+The **Custom** timer on every tab has a **Continuous** mode: the clock starts at the reset and keeps running, and the
+beeps end on each target you type (in frames or ms).
+
+- **PokeTimerPlus 0.3.2 and later:** type the targets before **Start** (Enter after each). They stay for every start,
+  so a soft reset doesn't mean typing them again, and **Save to profile** keeps them for next time. Targets typed while
+  it runs count for that run only.
+- **Earlier versions:** targets can only be typed while it runs.
+
+## The 3DS clock {#clock}
+
+PokeTimerPlus 0.3.2 and later show a clock on the **3DS** tab, under the timer: **3DS clock / PokeGear clock (VC
+Crystal)**. It replaces a stopwatch when a method needs the console's (or Crystal's Pokégear's) seconds.
+
+1. Type the time the clock shows (hours and minutes).
+2. Press **Minute changed** at the moment its minute changes. It now shows that time to the tenth of a second, apart
+   from any timer.
+3. Each **Start** writes the time of the reset under it, to the millisecond (after the pre-timer, if it's on).
+
+It's as exact as your press on **Minute changed**: a few tenths of a second.
 
 ## Beeps {#beeps}
 

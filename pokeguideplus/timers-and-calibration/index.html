@@ -14,7 +14,7 @@
 <link rel="icon" href="/img/pokeguideplus.svg">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/guides.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Timers and calibration", "description": "How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.", "url": "https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-06"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Timers and calibration", "description": "How to set up PokeTimerPlus for Pokémon RNG on GBA and DS games, start the timer, press on the beeps, and correct your calibration after a miss.", "url": "https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-12"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Timers and calibration", "item": "https://vict0rious7.github.io/pokeguideplus/timers-and-calibration/"}]}</script>
 </head>
 <body class="guide-page kind-general">
@@ -31,6 +31,8 @@
 <li><a href="#fields">The fields</a></li>
 <li><a href="#attempt">One attempt</a></li>
 <li><a href="#correct">Correcting the timer</a></li>
+<li><a href="#continuous">Continuous targets (Custom)</a></li>
+<li><a href="#clock">The 3DS clock</a></li>
 <li><a href="#beeps">Beeps</a></li>
 </ul>
 </div>
@@ -115,11 +117,30 @@ reaction spread. If you keep landing one early, then one late, around the target
 often helps.</p>
 <p><strong>Save to profile</strong> keeps the calibration of that RNG for next time, so your next target of the same kind starts
 close.</p>
+<h2 id="continuous">Continuous targets (Custom)<a class="headerlink" href="#continuous" title="Link to this section">#</a></h2>
+<p>The <strong>Custom</strong> timer on every tab has a <strong>Continuous</strong> mode: the clock starts at the reset and keeps running, and the
+beeps end on each target you type (in frames or ms).</p>
+<ul>
+<li><strong>PokeTimerPlus 0.3.2 and later:</strong> type the targets before <strong>Start</strong> (Enter after each). They stay for every start,
+  so a soft reset doesn't mean typing them again, and <strong>Save to profile</strong> keeps them for next time. Targets typed while
+  it runs count for that run only.</li>
+<li><strong>Earlier versions:</strong> targets can only be typed while it runs.</li>
+</ul>
+<h2 id="clock">The 3DS clock<a class="headerlink" href="#clock" title="Link to this section">#</a></h2>
+<p>PokeTimerPlus 0.3.2 and later show a clock on the <strong>3DS</strong> tab, under the timer: <strong>3DS clock / PokeGear clock (VC
+Crystal)</strong>. It replaces a stopwatch when a method needs the console's (or Crystal's Pokégear's) seconds.</p>
+<ol>
+<li>Type the time the clock shows (hours and minutes).</li>
+<li>Press <strong>Minute changed</strong> at the moment its minute changes. It now shows that time to the tenth of a second, apart
+   from any timer.</li>
+<li>Each <strong>Start</strong> writes the time of the reset under it, to the millisecond (after the pre-timer, if it's on).</li>
+</ol>
+<p>It's as exact as your press on <strong>Minute changed</strong>: a few tenths of a second.</p>
 <h2 id="beeps">Beeps<a class="headerlink" href="#beeps" title="Link to this section">#</a></h2>
 <p>In <strong>Settings</strong>: the number of beeps per target, the interval between them, the sound, the output device and an
 optional screen flash. Use the same settings for every attempt: changing the rhythm changes where you press.</p>
 
-<p class="pagemeta">Written for PokeTimerPlus 0.3.0 (0.2.0 where it differs). Last checked 2026-12-06. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+<p class="pagemeta">Written for PokeTimerPlus 0.3.2 (0.2.0 where it differs). Last checked 2026-12-12. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
 </main>
 <footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
 </body>
