@@ -5,6 +5,8 @@ written_for: PokeFinderPlus master after 4.4.2-plus.3 (not released yet) and Pok
 checked: 2026-12-12
 ---
 
+*This Seed Finder comes with the next PokeFinderPlus release after 4.4.2-plus.3.*
+
 In X, Y, Omega Ruby and Alpha Sapphire you read the game's seed from Pokémon you get right after booting, usually
 fossils. PokeFinderPlus's **Gen 6 → Seed Finder (IVs)** does it in two steps. First, once per save, a **Full search**
 over every seed finds your *base seed*. Then, on every boot, a **Quick search** finds that boot's seed in seconds. Each
