@@ -43,28 +43,32 @@ guide tells you which fossils to revive and when.</p>
 button on each row). At level 20 ranges like 25–29 are normal: the Seed Finder takes them as they are.</p>
 <h2 id="settings">Settings<a class="headerlink" href="#settings" title="Link to this section">#</a></h2>
 <p><strong>Game</strong> (X / Y or Omega Ruby / Alpha Sapphire), <strong>Pokemon</strong> (the fossil you revive, Aerodactyl by default), then
-<strong>Full search</strong> or <strong>Quick search</strong>.</p>
+<strong>Full search</strong> or <strong>Quick search</strong>. <strong>Method</strong> stays on <strong>PokeTimerPlus beeps</strong>: you type the beeps you revived on, and
+the Seed Finder works out the frames. <strong>Frames (old guides)</strong> is for the older guides' frame windows.</p>
+<p>The beeps assume this timing, measured on a 2DS: start PokeTimerPlus as you press A on the HOME Menu, press
+<strong>Continue</strong> on the 720 beep, and finish the scientist's dialogue on each revival beep. Each revival then lands 660
+frames before its beep (± 50 is searched).</p>
 <h2 id="full-search">Full search: your base seed<a class="headerlink" href="#full-search" title="Link to this section">#</a></h2>
-<p>Revive two fossils on one boot, each on a PokeTimerPlus beep, with no menu in between. Then fill in:</p>
+<p>Revive two fossils on one boot, on two beeps (1800 and 3000 by default), with no menu in between. Note the boot's
+<strong>Start</strong> time from PokeTimerPlus's 3DS clock. Then fill in:</p>
 <ol>
-<li><strong>Pokemon 1</strong>: <strong>Min IVs</strong> and <strong>Max IVs</strong> (the IV Calculator fills both), <strong>Frames</strong> around the first revival.</li>
-<li><strong>Pokemon 2</strong>: its IVs, then <strong>Frames</strong> → <strong>Gap after Pokemon 1</strong>. Type the timer frames between your two beeps
-   (for example 1200). The tool adds the frames the first revival uses and takes off what the revival scene loses
-   (the row reads <em>Frame 1 + 1200 + 11 − 15 ± 5</em>). Keep <strong>± 5</strong>; widen it if nothing comes up.</li>
-<li><strong>Search.</strong> It goes through all 4 billion seeds, which takes a few minutes. The narrower the <strong>Frames</strong> of
-   Pokémon 1, the faster it runs.</li>
+<li><strong>Pokemon 1</strong>: <strong>Min IVs</strong> and <strong>Max IVs</strong> (the IV Calculator fills both), and its <strong>Beep</strong>.</li>
+<li><strong>Pokemon 2</strong>: its IVs and its <strong>Beep</strong>. Keep <strong>± 5</strong>; widen it if nothing comes up.</li>
+<li><strong>Search.</strong> It goes through all 4 billion seeds in under 4 minutes on a recent Mac.</li>
 </ol>
-<p>Several rows usually come up. Use the <a href="#filters">filters</a> to keep the one that matches both Pokémon. Its <strong>Seed</strong> is
-your base seed: write it down.</p>
+<p>Several rows usually come up. Use the <a href="#filters">filters</a> to keep the one that matches both Pokémon, select it, and
+click <strong>Set as Base Seed…</strong>. Type that boot's <strong>Start</strong> (a pasted HH:MM:SS.mmm works) and its date. The Seed Finder
+switches to the Quick search with that base seed, and remembers it.</p>
 <h2 id="quick-search">Quick search: this boot's seed<a class="headerlink" href="#quick-search" title="Link to this section">#</a></h2>
-<p>On each later boot, revive one fossil on a beep, read it, and fill in:</p>
+<p>On each later boot, note the boot's Start, revive one fossil on Beep 1, read it, and fill in:</p>
 <ol>
-<li><strong>Base seed</strong>: the one from the Full search (PokeFinderPlus remembers it).</li>
-<li><strong>Min IVs</strong>, <strong>Max IVs</strong>, <strong>Frames</strong> around the revival.</li>
-<li><strong>Search</strong>. 18 hours of boot time take a few seconds.</li>
+<li><strong>This Start</strong>: the date and the Start of this boot. <strong>Base seed</strong> and <strong>Base Start</strong> are already there.</li>
+<li><strong>Min IVs</strong>, <strong>Max IVs</strong>. The <strong>Beep</strong> is the same as Beep 1.</li>
+<li><strong>Search</strong>. It takes about a second.</li>
 </ol>
-<p>The seed grows by one every millisecond, so <strong>Time since base seed</strong> tells rows apart. In the
-<a href="#filters">filters</a>, type the time between the base seed's boot and this boot (h:mm:ss.zzz) and keep <strong>± 1.5 s</strong>.</p>
+<p>The seed grows by one every millisecond after the base seed's boot. The two Starts give <strong>Time since base seed</strong>, with
+<strong>± 1.5 s</strong> in the <a href="#filters">filters</a>, across midnight and other days too. Without a Base Start, type that time in
+the filter yourself; the search then covers <strong>Search up to</strong> hours of boot time.</p>
 <h2 id="filters">Filters<a class="headerlink" href="#filters" title="Link to this section">#</a></h2>
 <p>The filters apply to the rows at once, with no new search: <strong>Nature</strong>, <strong>Ability</strong>, <strong>Gender</strong> and
 <strong>Characteristic</strong> for each Pokémon, and <strong>Time since base seed</strong> in a Quick search. The characteristic narrows the
@@ -73,8 +77,7 @@ most. Click a column header to sort by it.</p>
 <p>After a Quick search, the <strong>PokeTimerPlus</strong> box gives the timer frame for a fossil you aim at in <strong>Gen 6 → Static</strong>
 (Fossils, with this boot's seed):</p>
 <ol>
-<li>Click the row of the Pokémon you just read.</li>
-<li><strong>Revival Beep</strong>: the PokeTimerPlus frame you revived it on (1800 by default).</li>
+<li>Click the row of the Pokémon you just read. Its beep is the Quick search's <strong>Beep</strong>.</li>
 <li><strong>Path Cost</strong>: the frames lost between the two revivals, from the revival scene and your menu path (162 by
    default, measured on a 2DS with a buttons-only path).</li>
 <li><strong>Static Advance</strong>: the advance you aim at in Static.</li>
@@ -82,7 +85,7 @@ most. Click a column header to sort by it.</p>
 <p><strong>Target Frame</strong> is the PokeTimerPlus frame to revive the next fossil on. If you miss, the advance you hit tells you
 how far off your <strong>Path Cost</strong> is.</p>
 
-<p class="pagemeta">Written for PokeFinderPlus after 4.4.2-plus.3 (master, not released yet) and PokeTimerPlus 0.3.2. Last checked 2026-12-12. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+<p class="pagemeta">Written for PokeFinderPlus master after 4.4.2-plus.3 (not released yet) and PokeTimerPlus 0.3.2. Last checked 2026-12-12. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
 </main>
 <footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
 </body>
