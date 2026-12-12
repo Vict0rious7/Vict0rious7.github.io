@@ -53,7 +53,8 @@ the filter yourself; the search then covers **Search up to** hours of boot time.
 ## Filters {#filters}
 
 The filters apply to the rows at once, with no new search: **Nature**, **Ability**, **Gender** and
-**Characteristic** for each Pokémon, and **Time since base seed** in a Quick search. The characteristic narrows the
+**Characteristic** for each Pokémon, and **Time since base seed** in a Quick search. The IV Calculator fills that
+Pokémon's **Nature** and **Characteristic** for you; pick **Ability** and **Gender**. The characteristic narrows the
 most. Click a column header to sort by it.
 
 ## Time the next revival {#timer}
