@@ -47,8 +47,9 @@ On each later boot, note the boot's Start, revive one fossil on Beep 1, read it,
 3. **Search**. It takes about a second.
 
 The seed grows by one every millisecond after the base seed's boot. The two Starts give **Time since base seed**, with
-**± 1.5 s** in the [filters](#filters), across midnight and other days too. Without a Base Start, type that time in
-the filter yourself; the search then covers **Search up to** hours of boot time.
+**± 1.5 s** in the [filters](#filters), across midnight and other days too. **Search up to** is only a fallback,
+from the old method: it shows when a Start is missing (an old base seed, or a boot whose Start you didn't note). Type
+the time into the filter yourself; the search then covers that many hours of boot time.
 
 ## Filters {#filters}
 
