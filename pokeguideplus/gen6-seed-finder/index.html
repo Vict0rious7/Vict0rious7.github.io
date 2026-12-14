@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gen 6 Seed Finder · PokeGuidePlus</title>
-<meta name="description" content="Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils with PokeFinderPlus&#x27;s Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.">
+<meta name="description" content="Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils (or, in X and Y, wild catches) with PokeFinderPlus&#x27;s Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.">
 <link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/gen6-seed-finder/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Gen 6 Seed Finder · PokeGuidePlus">
-<meta property="og:description" content="Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils with PokeFinderPlus&#x27;s Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.">
+<meta property="og:description" content="Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils (or, in X and Y, wild catches) with PokeFinderPlus&#x27;s Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.">
 <meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/gen6-seed-finder/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/img/pokeguideplus.svg">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/guides.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Gen 6 Seed Finder", "description": "Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils with PokeFinderPlus's Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/gen6-seed-finder/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-12"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Gen 6 Seed Finder", "description": "Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils (or, in X and Y, wild catches) with PokeFinderPlus's Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/gen6-seed-finder/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-14"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Gen 6 Seed Finder", "item": "https://vict0rious7.github.io/pokeguideplus/gen6-seed-finder/"}]}</script>
 </head>
 <body class="guide-page kind-general">
@@ -30,6 +30,7 @@
 <li><a href="#settings">Settings</a></li>
 <li><a href="#full-search">Full search: your base seed</a></li>
 <li><a href="#quick-search">Quick search: this boot's seed</a></li>
+<li><a href="#from-wild">Quick search from wild Pokémon (X and Y)</a></li>
 <li><a href="#filters">Filters</a></li>
 <li><a href="#timer">Time the next revival</a></li>
 </ul>
@@ -71,6 +72,20 @@ switches to the Quick search with that base seed, and remembers it.</p>
 <strong>± 1.5 s</strong> in the <a href="#filters">filters</a>, across midnight and other days too. <strong>Search up to</strong> is only a fallback,
 from the old method: it shows when a Start is missing (an old base seed, or a boot whose Start you didn't note). Type
 the time into the filter yourself; the search then covers that many hours of boot time.</p>
+<h2 id="from-wild">Quick search from wild Pokémon (X and Y)<a class="headerlink" href="#from-wild" title="Link to this section">#</a></h2>
+<p>Away from the fossil lab, <strong>Gen 6 → Seed Finder (Save)</strong> with <strong>Mode</strong> on <strong>Base Seed</strong> finds a boot's seed from the
+wild Pokémon you catch. It uses the same base seed as the Seed Finder (IVs) (the one you set with <strong>Set as Base
+Seed…</strong>), so a save only needs its Full search once.</p>
+<ol>
+<li><strong>Base Seed</strong> and <strong>Base Start</strong> are already there. Fill in <strong>This Start</strong>: this boot's date and Start.</li>
+<li><strong>Pokemon 1</strong>: the species, its <strong>Level</strong>, its six stats and <strong>Nature</strong> (the IVs are worked out from them), then
+   <strong>Ability</strong> and <strong>Gender</strong> if you know them. <strong>Advance</strong> is the advance you think you caught it on, with <strong>Advance ±</strong>
+   around it; each guide tells you what to type.</li>
+<li>Tick <strong>Pokemon 2</strong> for a second catch on the same boot, with <strong>After Pokemon 1</strong>: how many advances later it came.
+   One Pokémon can leave a few rows; two almost always leave one. <strong>Expected Matches</strong> tells you before you search.</li>
+<li><strong>Clock Min</strong> and <strong>Clock Max</strong> (−200 and 600 ms by default) are how far the boot's seed may land from what the two
+   Starts give. Widen them if nothing comes up.</li>
+</ol>
 <h2 id="filters">Filters<a class="headerlink" href="#filters" title="Link to this section">#</a></h2>
 <p>The filters apply to the rows at once, with no new search: <strong>Nature</strong>, <strong>Ability</strong>, <strong>Gender</strong> and
 <strong>Characteristic</strong> for each Pokémon, and <strong>Time since base seed</strong> in a Quick search. The IV Calculator fills that
@@ -88,7 +103,7 @@ most. Click a column header to sort by it.</p>
 <p><strong>Target Frame</strong> is the PokeTimerPlus frame to revive the next fossil on. If you miss, the advance you hit tells you
 how far off your <strong>Path Cost</strong> is.</p>
 
-<p class="pagemeta">Written for PokeFinderPlus master after 4.4.2-plus.3 (not released yet) and PokeTimerPlus 0.3.2. Last checked 2026-12-12. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+<p class="pagemeta">Written for PokeFinderPlus master after 4.4.2-plus.3 (not released yet) and PokeTimerPlus 0.3.2. Last checked 2026-12-14. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
 </main>
 <footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
 </body>
