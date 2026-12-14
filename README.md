@@ -15,6 +15,7 @@ Retail RNG guides for PokeFinderPlus and PokeTimerPlus, live at https://vict0rio
 
 - Sources: `src/pokeguideplus/<section>/<guide>/index.md` (+ `<page>.md` for multi-page guides), front matter in YAML. `credit:` (one line of inline Markdown) credits a method that isn't retailrng's, in the grey line at the bottom of the page.
 - `src/catalog.yaml`: every guide, live or not, by generation and game. Only `live: true` guides are built; a game page is built once it has one.
+- A live page that moves keeps its old URL: add `old: new` under `redirects:` in the catalog (never remove one). The build writes a page at the old URL that forwards, `#anchor` included.
 - `src/app-links.txt`: every guide URL an app links to. Never remove a line: old app builds keep those links.
 - Build (also rewrites the guide part of `sitemap.xml` and fails on any broken internal link or app anchor):
 
