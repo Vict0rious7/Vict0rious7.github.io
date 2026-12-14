@@ -2,7 +2,8 @@
 """Build PokeGuidePlus: src/catalog.yaml + src/pokeguideplus/**/*.md -> pokeguideplus/**/index.html.
 
 Pages: the hub (general pages, then every generation and game), one page per game (generated from the catalog, with
-an optional intro), and one page per live guide (+ its extra pages). Also rewrites the /pokeguideplus/ part of
+an optional intro), one page per live guide (+ its extra pages), and a forwarding page at each old URL of a page that
+moved (catalog `redirects:`, kept out of the sitemap). Also rewrites the /pokeguideplus/ part of
 sitemap.xml and checks every internal link and every anchor the apps link to (src/app-links.txt).
 
     .venv/bin/python tools/build_guides.py          # build + checks
@@ -307,18 +308,41 @@ def render(page, catalog):
 """
 
 
+def render_redirect(old, new):
+    """A page left at a moved page's old URL: forwards to the new one, keeping the #anchor."""
+    to = SITE + new
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved · {NAME}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{to}">
+<meta http-equiv="refresh" content="0; url={new}">
+<script>location.replace({json.dumps(new)} + location.hash)</script>
+</head>
+<body>
+<p>This page moved to <a href="{new}">{to}</a>.</p>
+</body>
+</html>
+"""
+
+
 # ------------------------------------------------------------------ checks and output
 
 def ids_in(doc):
     return set(re.findall(r'\bid="([^"]+)"', doc))
 
 
-def check(built):
+def check(built, redirects):
     errors = []
+    for old, new in redirects.items():
+        if new not in built or new in redirects:
+            errors.append(f"redirect {old} -> {new}: no such page")
     for url, doc in built.items():
         for href in re.findall(r'href="(/pokeguideplus/[^"]*|#[^"]+)"', doc):
             target, _, frag = href.partition("#")
-            target = target or url
+            target = redirects.get(target or url, target or url)
             if target not in built:
                 errors.append(f"{url}: link to missing page {href}")
             elif frag and frag not in ids_in(built[target]):
@@ -328,7 +352,7 @@ def check(built):
         if not line or line.startswith("#"):
             continue
         target, _, frag = line.partition("#")
-        doc = built.get(target)
+        doc = built.get(redirects.get(target, target))
         static = ROOT / target.strip("/") / "index.html"
         if doc is None and target.endswith("/") and static.is_file():
             doc = static.read_text(encoding="utf-8")  # a plain page (an app's own page, e.g. /pokegiftplus/)
@@ -360,7 +384,12 @@ def main():
     if missing:
         sys.exit("Live pages without a source file:\n  " + "\n  ".join(missing))
     built = {p["url"]: render(p, catalog) for p in pages}
-    errors = check(built)
+    redirects = catalog.get("redirects") or {}
+    clash = [old for old in redirects if old in built]
+    if clash:
+        sys.exit("Redirect from a page that exists: " + ", ".join(clash))
+    built.update({old: render_redirect(old, new) for old, new in redirects.items()})
+    errors = check(built, redirects)
     for e in errors:
         print("ERROR", e)
     if errors:
@@ -376,8 +405,9 @@ def main():
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_text(doc, encoding="utf-8")
         if not DRAFTS:
-            write_sitemap(list(built))
-    print(f"{'Checked' if only_check else 'Built'} {len(built)} pages, all links and app anchors resolve.")
+            write_sitemap([u for u in built if u not in redirects])
+    print(f"{'Checked' if only_check else 'Built'} {len(built) - len(redirects)} pages and {len(redirects)} redirect{'' if len(redirects) == 1 else 's'}, "
+          "all links and app anchors resolve.")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,8 @@
 #
 # URLs: /pokeguideplus/<general slug>/   /pokeguideplus/<game>/   /pokeguideplus/<game>/<guide>/[<page>/]
 # Game slugs follow retailrng.com's (rs, frlg, emerald, dppt, hgss, bw, xyoras, smusum, ss, bdsp, pla), so links
-# from there map one to one. Once a guide is live its slug never changes (apps and other sites link to it).
+# from there map one to one. Once a guide is live its URL keeps working (apps and other sites link to it): a page that
+# moves leaves a redirect (redirects: at the end).
 #
 # Guide fields:
 #   level: beginner | intermediate | advanced | reference
@@ -13,6 +14,8 @@
 #   also: other game slugs whose page lists this guide too
 #   pages: extra pages of a multi-page guide (the first page is the guide's own index.md)
 # Sources: src/pokeguideplus/<general slug>.md, <game>/index.md (optional intro), <game>/<guide>/index.md (+ <page>.md)
+# redirects: old URL -> new URL, for a live page that moved. Never remove one (links and old app builds keep
+# the old URL); the build writes a small page there that forwards, #anchor included, and checks the target.
 
 levels:
   beginner: Beginner
@@ -36,12 +39,6 @@ general:
   - slug: iv-calculator
     title: IV Calculator
     summary: Work out IVs from stats, with Rare Candies or the Pokémon you defeat (EVs), Gen 3 to 8.
-    live: true
-  - slug: gen6-seed-finder
-    title: Gen 6 Seed Finder
-    summary: Your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils, then the timer frame of the next revival.
-    tools: PokeFinderPlus Gen 6 Seed Finder (IVs), PokeTimerPlus
-    replaces: poke6-seed-finder, gen6-gpu-tools
     live: true
   - slug: variable-targets
     title: Variable targets
@@ -418,6 +415,13 @@ gens:
         title: X, Y, Omega Ruby and Alpha Sapphire
         platform: 3DS
         guides:
+          - slug: "seed-finder"
+            title: "Seed Finder"
+            level: "beginner"
+            summary: "Your seed from revived fossils, then the timer frame of the next revival."
+            tools: "PokeFinderPlus Gen 6 Seed Finder (IVs), PokeTimerPlus"
+            replaces: "poke6-seed-finder, gen6-gpu-tools"
+            live: true
           - slug: "tsv"
             title: "Find your TSV"
             level: "beginner"
@@ -493,3 +497,6 @@ gens:
         title: "Legends Arceus"
         platform: "Switch"
         guides: []
+
+redirects:
+  /pokeguideplus/gen6-seed-finder/: /pokeguideplus/xyoras/seed-finder/   # moved 2026-12-14 (Gen 6 guides into X/Y/ORAS)
