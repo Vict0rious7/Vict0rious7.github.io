@@ -21,12 +21,12 @@ your last press. This guide times every attempt from the **Reset** of the Virtua
 ## Video tutorial {#video}
 
 The whole method in under eight minutes, on a real hunt: preparing the save, setting up both apps, one attempt press
-by press, calibration and the hunt. The shiny attempt then plays in real time, with the A and B presses shown on
-screen. The written pages below have every detail.
+by press, calibration and the hunt. The shiny attempt then plays in real time (only the 30-second wait for the last beep
+at 2×), with the A and B presses shown on screen. The written pages below have every detail.
 
 <video class="guide-video" controls preload="metadata" playsinline poster="/media/shiny-celebi-crystal-vc.jpg">
   <source src="/media/shiny-celebi-crystal-vc.mp4" type="video/mp4">
-  <a href="/media/shiny-celebi-crystal-vc.mp4">Watch the video (MP4, 28 MB)</a>
+  <a href="/media/shiny-celebi-crystal-vc.mp4">Watch the video (MP4, 27 MB)</a>
 </video>
 
 Recorded with PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.2.
