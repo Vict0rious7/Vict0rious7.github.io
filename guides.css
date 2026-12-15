@@ -43,3 +43,4 @@ header.site nav{display:flex;gap:18px;font-weight:500;font-size:.95rem}header.si
 .guide-list li:first-child{border-top:0}.guide-list .t{font-weight:600;grid-column:1}.guide-list .tag{grid-column:2;grid-row:1;margin:0!important;align-self:center}
 .guide-list .s{grid-column:1/-1;color:var(--muted);font-size:.93rem}.guide-list li.planned{opacity:.6}.guide-list li.planned .t{color:var(--text)}
 .draftnote{margin:16px 0 0;padding:8px 12px;border-radius:8px;background:#fff3bf;color:#5c4400;font-size:.85rem}
+.guide-video{display:block;width:100%;max-width:560px;height:auto;aspect-ratio:1/1;margin:12px 0 6px;border-radius:12px;border:1px solid var(--border);background:#000}

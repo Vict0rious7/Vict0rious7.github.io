@@ -6,7 +6,7 @@ facts:
   Languages: French, German, Italian, Spanish and English. Not Japanese
 toc: true
 written_for: PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.0
-checked: 2026-12-10
+checked: 2026-12-15
 ---
 
 The Celebi at the Ilex Forest shrine is made the moment the event starts, so its
@@ -17,6 +17,19 @@ your last press. This guide times every attempt from the **Reset** of the Virtua
 !!! note "Which PokeFinderPlus"
     This guide needs PokeFinderPlus 4.4.2-plus.3 or later, which ships the Celebi tables, and PokeTimerPlus 0.3.0 or
     later. In 4.4.2-plus.2 the Celebi window still asks for your game files and works differently.
+
+## Video tutorial {#video}
+
+The whole method in six minutes, on a real hunt: preparing the save, setting up both apps, one attempt press by press,
+calibration and the hunt. The written pages below have every detail.
+
+<video class="guide-video" controls preload="metadata" playsinline poster="/media/shiny-celebi-crystal-vc.jpg">
+  <source src="/media/shiny-celebi-crystal-vc.mp4" type="video/mp4">
+  <a href="/media/shiny-celebi-crystal-vc.mp4">Watch the video (MP4, 20 MB)</a>
+</video>
+
+Recorded with PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.2.
+[Open the video on its own](/media/shiny-celebi-crystal-vc.mp4).
 
 ## How it works {#how}
 
