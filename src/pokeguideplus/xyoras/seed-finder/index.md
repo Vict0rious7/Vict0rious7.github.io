@@ -1,11 +1,11 @@
 ---
 description: Find your X, Y, Omega Ruby or Alpha Sapphire seed from revived fossils (or, in X and Y, wild catches) with PokeFinderPlus's Gen 6 Seed Finder (IVs), then time the next revival with PokeTimerPlus.
 toc: true
-written_for: PokeFinderPlus master after 4.4.2-plus.3 (not released yet) and PokeTimerPlus 0.3.2
-checked: 2026-12-14
+written_for: the next PokeFinderPlus (after 4.4.2-plus.3) and PokeTimerPlus (after 0.3.2), not released yet
+checked: 2026-12-16
 ---
 
-*This Seed Finder comes with the next PokeFinderPlus release after 4.4.2-plus.3.*
+*This Seed Finder and its timer come with the next releases: PokeFinderPlus after 4.4.2-plus.3, PokeTimerPlus after 0.3.2.*
 
 In X, Y, Omega Ruby and Alpha Sapphire you read the game's seed from Pokémon you get right after booting, usually
 fossils. PokeFinderPlus's **Gen 6 → Seed Finder (IVs)** does it in two steps. First, once per save, a **Full search**
@@ -21,14 +21,32 @@ button on each row; it opens on the fossil and level picked in the window). At l
 **Full search** or **Quick search**. **Method** stays on **PokeTimerPlus beeps**: you type the beeps you revived on, and
 the Seed Finder works out the frames. **Frames (old guides)** is for the older guides' frame windows.
 
-The beeps assume this timing, measured on a 2DS: start PokeTimerPlus as you press A on the HOME Menu, press
-**Continue** on the 720 beep, and finish the scientist's dialogue on each revival beep. Each revival then lands 660
-frames before its beep (± 50 is searched).
+## Boot on the beeps {#boot}
+
+In PokeTimerPlus, pick **3DS → Full Search**. Its beeps are the same for the four games:
+
+| Beep | Press |
+|---|---|
+| **1000** | A on the title screen |
+| **2400** | the last A of the scientist's dialogue, first fossil |
+| **3600** | the same, second fossil |
+
+1. Save in front of the scientist who revives fossils, then close the game.
+2. Press A on the game in the HOME Menu and **Start** in PokeTimerPlus at the same moment.
+3. **X and Y:** press nothing until the first beep. **Omega Ruby and Alpha Sapphire:** press A once to skip the opening, then
+   nothing until the first beep.
+4. Press A on the title screen on the first beep. This press makes the seed and starts the RNG. An A pressed too early counts
+   instead of it: close the game and start again.
+5. Press **Continue** whenever you like: its timing changes nothing.
+6. Talk to the scientist, wait on the last text box, and finish the dialogue on the beep. Don't nickname the Pokémon, and open no
+   menu before the next revival.
+
+The Seed Finder turns each beep into a range of frames for the game you picked (± 50).
 
 ## Full search: your base seed {#full-search}
 
-Revive two fossils on one boot, on two beeps (1800 and 3000 by default), with no menu in between. Note the boot's
-**Start** time from PokeTimerPlus's 3DS clock. Then fill in:
+[Boot on the beeps](#boot) and revive two fossils, on 2400 and 3600. Note the boot's **Start** time from PokeTimerPlus's 3DS
+clock. Then fill in:
 
 1. **Pokemon 1**: **Min IVs** and **Max IVs** (the IV Calculator fills both), and its **Beep**.
 2. **Pokemon 2**: its IVs and its **Beep**. Keep **± 5**; widen it if nothing comes up.
@@ -40,7 +58,7 @@ switches to the Quick search with that base seed, and remembers it.
 
 ## Quick search: this boot's seed {#quick-search}
 
-On each later boot, note the boot's Start, revive one fossil on Beep 1, read it, and fill in:
+On each later boot, [boot on the beeps](#boot) again, note its Start, revive one fossil on 2400, read it, and fill in:
 
 1. **This Start**: the date and the Start of this boot. **Base seed** and **Base Start** are already there.
 2. **Min IVs**, **Max IVs**. The **Beep** is the same as Beep 1.
@@ -80,7 +98,7 @@ After a Quick search, the **PokeTimerPlus** box gives the timer frame for a foss
 
 1. Click the row of the Pokémon you just read. Its beep is the Quick search's **Beep**.
 2. **Path Cost**: the frames lost between the two revivals, from the revival scene and your menu path (162 by
-   default, measured on a 2DS with a buttons-only path).
+   default, measured in X on a 2DS with a buttons-only path; Omega Ruby and Alpha Sapphire aren't measured yet).
 3. **Static Advance**: the advance you aim at in Static.
 
 **Target Frame** is the PokeTimerPlus frame to revive the next fossil on. If you miss, the advance you hit tells you
