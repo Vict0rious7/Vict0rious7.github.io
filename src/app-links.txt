@@ -19,3 +19,4 @@
 /pokeguideplus/crystal-vc/shiny-celebi/   # PokeFinderPlus, Guide ↗ in Gen 2 Celebi
 /pokeguideplus/crystal-vc/tid/   # PokeFinderPlus, Guide ↗ in Gen 2 IDs
 /pokeguideplus/bw/calibration/   # PokeFinderPlus, Guide ↗ in Gen 5 Tools → Profile Calibrator
+/pokeguideplus/xyoras/field-tinymt/   # PokeFinderPlus, Guide ↗ (Gen 6 Field TinyMT)

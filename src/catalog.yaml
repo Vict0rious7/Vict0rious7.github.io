@@ -447,6 +447,13 @@ gens:
             tools: "PokeFinderPlus Gen 6 IDs, PokeTimerPlus 3DS → XY TID"
             gap: "hit on retail Y (original 2DS) 2026-12-10 with PTP 0.3.0's timeline: boy, A press -1265 ms, blink offset 20; girl tries agree (Docs/Research/gen6-xy-rng/XY-TID-VIDEO-RESULTS.md)"
             live: true
+          - slug: "field-tinymt"
+            title: "Field TinyMT: read and aim"
+            level: "advanced"
+            summary: "Read the field RNG from your idle animation, then plan a shiny of the species you choose (Route 8)."
+            tools: "PokeFinderPlus Gen 6 Field TinyMT, PokeTimerPlus"
+            gap: "read proven on a retail 2DS (films 1-3, 2026-12-18); the aim only checked in an emulator; written for the next PFP"
+            live: true
           - slug: "oras-sid-tsv"
             title: "Find your SID and TSV (ORAS)"
             level: "beginner"

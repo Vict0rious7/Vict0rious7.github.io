@@ -84,6 +84,8 @@ Seed…**), so a save only needs its Full search once.
 4. **Clock Min** and **Clock Max** (−200 and 600 ms by default) are how far the boot's seed may land from what the two
    Starts give. Widen them if nothing comes up.
 
+With the seed known, the [Field TinyMT](/pokeguideplus/xyoras/field-tinymt/) window reads the field RNG and picks the species too.
+
 ## Filters {#filters}
 
 The filters apply to the rows at once, with no new search: **Nature**, **Ability**, **Gender** and
