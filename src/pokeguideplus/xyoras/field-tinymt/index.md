@@ -29,7 +29,7 @@ shows: that's what **Clock Min** and **Clock Max** cover. Changing the 3DS's dat
 ## Read: Searcher {#read}
 
 1. **Spot**: where you stand. **Ambrette Lab** is the fossil lab, after Continue. **Route 8** is the tall grass by the ledge,
-   after a battle; **Route 8 (Continue)** right after Continue.
+   after a battle; **Route 8 (After a Read)** after you read a Pokémon's summary from the X menu.
 2. **Seed From**: **3DS Clock** right after a boot, with your **Start** and **Clock Min** / **Clock Max** around it (−15000 and
    15000 ms by default). Once you know the boot's TinyMT seed, pick **Seed** and type it.
 3. **Draws Min** / **Draws Max**: leave the spot's defaults.
@@ -45,7 +45,7 @@ next reads instant.
 
 ## Aim: Generator {#aim}
 
-1. In the **Searcher**, double-click a Route 8 row: the **Generator** fills its TinyMT side.
+1. In the **Searcher**, double-click a Route 8 row: the **Generator** fills its TinyMT side and **After** (**Battle** or **Read**).
 2. **Map Image**: the timer frame of that first map image. **Now**: the timer frame you're at.
 3. **MT Seed**: this boot's seed. **Offset**: a turn pressed on timer frame f is found on advance f + Offset. Work it out
    from your last caught Pokémon: its advance minus the frame you pressed for it, minus what the catch cost.
