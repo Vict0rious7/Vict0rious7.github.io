@@ -14,7 +14,7 @@
 <link rel="icon" href="/img/pokeguideplus.svg">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/guides.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Field TinyMT: read and aim", "description": "Read X and Y's field TinyMT from your character's idle animation with PokeFinderPlus's Gen 6 Field TinyMT, then plan the presses for a shiny of the species you choose on Route 8.", "url": "https://vict0rious7.github.io/pokeguideplus/xyoras/field-tinymt/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-18"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Field TinyMT: read and aim", "description": "Read X and Y's field TinyMT from your character's idle animation with PokeFinderPlus's Gen 6 Field TinyMT, then plan the presses for a shiny of the species you choose on Route 8.", "url": "https://vict0rious7.github.io/pokeguideplus/xyoras/field-tinymt/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-19"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 6", "item": "https://vict0rious7.github.io/pokeguideplus/#gen6"}, {"@type": "ListItem", "position": 3, "name": "X, Y, Omega Ruby and Alpha Sapphire", "item": "https://vict0rious7.github.io/pokeguideplus/xyoras/"}, {"@type": "ListItem", "position": 4, "name": "Field TinyMT: read and aim", "item": "https://vict0rious7.github.io/pokeguideplus/xyoras/field-tinymt/"}]}</script>
 </head>
 <body class="guide-page kind-guide">
@@ -25,60 +25,80 @@
 <p class="lead">Read the field RNG from your idle animation, then plan a shiny of the species you choose (Route 8).</p>
 <div class="facts">
 <p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
-<dl><dt>Game</dt><dd>X, Y, Omega Ruby and Alpha Sapphire (3DS)</dd><dt>Level</dt><dd>Advanced</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 6 Field TinyMT, PokeTimerPlus</dd><dt>You need</dt><dd>X or Y on a 3DS or 2DS, PokeFinderPlus and PokeTimerPlus, your seed from the Seed Finder</dd><dt>Time</dt><dd>About 1 to 2 minutes of standing still per read</dd></dl>
+<dl><dt>Game</dt><dd>X, Y, Omega Ruby and Alpha Sapphire (3DS)</dd><dt>Level</dt><dd>Advanced</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 6 Field TinyMT, PokeTimerPlus</dd><dt>You need</dt><dd>X or Y on a 3DS or 2DS, PokeFinderPlus and PokeTimerPlus, your seed from the Seed Finder</dd><dt>Time</dt><dd>About 2 minutes of standing still per read</dd></dl>
 </div>
 
 <nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
 <ul>
 <li><a href="#clock">The 3DS clock</a></li>
+<li><a href="#hands">Your hands</a></li>
 <li><a href="#read">Read: Searcher</a></li>
 <li><a href="#aim">Aim: Generator</a></li>
 </ul>
 </div>
 </nav>
-<p><em>The Field TinyMT window comes with the next PokeFinderPlus release, after 4.4.2-plus.3.</em></p>
+<p><em>The Field TinyMT window comes with the next PokeFinderPlus release (after 4.4.2-plus.3); stretch taps with the next
+PokeTimerPlus (after 0.3.2).</em></p>
 <p>In X and Y, which Pokémon a turn in the grass finds comes from a second RNG, the field TinyMT. Your seed (the MT)
 decides whether it is shiny. Standing still, your character plays an idle animation every 12 to 15 seconds (on the boy,
 he reaches for his pocket). The gaps between them give the field TinyMT. PokeFinderPlus's <strong>Gen 6 → Field TinyMT</strong> reads
 it in the <strong>Searcher</strong> tab, then the <strong>Generator</strong> tab plans the presses that put the species you want on a shiny frame.</p>
-<p>Reading works on a retail 2DS (three filmed boots in the Ambrette fossil lab). The <strong>Generator</strong> has only been checked in an
-emulator so far, and only on Route 8.</p>
+<p>Reading works on a retail 2DS (filmed boots in the Ambrette fossil lab, and five reads on Route 8). The <strong>Generator</strong> has only
+been checked in an emulator so far, and only on Route 8.</p>
+<p><strong>Where you stand matters.</strong> Each patch of grass has its own set of things that use the field TinyMT. The first tall grass on
+Route 8 coming from Ambrette (<strong>First Grass</strong>) has only your character and one person; the grass by the ledge further up
+(<strong>Ledge</strong>) also has a 16-frame timer. Hunt on the <strong>bottom-left tile of the first grass</strong>: the cliff on your left is used to
+nudge the TinyMT (bumps).</p>
 <h2 id="clock">The 3DS clock<a class="headerlink" href="#clock" title="Link to this section">#</a></h2>
 <p>The game seeds the field TinyMT from the console's own clock when it boots, not from the date and time in System
 Settings. Use <strong>today's real date</strong> and the time PokeTimerPlus's 3DS clock showed when you pressed A in the HOME Menu
 (your Start). If you ever set the 3DS's time by hand, the game's clock can be several seconds off from what the HOME Menu
 shows: that's what <strong>Clock Min</strong> and <strong>Clock Max</strong> cover. Changing the 3DS's date doesn't matter.</p>
+<h2 id="hands">Your hands<a class="headerlink" href="#hands" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>Turns: press and hold, never tap.</strong> Held 0.1 s or more, however long, a turn always checks for a battle the same way.
+  Holding longer just walks on.</li>
+<li><strong>Left "until you stop":</strong> hold Left until the cliff stops you.</li>
+<li><strong>Bumps:</strong> on the bottom-left tile, facing the cliff, press Left the number of times the plan asks, at any rhythm, between its
+  two beeps. Each one moves the TinyMT by one, without any chance of a battle.</li>
+<li><strong>Stretch taps:</strong> in PokeTimerPlus, press <strong>Space</strong> the moment your character starts reaching for his pocket
+  (<a href="/pokeguideplus/timers-and-calibration/#stretch-taps">timers guide</a>).</li>
+</ul>
 <h2 id="read">Read: Searcher<a class="headerlink" href="#read" title="Link to this section">#</a></h2>
 <ol>
-<li><strong>Spot</strong>: where you stand. <strong>Ambrette Lab</strong> is the fossil lab, after Continue. <strong>Route 8</strong> is the tall grass by the ledge,
-   after a battle; <strong>Route 8 (After a Read)</strong> after you read a Pokémon's summary from the X menu.</li>
+<li><strong>Spot</strong>: where you stand and what you did last. <strong>Ambrette Lab</strong>: the fossil lab, after Continue. <strong>Route 8, First Grass
+   (After Moves)</strong>: the first grass after you walked around (the usual one when hunting). <strong>Route 8, First Grass</strong> and <strong>(After a
+   Read)</strong>: right after a battle, or after reading a Pokémon's summary from the X menu, without moving. <strong>Route 8, Ledge</strong>: the
+   same for the grass by the ledge.</li>
 <li><strong>Seed From</strong>: <strong>3DS Clock</strong> right after a boot, with your <strong>Start</strong> and <strong>Clock Min</strong> / <strong>Clock Max</strong> around it (−15000 and
    15000 ms by default). Once you know the boot's TinyMT seed, pick <strong>Seed</strong> and type it.</li>
-<li><strong>Draws Min</strong> / <strong>Draws Max</strong>: leave the spot's defaults.</li>
-<li><strong>Stretches</strong>: when each idle animation starts, in frames after the first image of the map, separated by spaces or commas.
-   A 60 fps phone film gives them to a frame; taps on PokeTimerPlus work with a wider <strong>Tolerance</strong>.</li>
-<li><strong>Search</strong>. Keep standing still and add stretches until one row is left. <strong>Next</strong> says when the next one should come:
-   if it does, the read is right.</li>
+<li><strong>Draws Min</strong> / <strong>Draws Max</strong>: leave the spot's defaults (30 to 6000 on Route 8).</li>
+<li><strong>Stretches</strong>: <strong>Get Taps</strong> takes your taps and your <strong>Start</strong> from PokeTimerPlus. In the lab or right after a battle, tap
+   once when the map appears, then on each stretch; after moves, tap only the stretches. You can also type frames from a film.</li>
+<li><strong>Search</strong>. With taps, count on about 10 stretches; keep tapping and press <strong>Get Taps</strong> and <strong>Search</strong> again until one
+   <strong>Draws</strong> value is left. <strong>Next</strong> says when the next stretch should come.</li>
 </ol>
-<p><strong>Settings:</strong> <strong>Tolerance</strong> is how far each stretch may be off (1.6 frames for a film). <strong>Delay Min</strong> / <strong>Delay Max</strong> is how
-late you see a stretch after the game draws it; changing <strong>Spot</strong> sets them. In the lab, <strong>Walkers</strong> holds the two walking
-people's start once a read has found it (the <strong>Walkers</strong> column). It's the same on every boot of that save, and it makes the
-next reads instant.</p>
+<p><strong>Settings:</strong> <strong>Tolerance</strong> is how far each stretch may be off (1.6 frames for a film; <strong>Get Taps</strong> sets 7 for taps). <strong>Delay
+Min</strong> / <strong>Delay Max</strong> is how late you see a stretch after the game draws it. In the lab, <strong>Walkers</strong> holds the two walking
+people's start once a read has found it: it's the same on every boot of that save and makes the next reads instant.</p>
 <h2 id="aim">Aim: Generator<a class="headerlink" href="#aim" title="Link to this section">#</a></h2>
 <ol>
-<li>In the <strong>Searcher</strong>, double-click a Route 8 row: the <strong>Generator</strong> fills its TinyMT side and <strong>After</strong> (<strong>Battle</strong> or <strong>Read</strong>).</li>
-<li><strong>Map Image</strong>: the timer frame of that first map image. <strong>Now</strong>: the timer frame you're at.</li>
-<li><strong>MT Seed</strong>: this boot's seed. <strong>Offset</strong>: a turn pressed on timer frame f is found on advance f + Offset. Work it out
-   from your last caught Pokémon: its advance minus the frame you pressed for it, minus what the catch cost.</li>
-<li><strong>Pokémon</strong>: the species you want. <strong>Max Frames</strong>: how far ahead to look (36000 frames, 10 minutes).</li>
-<li><strong>Generate</strong>. You get the presses in timer frames: one <strong>Step</strong>, four <strong>Turn</strong>, <strong>X</strong> to open the menu, <strong>X</strong> to close it,
-   then <strong>Aim</strong>, the turn that finds the Pokémon. The <strong>Aim</strong> row shows its advance, the species and the share of simulated
-   presses with normal hand errors that still find that species.</li>
+<li>In the <strong>Searcher</strong>, double-click a Route 8 row: the <strong>Generator</strong> fills its TinyMT side, <strong>Spot</strong> and <strong>After</strong>.</li>
+<li><strong>MT Seed</strong>: this boot's seed. <strong>Offset</strong>: a turn pressed on timer frame f is found on advance f + Offset. Work it out from
+   your last caught Pokémon: its advance minus the frame you pressed for it, minus what the catch cost.</li>
+<li><strong>Pokémon</strong>: the species you want. <strong>Tap Lag</strong>: how late your stretch taps come, in frames (18 to start). <strong>Max Frames</strong>: how
+   far ahead to look.</li>
+<li><strong>Generate</strong>, then <strong>Send</strong>: the plan's frames become targets of PokeTimerPlus's running timer.</li>
 </ol>
-<p>Step into the grass tile next to you, then turn up and down on the four <strong>Turn</strong> frames. Stay in the menu between the two
-<strong>X</strong>: the field TinyMT waits while it's open.</p>
+<p>At the first grass after moves, the plan is two rows: <strong>Bump ×k</strong> (press Left k times between its two frames) and <strong>Aim (Up)</strong>
+(hold Up on that beep). Its <strong>Rate</strong> is the share of the read's possibilities and normal hand errors that still find your
+species. If the plan is far away, keep tapping stretches and plan again: more taps, sooner plans.</p>
+<p><strong>Caught</strong> and <strong>Calibrate</strong>: if an aim finds another species (or no battle), pick what came and press <strong>Calibrate</strong>. It works out
+which <strong>Tap Lag</strong> values explain every aim so far and sets the middle one. An aim that finds the planned species tells it
+nothing: plans already hold for a tap lag 12 frames either way.</p>
+<p>At the ledge, the plan is a <strong>Step</strong>, four <strong>Turn</strong>, <strong>X</strong> twice (stay in the menu between them) and <strong>Aim</strong>, all after a battle or a read.</p>
 
-<p class="pagemeta">Written for the next PokeFinderPlus (after 4.4.2-plus.3), not released yet. Last checked 2026-12-18. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+<p class="pagemeta">Written for the next PokeFinderPlus (after 4.4.2-plus.3) and PokeTimerPlus (after 0.3.2), not released yet. Last checked 2026-12-19. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
 </main>
 <footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
 </body>

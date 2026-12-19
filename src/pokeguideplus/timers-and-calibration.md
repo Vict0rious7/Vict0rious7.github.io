@@ -73,6 +73,13 @@ beeps end on each target you type (in frames or ms).
   it runs count for that run only.
 - **Earlier versions:** targets can only be typed while it runs.
 
+### Stretch taps {#stretch-taps}
+
+*With the next PokeTimerPlus, after 0.3.2.* For PokeFinderPlus's [Field TinyMT](/pokeguideplus/xyoras/field-tinymt/) (X and Y):
+while a **3DS** continuous timer runs, **Space** notes the moment of each stretch of your character, and the **Targets** box
+counts them (**Clear taps** forgets them). Space doesn't stop that timer: use **Stop** or Ctrl+Return. PokeFinderPlus reads the
+taps (**Get Taps**) and sends its plan back as targets (**Send**).
+
 ## The 3DS clock {#clock}
 
 PokeTimerPlus 0.3.2 and later show a clock on the **3DS** tab, under the timer: **3DS clock / PokeGear clock (VC
