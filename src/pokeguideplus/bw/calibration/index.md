@@ -27,7 +27,7 @@ most often: that's the one you'll aim for.
 - **MAC address**: on a DS or DS Lite, in the game's Wi-Fi settings; on a DSi or 3DS, in the console's internet
   settings. Leading zeros are dropped in PokeFinderPlus.
 - Save the game somewhere **quiet**: your room is ideal. People walking around would move the RNG.
-- Black and White, after the 7th gym: if **Tornadus or Thundurus is roaming**, it moves the RNG at boot and the needle
+- Black and White, after the 8th gym: if **Tornadus or Thundurus is roaming**, it moves the RNG at boot and the needle
   method can't work. Defeat or catch it first, or use the IV method.
 - IV method: save in high-level grass (the dark grass of Giant Chasm's crater in Black and White, of Route 1 in Black 2
   and White 2), with Sweet Scent or Honey, Poké Balls (a Master Ball is best) and a few Rare Candies.

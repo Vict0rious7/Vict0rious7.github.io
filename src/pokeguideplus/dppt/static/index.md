@@ -9,7 +9,8 @@ checked: 2026-12-06
 ---
 
 Static encounters are the Pokémon you talk to, step onto or receive: legendaries, gifts, fossils and the overworld
-Pokémon. Roaming Pokémon are not covered here.
+Pokémon. Roaming Pokémon are not covered here. In HeartGold and SoulSilver, follow the
+[HGSS guide](/pokeguideplus/hgss/static/).
 
 Gen 4 needs two things: the right **seed** (clock and delay, as in the [ID guide](/pokeguideplus/dppt/tid-starter/))
 and the right **advance** from it. You reach the advance by hand with **Chatot**: each time its summary plays Chatter,

@@ -20,6 +20,7 @@ and a wild Pokémon.
 3. [Wild encounters](/pokeguideplus/emerald/wild/): grass, caves and water with Sweet Scent.
 4. [Rock Smash](/pokeguideplus/emerald/rock-smash/), then the [Safari Zone and Battle Record](/pokeguideplus/emerald/safari-zone/):
    targets you can't reach with a plain reset.
+5. [Shiny egg breeding](/pokeguideplus/emerald/shiny-egg-breeding/), once your static encounters land.
 
 New to RNG? Read [Getting started](/pokeguideplus/getting-started/) and
 [Timers and calibration](/pokeguideplus/timers-and-calibration/) first.

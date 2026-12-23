@@ -49,7 +49,8 @@ The **C-Gear** moves both RNGs: always turn it off when the game asks, during an
    shiny, so the usual way is a new save with IDs you choose.
 3. The starter: [Black and White](/pokeguideplus/bw/bw-starter/) or [Black 2 and White 2](/pokeguideplus/bw/b2w2-starter/).
 4. [Static encounters](/pokeguideplus/bw/static/): legendaries, gifts, fossils.
-5. [RNG noise](/pokeguideplus/bw/noise/): people who walk around and weather, and how to deal with them.
+5. [Shiny Tornadus and Thundurus](/pokeguideplus/bw/roamers/) (Black and White): after the League.
+6. [RNG noise](/pokeguideplus/bw/noise/): people who walk around and weather, and how to deal with them.
 
 New to RNG? Read [Getting started](/pokeguideplus/getting-started/) and
 [Timers and calibration](/pokeguideplus/timers-and-calibration/) first.

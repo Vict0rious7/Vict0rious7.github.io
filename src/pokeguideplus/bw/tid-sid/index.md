@@ -18,7 +18,7 @@ Two cases are worth preparing now:
 - A **shiny starter with 5 or 6 perfect IVs**. So early in the game you can only advance the RNG by saving, which is
   slow: better to pick IDs that make a quick, perfect starter shiny.
 - A **shiny Tornadus or Thundurus with perfect IVs** (Black and White). That preparation is long and isn't covered here
-  yet.
+  yet. A shiny one with random IVs works with any IDs: see [the roamer guide](/pokeguideplus/bw/roamers/).
 
 Otherwise, aim for a TID you like: hitting an exact number proves you got the IDs PokeFinderPlus shows.
 
