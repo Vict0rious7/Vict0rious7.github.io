@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID, a Pokémon that knows Sweet Scent, a free party slot, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 The [static](/pokeguideplus/frlg/static/) rhythm, but the final press is **Sweet Scent** from the party menu, which
@@ -35,7 +35,8 @@ sits in that encounter slot there.
 
 Save in the area, with the Sweet Scent user in your party. Right-click your result → **Calibrate in Generator**.
 
-PokeTimerPlus: **GB / GBA**, RNG **FRLG Wild**, *Seed time* and *Target advance* from the result.
+PokeTimerPlus: **GB / GBA**, RNG **FRLG Wild**, *Seed time* and *Target advance* from the result, and the
+[starting values](/pokeguideplus/timers-and-calibration/#starting-values) for the two calibrations.
 
 1. Power on and press **Start** at the same moment; let the intro play.
 2. Hold your *Seed Button* at the title screen on the first countdown's last beep.

@@ -4,8 +4,8 @@ status: established
 facts:
   You need: A dry battery, your TID and SID, the Pokéblock Case, a Sweet Scent user, Repels, Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 You can't save inside the Safari Zone, so every attempt starts at the reset and includes the walk to your spot. The
@@ -37,7 +37,8 @@ you go, you're doing it right. Rocks, boulders, Cut trees and visible items also
 
 Save outside the Safari Zone entrance. PokeTimerPlus: **RSE Wild**, *Target frame* = your advance.
 
-1. **Start**, reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, go in.
+1. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on). Load your
+   save and go in.
 2. Right after entering, open the Start menu and use a **Repel** (so the last step into the grass doesn't start an
    encounter), then walk your path with map refreshes.
 3. At the spot, wait in the party menu on **Sweet Scent** and press A on the last beep.

@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID, a Pokémon with Rock Smash, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Four Pokémon come from rocks in Emerald, two of them nowhere else: **Nosepass** and **Shuckle**. The timing is that of
@@ -37,9 +37,10 @@ the fewer on screen, the steadier your timing. Save there.
 ## 3. The attempt {#attempt}
 
 PokeTimerPlus: **GB / GBA**, RNG **RSE Wild** (Rock Smash has its own delay: don't save this calibration over your
-Sweet Scent one), *Pre-timer* 5000, *Target frame* = your advance.
+Sweet Scent one), *Target frame* = your advance.
 
-1. **Start**, soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load your save.
+1. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on). Load your
+   save.
 2. Smash the rock and go through the text up to **"… used ROCK SMASH!"**.
 3. Press A on the last beep.
 

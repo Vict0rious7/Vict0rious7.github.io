@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID, a Pokémon that knows Sweet Scent, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Same rhythm as a static encounter, but the press is **Sweet Scent** from the party menu, and the advance decides the
@@ -32,9 +32,10 @@ suit you.
 
 Save **anywhere** in the area, with the Sweet Scent user in your party.
 
-PokeTimerPlus: **GB / GBA**, RNG **RSE Wild**, *Pre-timer* 5000, *Target frame* = your advance.
+PokeTimerPlus: **GB / GBA**, RNG **RSE Wild**, *Target frame* = your advance, *Calibration* **-4440** for the first
+try (see [Starting values](/pokeguideplus/timers-and-calibration/#starting-values)).
 
-1. **Start**, and soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep.
+1. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on).
 2. Load your save, open the Start menu (it freezes the people around you), go to **Pokémon**, pick the Sweet Scent
    user and point at **Sweet Scent**.
 3. Press A on the last beep.

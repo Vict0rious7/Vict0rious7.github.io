@@ -4,8 +4,8 @@ status: established
 facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile (with your [TID and SID](/pokeguideplus/bw/tid-sid/) for shinies), a save in front of the Pokémon or the person giving it, two Chatot with a recorded Chatter (for IV targets), a Master Ball (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Static encounters are **stationary** Pokémon you battle (Cobalion, Kyurem, Zoroark…), **gifts** you receive (fossils,
@@ -84,8 +84,8 @@ and open a Chatot's summary.
 1. In the **Generator** tab, generate your seed. Listen to each Chatter and follow the *Chatot* column: low values are
    deep, high values shrill. Focus on the clearly low and clearly high ones. With no walkers, the first Chatter is the
    first advance shown; each walker adds about 2 before you can open the menu.
-2. Once the pitches match your seed, flip between your Chatot's summaries (you don't need to let the cry finish) up to
-   **one advance before** your target.
+2. Once the pitches match your seed, flip between your Chatot's summaries (you don't need to let the cry finish) until
+   you've heard the pitch of the advance **just before** your target (for target 40, the one on row 39).
 3. Close the party with X and press A at once to start the battle or take the gift (hold Up for Zoroark, Right for
    Latios / Latias).
 

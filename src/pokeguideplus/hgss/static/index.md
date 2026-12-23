@@ -53,8 +53,8 @@ keep the clock as it is? See [A seed you can hit today](/pokeguideplus/dppt/seed
 Save **right next to your target**, with a free party slot. If Pokémon are roaming, open the Pokégear's map before you
 save and note their routes.
 
-PokeTimerPlus: **DS**, RNG **HGSS Static**, *Target delay* and *Target second* from Seed to Time. Note the minutes
-before target.
+PokeTimerPlus: **DS**, RNG **HGSS Static**, *Target delay* and *Target second* from Seed to Time, *Calibrated
+delay* **488** for a first try (see [Starting values](/pokeguideplus/timers-and-calibration/#starting-values)). Note the minutes before target.
 
 1. Set the console's date, and the time minus those minutes; confirm the time and press **Start** together.
 2. Start the game on the first countdown's last beep.

@@ -31,6 +31,7 @@
 <li><a href="#fields">The fields</a></li>
 <li><a href="#attempt">One attempt</a></li>
 <li><a href="#correct">Correcting the timer</a></li>
+<li><a href="#starting-values">Starting values</a></li>
 <li><a href="#continuous">Continuous targets (Custom)</a></li>
 <li><a href="#clock">The 3DS clock</a></li>
 <li><a href="#beeps">Beeps</a></li>
@@ -62,7 +63,7 @@ same in every game; each guide tells you which timer to pick and what to type.</
 <tbody>
 <tr>
 <td>RSE Static, RSE Wild, RSE Fishing</td>
-<td><em>Pre-timer</em> (ms, <a href="#pre-timer">0.2.0 only</a>), <em>Target frame</em> (the advance)</td>
+<td><em>Target frame</em> (the advance)</td>
 <td><em>Calibration</em> (ms)</td>
 <td><em>Frame hit</em></td>
 </tr>
@@ -87,22 +88,17 @@ same in every game; each guide tells you which timer to pick and what to type.</
 </tbody>
 </table>
 <h3 id="pre-timer">The pre-timer<a class="headerlink" href="#pre-timer" title="Link to this section">#</a></h3>
-<p>The <strong>pre-timer</strong> is a short countdown before the real one (5,000 ms is common). It gives you time to put your hands
-on the console: you reset the game on its last beep, and the countdown to your target starts at that moment.</p>
-<p>You can also do without it, as the Gen 4 timers already do: hold <strong>Start + Select + B</strong> on the console, then press
-<strong>A</strong> (the reset) and PokeTimerPlus's <strong>Start</strong> (Space) together. Many players find that more consistent.</p>
-<ul>
-<li><strong>PokeTimerPlus 0.2.0:</strong> the RSE timers have a <em>Pre-timer</em> field; the guides use 5,000 ms.</li>
-<li><strong>PokeTimerPlus 0.3.0 and later:</strong> the field moves to <strong>Settings → Pre-timer</strong>, <strong>off by default</strong>, and applies to
-  every timer except XY TID. Off: press Start as you reset. On: reset on its last beep. Targets and calibrations count
-  from the reset either way, so yours carry over.
-  Where a guide says <em>Pre-timer</em> 5000, tick <strong>Pre-timer</strong> in Settings and set it to 5000 ms.</li>
-</ul>
+<p>The guides start the timer <strong>as you reset</strong>: hold <strong>Start + Select + B</strong> on the console, then press <strong>A</strong> (the reset) and
+PokeTimerPlus's <strong>Start</strong> (Space) together.</p>
+<p>If you'd rather have both hands on the console, turn on <strong>Settings → Pre-timer</strong> (<strong>off by default</strong>; 5000 ms is common).
+It adds a short countdown before the real one: press <strong>Start</strong>, then reset on its last beep. It applies to every timer
+except XY TID.</p>
+<p>Targets and calibrations count from the reset either way, so they stay the same when you turn it on or off.</p>
+<p><em>PokeTimerPlus 0.2.0 has no such setting: its RSE timers have a</em> Pre-timer <em>field instead. Set it to 0 to follow the guides.</em></p>
 <h2 id="attempt">One attempt<a class="headerlink" href="#attempt" title="Link to this section">#</a></h2>
 <ol>
 <li>Type the target, check the calibration, and press <strong>Start</strong> (or Space).</li>
-<li>Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep, or as you press
-   Start without one).</li>
+<li>Do what the guide says at that same moment (usually: reset the game).</li>
 <li>Get into position (a text box, a menu, facing the Pokémon) and wait.</li>
 <li>Press on the <strong>last beep</strong> of the countdown. The beeps before it are there to give you the rhythm.</li>
 </ol>
@@ -117,6 +113,61 @@ reaction spread. If you keep landing one early, then one late, around the target
 often helps.</p>
 <p><strong>Save to profile</strong> keeps the calibration of that RNG for next time, so your next target of the same kind starts
 close.</p>
+<h2 id="starting-values">Starting values<a class="headerlink" href="#starting-values" title="Link to this section">#</a></h2>
+<p>Your first attempt lands closer if you don't start from the app's defaults. These are the calibrations saved in the
+author's own PokeTimerPlus, after calibrating on retail consoles:</p>
+<table>
+<thead>
+<tr>
+<th>RNG</th>
+<th>Type this</th>
+<th>App default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSE Static</td>
+<td><em>Calibration</em> <strong>-1710</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>RSE Wild (Sweet Scent)</td>
+<td><em>Calibration</em> <strong>-4440</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>FRLG Static</td>
+<td><em>Calibration</em> <strong>-100</strong>, <em>Calibration (advances)</em> <strong>-398</strong></td>
+<td>0, 0</td>
+</tr>
+<tr>
+<td>FRLG Wild (Sweet Scent)</td>
+<td><em>Calibration</em> <strong>-100</strong>, <em>Calibration (advances)</em> <strong>-158</strong></td>
+<td>0, 0</td>
+</tr>
+<tr>
+<td>DPPt Static</td>
+<td><em>Calibrated delay</em> <strong>578</strong></td>
+<td>500</td>
+</tr>
+<tr>
+<td>HGSS Static</td>
+<td><em>Calibrated delay</em> <strong>488</strong></td>
+<td>500</td>
+</tr>
+<tr>
+<td>HGSS Wild</td>
+<td><em>Calibrated delay</em> <strong>647</strong></td>
+<td>500</td>
+</tr>
+</tbody>
+</table>
+<p>Keep <em>Calibrated second</em> at 14. For <strong>BW / B2W2</strong>, start from the
+<a href="/pokeguideplus/bw/calibration/#setup">calibration guide</a>; for X and Y's Trainer ID, from
+<a href="/pokeguideplus/xyoras/xy-tid-sid/">its own guide</a>.</p>
+<p>They're only a starting point: your console, your screen and your hands change them, and in Gen 3 <strong>each encounter has
+its own delay</strong>, so a static can still be off by a hundred advances or more on the first try. Correct them after each
+miss as above.</p>
 <h2 id="continuous">Continuous targets (Custom)<a class="headerlink" href="#continuous" title="Link to this section">#</a></h2>
 <p>The <strong>Custom</strong> timer on every tab has a <strong>Continuous</strong> mode: the clock starts at the reset and keeps running, and the
 beeps end on each target you type (in frames or ms).</p>

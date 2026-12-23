@@ -42,8 +42,8 @@ Note the date, time, buttons and the **advance**.
 1. Beat the Elite Four again. **Save just before Alder**, without walking far into his room. C-Gear off.
 2. Hit your seed as in the [static guide](/pokeguideplus/bw/static/#attempt), and check it with about ten Chatot cries
    against the *Chatot* column. Wrong seed: reset.
-3. Go on with Chatot until **7 advances before** your target. Alder's battle uses 6 (one per Pokémon he has), and the
-   new roamer takes the next.
+3. Go on with Chatot until you've heard the pitch **7 advances before** your target (for target 40, the one on row 33).
+   Alder's battle uses the next 6 (one per Pokémon he has), and the new roamer takes the one after.
 4. Close the menu, talk to Alder and win. **Don't send Chatot out** in this battle.
 5. After the Hall of Fame and the credits, open the Pokédex, then its forms. Shiny? [Go and catch it](#catch). Not shiny?
    Defeat it and try again.

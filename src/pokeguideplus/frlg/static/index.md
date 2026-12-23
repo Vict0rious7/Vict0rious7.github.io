@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID ([starter guide](/pokeguideplus/frlg/starter-sid/)), a free party slot, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Static encounters are the Pokémon generated when you talk to them, step onto them or receive them: legendaries,
@@ -45,7 +45,8 @@ the target needs. Which press starts each encounter is in the
 Right-click your result → **Calibrate in Generator**: the Generator fills the seed, its neighbours (*Seed ±*), the
 settings and an advance window around your target. You'll look up each attempt there.
 
-PokeTimerPlus: **GB / GBA**, RNG **FRLG Static**, *Seed time* and *Target advance* from the result.
+PokeTimerPlus: **GB / GBA**, RNG **FRLG Static**, *Seed time* and *Target advance* from the result, and the
+[starting values](/pokeguideplus/timers-and-calibration/#starting-values) for the two calibrations.
 
 1. Power on and press **Start** at the same moment; let the intro play.
 2. Hold your *Seed Button* at the title screen on the first countdown's last beep.

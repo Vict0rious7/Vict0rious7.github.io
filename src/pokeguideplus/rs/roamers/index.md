@@ -4,8 +4,8 @@ status: established
 facts:
   You need: A dry battery, your TID and SID, the Elite Four beaten, Max Repels, a lead between level 30 and 39, Poké Balls (Master Ball recommended), a few Rare Candies
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 After the Elite Four, the TV in your house asks which colour you saw: the roaming Latios (Ruby) or Latias (Sapphire)
@@ -26,10 +26,10 @@ shows the bugged IVs for these roamers.
 
 ## 2. The attempt {#attempt}
 
-Save **in front of the TV** in your house. PokeTimerPlus: **RSE Static**, *Pre-timer* 5000, *Target frame* = your
-advance.
+Save **in front of the TV** in your house. PokeTimerPlus: **RSE Static**, *Target frame* = your advance.
 
-1. **Start**, reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load the save and talk to the TV up to the colour question.
+1. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on). Load the save
+   and talk to the TV up to the colour question.
 2. Press A on your answer on the last beep.
 
 ## 3. Find the roamer {#find}

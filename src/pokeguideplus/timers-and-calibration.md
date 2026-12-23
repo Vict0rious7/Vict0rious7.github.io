@@ -23,30 +23,28 @@ Crystal on the 3DS Virtual Console is the exception: PokeFinderPlus's Celebi win
 
 | RNG | What you type | Calibration fields | After a miss |
 |---|---|---|---|
-| RSE Static, RSE Wild, RSE Fishing | *Pre-timer* (ms, [0.2.0 only](#pre-timer)), *Target frame* (the advance) | *Calibration* (ms) | *Frame hit* |
+| RSE Static, RSE Wild, RSE Fishing | *Target frame* (the advance) | *Calibration* (ms) | *Frame hit* |
 | FRLG Static, FRLG Wild | *Seed time* (ms) and *Target advance*, both from PokeFinderPlus | *Calibration* (ms) for the seed, *Calibration (advances)* for the advance | *Hit* for each |
 | DPPt / HGSS Static and Wild | *Target delay*, *Target second* | *Calibrated delay*, *Calibrated second* | *Delay hit* |
 | BW / B2W2 | *Mode*, *Target delay*, *Target second*, *Target advances* | *Calibration (all Gen 5)*, *Entralink calibration*, *Frame calibration* | *Delay hit*, *Second hit*, *Advances hit* |
 
 ### The pre-timer {#pre-timer}
 
-The **pre-timer** is a short countdown before the real one (5,000 ms is common). It gives you time to put your hands
-on the console: you reset the game on its last beep, and the countdown to your target starts at that moment.
+The guides start the timer **as you reset**: hold **Start + Select + B** on the console, then press **A** (the reset) and
+PokeTimerPlus's **Start** (Space) together.
 
-You can also do without it, as the Gen 4 timers already do: hold **Start + Select + B** on the console, then press
-**A** (the reset) and PokeTimerPlus's **Start** (Space) together. Many players find that more consistent.
+If you'd rather have both hands on the console, turn on **Settings → Pre-timer** (**off by default**; 5000 ms is common).
+It adds a short countdown before the real one: press **Start**, then reset on its last beep. It applies to every timer
+except XY TID.
 
-- **PokeTimerPlus 0.2.0:** the RSE timers have a *Pre-timer* field; the guides use 5,000 ms.
-- **PokeTimerPlus 0.3.0 and later:** the field moves to **Settings → Pre-timer**, **off by default**, and applies to
-  every timer except XY TID. Off: press Start as you reset. On: reset on its last beep. Targets and calibrations count
-  from the reset either way, so yours carry over.
-  Where a guide says *Pre-timer* 5000, tick **Pre-timer** in Settings and set it to 5000 ms.
+Targets and calibrations count from the reset either way, so they stay the same when you turn it on or off.
+
+*PokeTimerPlus 0.2.0 has no such setting: its RSE timers have a* Pre-timer *field instead. Set it to 0 to follow the guides.*
 
 ## One attempt {#attempt}
 
 1. Type the target, check the calibration, and press **Start** (or Space).
-2. Do what the guide says at the first moment (usually: reset the game on the pre-timer's last beep, or as you press
-   Start without one).
+2. Do what the guide says at that same moment (usually: reset the game).
 3. Get into position (a text box, a menu, facing the Pokémon) and wait.
 4. Press on the **last beep** of the countdown. The beeps before it are there to give you the rhythm.
 
@@ -62,6 +60,29 @@ often helps.
 
 **Save to profile** keeps the calibration of that RNG for next time, so your next target of the same kind starts
 close.
+
+## Starting values {#starting-values}
+
+Your first attempt lands closer if you don't start from the app's defaults. These are the calibrations saved in the
+author's own PokeTimerPlus, after calibrating on retail consoles:
+
+| RNG | Type this | App default |
+|---|---|---|
+| RSE Static | *Calibration* **-1710** | 0 |
+| RSE Wild (Sweet Scent) | *Calibration* **-4440** | 0 |
+| FRLG Static | *Calibration* **-100**, *Calibration (advances)* **-398** | 0, 0 |
+| FRLG Wild (Sweet Scent) | *Calibration* **-100**, *Calibration (advances)* **-158** | 0, 0 |
+| DPPt Static | *Calibrated delay* **578** | 500 |
+| HGSS Static | *Calibrated delay* **488** | 500 |
+| HGSS Wild | *Calibrated delay* **647** | 500 |
+
+Keep *Calibrated second* at 14. For **BW / B2W2**, start from the
+[calibration guide](/pokeguideplus/bw/calibration/#setup); for X and Y's Trainer ID, from
+[its own guide](/pokeguideplus/xyoras/xy-tid-sid/).
+
+They're only a starting point: your console, your screen and your hands change them, and in Gen 3 **each encounter has
+its own delay**, so a static can still be off by a hundred advances or more on the first try. Correct them after each
+miss as above.
 
 ## Continuous targets (Custom) {#continuous}
 

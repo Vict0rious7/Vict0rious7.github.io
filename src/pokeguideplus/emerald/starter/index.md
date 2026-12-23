@@ -5,8 +5,8 @@ facts:
   You need: A new game of Emerald
   Time: An evening, most of it calibrating
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 You can't choose your IDs in Emerald, but you can narrow your Secret ID down to a handful of values while starting the
@@ -22,9 +22,9 @@ of candidates.
 ## 1. Time the intro {#intro}
 
 1. Start a new game and stop on the naming screen.
-2. In PokeTimerPlus, open **GB / GBA**, RNG **RSE Static**, set **Played on**, *Pre-timer* 5000, *Target frame*
+2. In PokeTimerPlus, open **GB / GBA**, RNG **RSE Static**, set **Played on**, *Target frame*
    **950**, *Calibration* 0.
-3. Press **Start**. On the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, confirm your name.
+3. Confirm your name and press PokeTimerPlus's **Start** at the same moment (or confirm it on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on).
 4. Go through the intro and stop on the **last text box before the truck**. Press A on the last beep.
 5. In the truck, open your Trainer Card and note your **TID**.
 
@@ -51,7 +51,7 @@ In PokeFinderPlus: **Gen 3 → IDs**, tab **FRLGE**.
 
 1. Play until you stand in front of Birch's bag, and **save there**.
 2. In PokeTimerPlus (**RSE Static**), set *Target frame* to the advance you picked.
-3. **Start**, and soft reset (A+B+Start+Select) on the pre-timer's last beep.
+3. Soft reset (A+B+Start+Select) and press PokeTimerPlus's **Start** at the same moment.
 4. Skip the intro screens quickly, pick your starter and wait on **"Do you choose this Pokémon?" → YES**.
 5. Press A on the last beep, finish the battle's opening, and read the starter's stats and nature (Pokémon → Summary).
 

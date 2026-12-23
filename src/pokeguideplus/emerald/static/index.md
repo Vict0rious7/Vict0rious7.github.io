@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID ([starter guide](/pokeguideplus/emerald/starter/)), a free party slot, Poké Balls (a Master Ball speeds up calibration), a few Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Static encounters are every Pokémon that is generated when you talk to it, step onto it or receive it: legendaries,
@@ -38,10 +38,10 @@ Which press starts each encounter is in the [Emerald reference](/pokeguideplus/e
 
 ## 3. The attempt {#attempt}
 
-PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Pre-timer* 5000, *Target frame* = your advance, *Calibration* 0 for
-the first try.
+PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Target frame* = your advance, *Calibration* **-1710** for the first
+try (see [Starting values](/pokeguideplus/timers-and-calibration/#starting-values)).
 
-1. **Start**, and soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep.
+1. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on).
 2. Load your save and get ready:
     - **With text** (gifts, "The startled Pokémon attacked!"): talk and stop on the **last text box**.
     - **Without text** (most legendaries): open the **Start menu**. It freezes the people around you, who would

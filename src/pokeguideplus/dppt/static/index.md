@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID in a PokeFinderPlus profile, a Chatot that knows Chatter (with a recorded cry), a Master Ball for calibrating (optional), the Coin Flip Pokétch app (optional), Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Static encounters are the Pokémon you talk to, step onto or receive: legendaries, gifts, fossils and the overworld
@@ -43,7 +43,7 @@ and **Generate**: the list of nearby seeds, with their coin flips, is what you'l
 ## 2. The seed {#seed}
 
 PokeTimerPlus: **DS**, RNG **DPPt Static**, *Target delay* and *Target second* from Seed to Time, *Calibrated delay*
-600 for a first try (500 is the default). Note the minutes before target.
+**578** for a first try (see [Starting values](/pokeguideplus/timers-and-calibration/#starting-values)). Note the minutes before target.
 
 1. Set the console's date, and the time minus those minutes; confirm the time and press **Start** together.
 2. Either wait in the menu and start the game on the first countdown's last beep, or start the game earlier and soft
@@ -67,10 +67,11 @@ flips. If you miss the second, change *Calibrated second* by one.
    the pitch of each advance.
 2. Open the party, then Chatot's summary: Chatter plays. Flip to another Pokémon's summary and back: it plays again,
    one advance further. Follow along in the *Chatot* column.
-3. Stop one advance **before** the target (the encounter itself takes one). Close the summary, the party and the menu,
-   and start the encounter.
+3. Stop once you've **heard the pitch of the advance just before your target**. For target 100, look at the pitch on row
+   99: when you've heard it, close the summary, the party and the menu, and start the encounter.
 
-Hard to tell the pitches apart? Count the cries instead: target − 1 cries in total.
+Hard to tell the pitches apart? Count the cries as well. The first one is advance 0, so target 100 takes 100 cries if
+nothing else moved the RNG.
 
 ## 5. Catch and check {#catch}
 
