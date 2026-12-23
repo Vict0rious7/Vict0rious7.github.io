@@ -1,6 +1,6 @@
 ---
 description: Breed a shiny egg in Pokémon Diamond, Pearl and Platinum by RNG manipulation, by counting coin flips on the Pokétch, with PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: Your TID and SID in a PokeFinderPlus profile, the Coin Flip Pokétch app, two Pokémon that can breed, a free party slot, a Pokémon with Flame Body or Magma Armor (optional, hatches faster)
   Time: One evening for the first egg

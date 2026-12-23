@@ -1,6 +1,6 @@
 ---
 description: Shiny Tornadus in Pokémon Black and shiny Thundurus in Pokémon White by RNG manipulation - defeat the first one, then make it come back shiny at the Hall of Fame - with Chatot, PokeFinderPlus and PokeTimerPlus.
-status: method-proven
+status: established
 facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile with your [TID and SID](/pokeguideplus/bw/tid-sid/), a team that beats the Pokémon League (levels 71 to 77 in the rematch), a Chatot with a recorded Chatter, a Master Ball
   Time: About an hour per try, mostly the League

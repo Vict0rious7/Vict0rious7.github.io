@@ -1,6 +1,6 @@
 ---
 description: Breed a shiny egg in Pokémon HeartGold and SoulSilver by RNG manipulation - one seed, one step at the Day Care - checked with the roamers and Irwin's calls, with PokeFinderPlus and PokeTimerPlus.
-status: retail-author
+status: established
 facts:
   You need: Your TID and SID in a PokeFinderPlus profile, two Pokémon that can breed, Juggler Irwin's phone number, Max Repels, a free party slot, a Pokémon with Flame Body or Magma Armor (optional, hatches faster)
   Time: One evening for the first egg; the same seed then works for every species

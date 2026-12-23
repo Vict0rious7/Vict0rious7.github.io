@@ -1,6 +1,6 @@
 ---
 description: Shiny starters, roaming Raikou and Entei, legendaries and gifts in Pokémon HeartGold and SoulSilver by RNG manipulation, checked with Irwin's phone calls, with PokeFinderPlus and PokeTimerPlus.
-status: retail-author
+status: established
 facts:
   You need: Your TID and SID in a PokeFinderPlus profile, Juggler Irwin's phone number (not for the starters), a Master Ball (optional)
 toc: true
