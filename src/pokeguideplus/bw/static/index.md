@@ -10,8 +10,8 @@ checked: 2026-12-06
 
 Static encounters are **stationary** Pokémon you battle (Cobalion, Kyurem, Zoroark…), **gifts** you receive (fossils,
 the Marvelous Bridge Magikarp, Curtis's and Yancy's Pokémon…) and the starters, which have their own guides. Roaming
-Tornadus and Thundurus work differently and aren't covered here. N's Zorua in Black 2 and White 2 is always the same
-and can't be manipulated.
+Tornadus and Thundurus work differently: see [their guide](/pokeguideplus/bw/roamers/). N's Zorua in Black 2 and White 2
+is always the same and can't be manipulated.
 
 Stationary and gift Pokémon are generated differently: a seed that gives a shiny Cobalion also gives shiny Terrakion
 and Virizion, but not, as a rule, a shiny gift.

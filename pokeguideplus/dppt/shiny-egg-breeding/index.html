@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shiny egg breeding · Diamond, Pearl and Platinum RNG · PokeGuidePlus</title>
+<meta name="description" content="Breed a shiny egg in Pokémon Diamond, Pearl and Platinum by RNG manipulation, by counting coin flips on the Pokétch, with PokeFinderPlus and PokeTimerPlus.">
+<link rel="canonical" href="https://vict0rious7.github.io/pokeguideplus/dppt/shiny-egg-breeding/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shiny egg breeding · Diamond, Pearl and Platinum RNG · PokeGuidePlus">
+<meta property="og:description" content="Breed a shiny egg in Pokémon Diamond, Pearl and Platinum by RNG manipulation, by counting coin flips on the Pokétch, with PokeFinderPlus and PokeTimerPlus.">
+<meta property="og:url" content="https://vict0rious7.github.io/pokeguideplus/dppt/shiny-egg-breeding/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/pokeguideplus.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Shiny egg breeding", "description": "Breed a shiny egg in Pokémon Diamond, Pearl and Platinum by RNG manipulation, by counting coin flips on the Pokétch, with PokeFinderPlus and PokeTimerPlus.", "url": "https://vict0rious7.github.io/pokeguideplus/dppt/shiny-egg-breeding/", "author": {"@type": "Person", "name": "Vict0rious7", "url": "https://github.com/Vict0rious7"}, "dateModified": "2026-12-23"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PokeGuidePlus", "item": "https://vict0rious7.github.io/pokeguideplus/"}, {"@type": "ListItem", "position": 2, "name": "Generation 4", "item": "https://vict0rious7.github.io/pokeguideplus/#gen4"}, {"@type": "ListItem", "position": 3, "name": "Diamond, Pearl and Platinum", "item": "https://vict0rious7.github.io/pokeguideplus/dppt/"}, {"@type": "ListItem", "position": 4, "name": "Shiny egg breeding", "item": "https://vict0rious7.github.io/pokeguideplus/dppt/shiny-egg-breeding/"}]}</script>
+</head>
+<body class="guide-page kind-guide">
+<header class="site"><a class="brand" href="/pokeguideplus/">PokeGuidePlus</a><nav aria-label="Site"><a href="/pokeguideplus/#start">Start here</a><a href="/pokeguideplus/#games">Games</a><a href="/">Tools</a></nav></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/pokeguideplus/">PokeGuidePlus</a> › <a href="/pokeguideplus/#gen4">Generation 4</a> › <a href="/pokeguideplus/dppt/">Diamond, Pearl and Platinum</a> › <span aria-current="page">Shiny egg breeding</span></nav>
+<h1>Shiny egg breeding</h1>
+<p class="lead">Count coin flips to a shiny egg.</p>
+<div class="facts">
+<p class="status low">Method proven on retail; these exact steps not yet run end to end with these tools</p>
+<dl><dt>Game</dt><dd>Diamond, Pearl and Platinum (DS)</dd><dt>Level</dt><dd>Intermediate</dd><dt>Tools</dt><dd>PokeFinderPlus Gen 4 Eggs + Seed to Time (DPPt), PokeTimerPlus DS</dd><dt>You need</dt><dd>Your TID and SID in a PokeFinderPlus profile, the Coin Flip Pokétch app, two Pokémon that can breed, a free party slot, a Pokémon with Flame Body or Magma Armor (optional, hatches faster)</dd><dt>Time</dt><dd>One evening for the first egg</dd></dl>
+</div>
+
+<nav class="toc" aria-label="On this page"><p>On this page</p><div class="toc">
+<ul>
+<li><a href="#target">1. Find a seed</a></li>
+<li><a href="#prepare">2. Save with no egg waiting</a></li>
+<li><a href="#held">3. Hit the seed and flip</a></li>
+<li><a href="#pickup">4. Choosing the IVs</a></li>
+<li><a href="#problems">When it goes wrong</a></li>
+</ul>
+</div>
+</nav>
+<p>In Gen 4, an egg is decided in two moments, by two separate RNGs that start from the same seed:</p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>What it sets</th>
+<th>What moves it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Held</strong>: the Day-Care Man gets an egg</td>
+<td><strong>Shiny</strong>, nature, gender, ability</td>
+<td>The <strong>Coin Flip</strong> app: 1 advance per flip. Each egg made: 1</td>
+</tr>
+<tr>
+<td><strong>Pickup</strong>: you take the egg</td>
+<td>The <strong>IVs</strong></td>
+<td>Chatot, people walking around</td>
+</tr>
+</tbody>
+</table>
+<p>The coin does both jobs here: its heads and tails tell you which seed you hit, and each flip brings you one advance closer
+to the shiny.</p>
+<p>In HeartGold or SoulSilver? It's easier there: <a href="/pokeguideplus/hgss/shiny-egg-breeding/">shiny eggs in HGSS</a>.</p>
+<h2 id="target">1. Find a seed<a class="headerlink" href="#target" title="Link to this section">#</a></h2>
+<p><strong>Gen 4 → Eggs</strong>, <strong>Searcher</strong> tab, with your profile.</p>
+<ol>
+<li><em>Held Advances</em> <strong>10</strong> and <strong>30</strong>: the flips you'll do in all. <em>Pickup Advances</em> 0 and 0. <em>Delay</em> 600 to 1200.</li>
+<li><strong>Settings:</strong> the <em>Egg Specie</em> and the <em>Compatibility</em> the Day-Care Man gave. Tick <em>Masuda</em> if your parents come from
+   games in different languages: about five times more shinies.</li>
+<li><strong>Filters:</strong> <em>Shiny</em> Star/Square, and a nature, gender or ability if you like. Leave the IVs open.</li>
+<li><strong>Search</strong> and pick a result. Note its <strong>Held advance</strong>. Right-click → <strong>Generate times for seed</strong>, pick a date and
+   time, then in <strong>Calibration</strong> set <em>Delay</em> 20 and <strong>Generate</strong>: the seeds around yours, with their coin flips.</li>
+</ol>
+<h2 id="prepare">2. Save with no egg waiting<a class="headerlink" href="#prepare" title="Link to this section">#</a></h2>
+<p>Leave both parents at Solaceon's Day Care, without an Everstone, and <strong>save before the man has an egg</strong>. An egg he
+already holds is already decided: refuse it or take it, and save after that.</p>
+<h2 id="held">3. Hit the seed and flip<a class="headerlink" href="#held" title="Link to this section">#</a></h2>
+<ol>
+<li>PokeTimerPlus: <strong>DS</strong>, RNG <strong>DPPt Static</strong>, <em>Target delay</em> and <em>Target second</em> from Seed to Time. The attempt is the
+   one of the <a href="/pokeguideplus/dppt/static/#seed">static guide</a>.</li>
+<li>After loading, <strong>don't walk</strong>. Open Coin Flip and compare about ten flips with your seed's (<strong>Search Flips</strong> finds which
+   one you hit). Wrong seed: <em>Delay hit</em>, <strong>Update</strong>, reset.</li>
+<li>Right seed: go on until you've flipped <strong>as many times as the Held advance</strong>, counting the flips of the check. For Held
+   advance 17: 17 flips in all.</li>
+<li>Now walk or cycle until the Day-Care Man has an egg. If it takes a while, that's fine: a check that makes no egg
+   costs nothing.</li>
+<li><strong>Save in front of him</strong>, take the egg and hatch it.</li>
+</ol>
+<p>Shiny? If the IVs don't matter to you, you're done.</p>
+<p><strong>Large Held advances:</strong> the Pokétch's friendship app moves this RNG by 12 each time you open it or double-tap a Pokémon.
+In the <strong>Generator</strong> tab, right-click a row → <strong>Calculate Poketch</strong> gives the taps and flips. The coin is enough below 30.</p>
+<h2 id="pickup">4. Choosing the IVs<a class="headerlink" href="#pickup" title="Link to this section">#</a></h2>
+<p>Reset to the save in front of the man: the egg stays shiny, and you can hit another seed for its IVs.</p>
+<ol>
+<li>Eggs <strong>Searcher</strong>: <em>Held Advances</em> 0 and 0 with <strong>no</strong> Shiny or nature filter, <em>Pickup Advances</em> 5 to 30, your IVs in
+   the filters. In <strong>Settings</strong>, both parents' exact IVs (<em>Parent A</em> is the one you left first).</li>
+<li>Hit that seed, open the menu at once (it stops people from walking) and check it with the coin: here the flips cost
+   nothing.</li>
+<li>Play Chatot's cries up to the advance just <strong>before</strong> your target, as in the
+   <a href="/pokeguideplus/dppt/static/#advance">static guide</a>, then close the menu and take the egg at once.</li>
+<li>Hatch it and work out its IVs with the <a href="/pokeguideplus/iv-calculator/">IV Calculator</a>. Off by one or two? Change the
+   number of cries by as much.</li>
+</ol>
+<p>People walk around in Solaceon Town, so expect several tries. In these games an egg can also inherit the same stat
+twice, so it sometimes takes fewer than three IVs from its parents; HP and Defense are the least likely. PokeFinderPlus
+counts that in.</p>
+<h2 id="problems">When it goes wrong<a class="headerlink" href="#problems" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>Not shiny on the right seed:</strong> recount the flips, check's included. An app opened by mistake (friendship) also moves
+  this RNG.</li>
+<li><strong>He had an egg as soon as you loaded:</strong> the save was made too late. Take the egg and save again.</li>
+<li><strong>You always land one delay off:</strong> see the <a href="/pokeguideplus/dppt/static/#check">static guide</a>.</li>
+</ul>
+
+<p class="pagemeta">Method: Smogon's <a href="https://www.smogon.com/ingame/rng/dpphgss_rng_part3">Gen 4 RNG guide</a>. Written for PokeFinderPlus 4.4.2-plus.3 and PokeTimerPlus 0.3.2. Last checked 2026-12-23. Found a mistake? <a href="https://github.com/Vict0rious7/Vict0rious7.github.io/issues">Open an issue</a>.</p>
+</main>
+<footer><p>PokeGuidePlus by <a href="https://github.com/Vict0rious7">Vict0rious7</a>, with <a href="/pokefinderplus/">PokeFinderPlus</a> and <a href="/poketimerplus/">PokeTimerPlus</a>. Many methods here were first documented by the authors of <a href="https://retailrng.com/authors/">retailrng.com</a>.</p><p>Pokémon is a trademark of Nintendo, Creatures Inc. and GAME FREAK inc. These guides are fan-made and not affiliated with or endorsed by them.</p></footer>
+</body>
+</html>

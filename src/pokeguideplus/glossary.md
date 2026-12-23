@@ -110,6 +110,12 @@ attempt.
 The pattern a game follows to turn RNG calls into a Pokémon (Method 1, H-1, J, K…). PokeFinderPlus picks it from the
 game and encounter; a guide says when you have to choose.
 
+### Held and Pickup {#held-pickup}
+
+The two moments that decide an egg. **Held** is the step on which the Day Care makes it; **Pickup** is when you take it.
+In Emerald and Gen 4, Held decides shininess, nature, gender and ability, and Pickup the IVs. In Ruby, Sapphire,
+FireRed and LeafGreen, shininess and nature need both.
+
 ### Synchronize {#synchronize}
 
 A lead Pokémon's ability that can pass its nature to wild Pokémon. It changes which advances give the nature you want,

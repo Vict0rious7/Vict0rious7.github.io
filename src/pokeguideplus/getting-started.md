@@ -45,7 +45,7 @@ Most misses land close to the target. Each one tells you how far off your timer 
 |---|---|
 | Gen 3: Emerald, Ruby and Sapphire | Emerald, and Ruby or Sapphire with a dry internal battery, always start from the same seed: only one timing to learn. The usual first game. |
 | Gen 3: FireRed and LeafGreen | The seed depends on when you leave the title screen, so there are two timings: the seed, then the advance. |
-| Gen 4 | The seed comes from the DS clock and a short wait; you choose the date and time you start at. |
+| Gen 4 | The seed comes from the DS clock and a short wait; you choose the date and time you start at. HeartGold and SoulSilver are the easiest for [shiny eggs](/pokeguideplus/hgss/shiny-egg-breeding/). |
 | Gen 5 | Your console needs a one-time calibration before the first target. |
 | Gen 6 | You read the seed from one Pokémon's IVs after starting the game, then time the advance. |
 

@@ -321,6 +321,13 @@ gens:
             tools: "PokeFinderPlus Gen 4 IDs"
             also: [hgss]
             live: true
+          - slug: "shiny-egg-breeding"
+            title: "Shiny egg breeding"
+            level: "intermediate"
+            summary: "Count coin flips to a shiny egg."
+            tools: "PokeFinderPlus Gen 4 Eggs + Seed to Time (DPPt), PokeTimerPlus DS"
+            gap: "written 2026-12-23 from Smogon and PokeFinder's code; not run on console with these tools"
+            live: true
           - slug: "underground"
             title: "Underground items"
             level: "reference"
@@ -332,7 +339,21 @@ gens:
       - slug: hgss
         title: HeartGold and SoulSilver
         platform: DS
-        guides: []
+        guides:
+          - slug: "static"
+            title: "Static encounters, starters and roamers"
+            level: "beginner"
+            summary: "Shiny starters, Raikou and Entei together, legendaries, checked with Irwin's calls."
+            tools: "PokeFinderPlus Gen 4 Static + Seed to Time (HGSS), PokeTimerPlus DS"
+            gap: "written 2026-12-23; starters (n, n+4, n+8) and roamers (n, n+5) done on retail by Victor, positions read in pret's code"
+            live: true
+          - slug: "shiny-egg-breeding"
+            title: "Shiny egg breeding"
+            level: "intermediate"
+            summary: "One seed and one step at the Day Care; the same seed works for every species."
+            tools: "PokeFinderPlus Gen 4 Eggs + Seed to Time (HGSS), PokeTimerPlus DS"
+            gap: "written 2026-12-23; shiny Scyther egg on retail 2026-12-22 (Victor); step 5 (IVs) not run with our tools"
+            live: true
 
   - id: gen5
     title: Generation 5
@@ -382,11 +403,13 @@ gens:
             based_on: "/bw/beginner/static/"
             live: true
           - slug: "roamers"
-            title: "Roamer preparation (Black and White)"
-            level: "reference"
-            summary: "Getting the roamer ready."
+            title: "Shiny Tornadus and Thundurus (Black and White)"
+            level: "advanced"
+            summary: "Defeat the roamer, then make it come back shiny at the Hall of Fame."
             based_on: "/bw/extra credit/roamer/"
-            live: false
+            tools: "PokeFinderPlus Gen 5 Static (Roamers), PokeTimerPlus DS"
+            gap: "written 2026-12-23 from Docs/Research/gen5-bw-genies; champion rematch is retailrng's; White's ending only measured in an emulator"
+            live: true
           - slug: "noise"
             title: "RNG noise"
             level: "reference"
