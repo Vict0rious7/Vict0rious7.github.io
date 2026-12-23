@@ -5,8 +5,8 @@ facts:
   You need: A new game of FireRed or LeafGreen, with text speed set to Fast before you start it
   Time: An evening or two, most of it calibrating
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 You can't choose your IDs in FireRed and LeafGreen, but you can narrow your Secret ID down to a handful of values while
@@ -26,8 +26,8 @@ you have no save yet, start one, change the option, save, then start the real ne
 
 1. Start a new game and go as far as the naming screen. Type your name but don't confirm it yet.
 2. In PokeTimerPlus, open **GB / GBA**, RNG **RSE Static** (a plain advance timer), set **Played on**,
-   *Pre-timer* 5000, *Target frame* **901**, *Calibration* 0.
-3. Press **Start**. On the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, confirm your name.
+   *Target frame* **901**, *Calibration* 0.
+3. Confirm your name and press PokeTimerPlus's **Start** at the same moment (or confirm it on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on).
 4. Go through the text until **"Your very own POKéMON legend is about to unfold!"** and press A on the last beep.
 5. In your room, open your Trainer Card and note your **TID**.
 

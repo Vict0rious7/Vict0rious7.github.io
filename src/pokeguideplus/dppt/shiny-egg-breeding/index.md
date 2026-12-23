@@ -63,7 +63,7 @@ Reset to the save in front of the man: the egg stays shiny, and you can hit anot
    the filters. In **Settings**, both parents' exact IVs (*Parent A* is the one you left first).
 2. Hit that seed, open the menu at once (it stops people from walking) and check it with the coin: here the flips cost
    nothing.
-3. Play Chatot's cries up to the advance just **before** your target, as in the
+3. Play Chatot's cries until you've heard the pitch of the advance just **before** your target, as in the
    [static guide](/pokeguideplus/dppt/static/#advance), then close the menu and take the egg at once.
 4. Hatch it and work out its IVs with the [IV Calculator](/pokeguideplus/iv-calculator/). Off by one or two? Change the
    number of cries by as much.

@@ -4,8 +4,8 @@ status: established
 facts:
   You need: A dry battery, your TID and SID, a Pokémon with Sweet Scent, Poké Balls (a Master Ball helps), a few Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Grass, caves, surfing and diving, triggered with **Sweet Scent**. The earliest users are in the
@@ -23,10 +23,11 @@ Grass, caves, surfing and diving, triggered with **Sweet Scent**. The earliest u
 
 ## 2. The attempt {#attempt}
 
-Save anywhere in the area with the Sweet Scent user in the party. PokeTimerPlus: **RSE Wild**, *Pre-timer* 5000,
-*Target frame* = your advance.
+Save anywhere in the area with the Sweet Scent user in the party. PokeTimerPlus: **RSE Wild**,
+*Target frame* = your advance, *Calibration* **-4440** for the first try (see [Starting values](/pokeguideplus/timers-and-calibration/#starting-values)).
 
-1. **Start**, reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, load your save.
+1. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on). Load your
+   save.
 2. Start menu → Pokémon → your Sweet Scent user → point at **Sweet Scent**.
 3. Press A on the last beep.
 

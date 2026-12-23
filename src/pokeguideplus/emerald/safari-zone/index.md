@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Your TID and SID, the Frontier Pass (enter the Battle Frontier once), a Sweet Scent user, up to 3 Pokémon with Explosion or Self-Destruct (optional), Rare Candies (optional)
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 Some places can't be reached in a steady number of advances after a reset: in the Safari Zone you walk through grass
@@ -29,8 +29,9 @@ the record and your Sweet Scent, and for a slightly late record.
 
 1. Bring up to 3 Pokémon with Explosion or Self-Destruct: they end the battle fast.
 2. **Save in front of the Battle Tower clerk** (Level 50 or Open Level).
-3. PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Target frame* 160,770, *Pre-timer* 5000.
-4. **Start**, soft reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, talk to the clerk and go through the text until the opponent has
+3. PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, *Target frame* 160,770.
+4. Soft reset and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on). Load your
+   save, talk to the clerk and go through the text until the opponent has
    spoken, **without starting the battle**. Then wait (do something else: it's a long one).
 5. Press A to **start the battle on the last beep**. From here time no longer matters.
 6. Finish the battle (win or lose; if you win, **Retire**). Say **YES** when the clerk offers to record it, then save.
@@ -39,7 +40,7 @@ the record and your Sweet Scent, and for a slightly late record.
 
 Go to the area of your target with your Sweet Scent user.
 
-PokeTimerPlus: **RSE Wild**, *Pre-timer* 0, *Target frame* **2000** (the gap you left).
+PokeTimerPlus: **RSE Wild**, with the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer) off, *Target frame* **2000** (the gap you left).
 
 1. Frontier Pass → **Battle Record** → open your record.
 2. Close it with B during the battle intro and press **Start** on PokeTimerPlus at the same time. Nothing advances the

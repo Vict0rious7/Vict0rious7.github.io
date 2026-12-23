@@ -4,8 +4,8 @@ status: established
 facts:
   You need: Ruby or Sapphire with a dry battery, a new game
 toc: true
-written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
+checked: 2026-12-23
 ---
 
 The idea: pick the starter you want on some advance, find the TID and SID that make **that** advance shiny, get those
@@ -33,10 +33,10 @@ matter yet).
 
 ## 3. Get the TID {#tid}
 
-PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, **Played on** your console, *Pre-timer* 5000, *Target frame* = the
+PokeTimerPlus: **GB / GBA**, RNG **RSE Static**, **Played on** your console, *Target frame* = the
 advance from step 2, *Calibration* 0.
 
-1. **Start**, and soft reset (A+B+Start+Select) on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep.
+1. Soft reset (A+B+Start+Select) and press PokeTimerPlus's **Start** at the same moment (or reset on the [pre-timer](/pokeguideplus/timers-and-calibration/#pre-timer)'s last beep, if you turned it on).
 2. Go through the intro (gender, name) and stop on the **last text box** before the game starts.
 3. Press A on the last beep, then check your **Trainer Card**.
 
@@ -51,7 +51,7 @@ other shinies nearby.
 
 1. Play to Birch's bag and **save** in front of it.
 2. PokeTimerPlus: *Target frame* = the starter's advance, *Calibration* 0 (a new kind of encounter has a new delay).
-3. **Start**, reset on the pre-timer's last beep, skip the intro, choose your starter and wait on **YES**.
+3. Soft reset and press PokeTimerPlus's **Start** together, skip the intro, choose your starter and wait on **YES**.
 4. Press A on the last beep, then read the starter's stats and nature in battle.
 
 ## 5. Which advance did you hit? {#adjust}
