@@ -71,7 +71,7 @@ you aim for the first advance with Sweet Scent or a static Pokémon, without che
 
 With Chatot, the first cry is simply one row lower: read the pitches as usual.
 
-*Measured in an emulator in all four games. Not confirmed on a console yet.*
+*Measured in an emulator in all four games, and confirmed on a console in Black: a shiny Timburr on advance 1.*
 
 ## Weather {#weather}
 
