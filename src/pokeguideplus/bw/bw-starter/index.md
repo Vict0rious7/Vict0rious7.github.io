@@ -5,7 +5,7 @@ facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile with your [TID and SID](/pokeguideplus/bw/tid-sid/), a save in front of the starter gift box in your room
 toc: true
 written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+checked: 2026-12-30
 ---
 
 No one walks around in your room, so the starter in Black and White is a clean target: hit the seed, take the
@@ -30,6 +30,9 @@ instead.
 ## 2. The attempt {#attempt}
 
 PokeTimerPlus: **BW / B2W2**, *Mode* Standard, *Target second* from the result; note the minutes before target.
+
+Save on the target's date before your first attempt: loading on a later date than your last save uses
+[1 advance](/pokeguideplus/bw/noise/#new-day).
 
 1. Set the date, then the time minus those minutes; confirm at the same moment you press **Start**.
 2. Back to the menu; on the last beep start the game, holding the result's buttons until the star appears.

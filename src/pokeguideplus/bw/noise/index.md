@@ -1,10 +1,11 @@
 ---
-description: What moves the RNG on its own in Pokémon Black, White, Black 2 and White 2 - people who walk or turn at random, weather - how many advances to allow for, and how to clear weather.
+description: What moves the RNG on its own in Pokémon Black, White, Black 2 and White 2 - people who walk or turn at random, a later date than your save, weather - how many advances to allow for, and how to clear weather.
 toc: true
-checked: 2026-12-06
+checked: 2026-12-30
 ---
 
-"Noise" is anything that moves the RNG without you: mostly people walking around and weather. It shifts the advance
+"Noise" is anything that moves the RNG without you: mostly people walking around, weather, and
+[loading on a later date than your save](#new-day). It shifts the advance
 you land on, especially for Sweet Scent and Honey.
 
 ## Which people move the RNG {#people}
@@ -49,6 +50,28 @@ save tends to give the same miss. Instead:
 
 Catching what you got and correcting by the difference works poorly here: the walkers' moves change with the advance
 you stop on.
+
+## Loading on a later date than your save {#new-day}
+
+If the console's date is **later than the date of your last save**, the game uses **1 advance** while it loads. It's
+the same one advance after 1 day or 3 years.
+
+| Console's date when you load | Extra advances |
+|---|---|
+| Same day as your last save (any hour) | 0 |
+| An earlier day | 0 |
+| A later day | **1** |
+
+Resetting doesn't clear it: until you save again, every load on a later date uses that advance. This matters most when
+you aim for the first advance with Sweet Scent or a static Pokémon, without checking with Chatot. Two ways to deal with it:
+
+- **Save on the target's date first**: set the console to that date, load, save, then do your attempts. You start on
+  advance 0.
+- Or keep your save and search with *Initial Advances* **1** more than usual, with only dates later than your save.
+
+With Chatot, the first cry is simply one row lower: read the pitches as usual.
+
+*Measured in an emulator in all four games. Not confirmed on a console yet.*
 
 ## Weather {#weather}
 

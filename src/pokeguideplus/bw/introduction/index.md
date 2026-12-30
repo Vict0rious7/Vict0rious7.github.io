@@ -2,7 +2,7 @@
 description: How RNG manipulation works in Pokémon Black, White, Black 2 and White 2 - the boot-time seed, the one-second window, the two RNGs - and the order to follow the Gen 5 guides in.
 toc: true
 written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.2.0
-checked: 2026-12-06
+checked: 2026-12-30
 ---
 
 Gen 5 is one of the friendliest generations to manipulate: once your console is calibrated, most targets only need you
@@ -38,7 +38,8 @@ Gen 5 runs two separate RNGs from the seed:
   on purpose, so searches use **IV advance 0**.
 
 Unlike Gen 3, the PID RNG doesn't move on its own every frame: only when something random happens. That's why you can
-count it forward by hand with **Chatot** (each Chatter heard is one advance) or by saving the game.
+count it forward by hand with **Chatot** (each Chatter heard is one advance) or by saving the game. Loading on a
+[later date than your last save](/pokeguideplus/bw/noise/#new-day) also uses one.
 
 The **C-Gear** moves both RNGs: always turn it off when the game asks, during an RNG attempt.
 

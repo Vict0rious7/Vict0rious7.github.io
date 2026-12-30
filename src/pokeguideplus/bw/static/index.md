@@ -5,7 +5,7 @@ facts:
   You need: A [calibrated](/pokeguideplus/bw/calibration/) profile (with your [TID and SID](/pokeguideplus/bw/tid-sid/) for shinies), a save in front of the Pokémon or the person giving it, two Chatot with a recorded Chatter (for IV targets), a Master Ball (optional)
 toc: true
 written_for: PokeFinderPlus 4.4.2-plus.2 and PokeTimerPlus 0.3.2
-checked: 2026-12-23
+checked: 2026-12-30
 ---
 
 Static encounters are **stationary** Pokémon you battle (Cobalion, Kyurem, Zoroark…), **gifts** you receive (fossils,
@@ -53,6 +53,9 @@ you want:
 | 4 | 8 | 30 |
 | 5 | 12 | 30 |
 | 6 | 14 | 30 |
+
+For a quick shiny, **save on the target's date** before your attempts. Loading on a later date than your last save uses
+[1 advance](/pokeguideplus/bw/noise/#new-day): add 1 to *Initial Advances* if you keep an older save.
 
 | You want | *Max Advances* | Date range | Keypresses |
 |---|---|---|---|
