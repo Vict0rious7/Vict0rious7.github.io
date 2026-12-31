@@ -95,6 +95,9 @@ and open a Chatot's summary.
 No Chatot? Save the game instead and read the needle, as in the
 [starter guide](/pokeguideplus/bw/bw-starter/#advance). It's slower, and walkers can move between saves.
 
+**Several targets in one session:** [send your results to PokeTimerPlus](/pokeguideplus/timers-and-calibration/#ds-clock)
+and it aims at the next one each time, with no clock to set again (next versions of both apps).
+
 ## 3. Not shiny? {#troubleshooting}
 
 If you followed the pitches correctly and still missed, a walker moved in the instant between closing the menu and the

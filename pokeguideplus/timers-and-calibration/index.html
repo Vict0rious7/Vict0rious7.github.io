@@ -34,6 +34,7 @@
 <li><a href="#starting-values">Starting values</a></li>
 <li><a href="#continuous">Continuous targets (Custom)</a></li>
 <li><a href="#clock">The 3DS clock</a></li>
+<li><a href="#ds-clock">The DS clock and a list of targets (Gen 5)</a></li>
 <li><a href="#beeps">Beeps</a></li>
 </ul>
 </div>
@@ -192,6 +193,26 @@ Crystal)</strong>. It replaces a stopwatch when a method needs the console's (or
 <li>Each <strong>Start</strong> writes the time of the reset under it, to the millisecond (after the pre-timer, if it's on).</li>
 </ol>
 <p>It's as exact as your press on <strong>Minute changed</strong>: a few tenths of a second.</p>
+<h2 id="ds-clock">The DS clock and a list of targets (Gen 5)<a class="headerlink" href="#ds-clock" title="Link to this section">#</a></h2>
+<p><em>With the next PokeTimerPlus (after 0.3.2) and the next PokeFinderPlus (after 4.4.2-plus.3).</em> PokeTimerPlus can follow your
+DS's clock and aim at the next target of your search by itself. After a miss you go straight to the next one, without
+waiting for a new minute.</p>
+<ol>
+<li>In PokeTimerPlus, open <strong>DS → BW / B2W2</strong>. In the <strong>DS clock</strong> box, check the date, type the time your DS shows, and press
+   <strong>Minute changed</strong> at the moment its minute changes. Once per session is enough; set it again if it drifts.</li>
+<li>In PokeFinderPlus's Gen 5 <strong>Wild</strong> or <strong>Static</strong> Searcher, search the DS's date. Right-click the results and choose
+   <strong>Send All to PokeTimerPlus</strong>, or select some rows and choose <strong>Send Selected to PokeTimerPlus</strong>.</li>
+<li>PokeTimerPlus shows the next target with its time, buttons, advance and Timer0. Be at the DS menu, press <strong>Start</strong>
+   (Space) whenever you're ready, and start the game on the last beep, holding the buttons shown.</li>
+<li>Missed? Go back to the DS menu and press Space again: the next target is already there.</li>
+</ol>
+<ul>
+<li><strong>Skip</strong> passes over a target you don't want. While the timer runs, stop it first.</li>
+<li>A target that is too close is passed over: <strong>Settings → Minimum length</strong> sets how close.</li>
+<li><em>Second hit</em> and <strong>Update</strong> correct the calibration from the last target you aimed at.</li>
+<li>The <a href="#pre-timer">pre-timer</a> isn't used: the beeps follow the DS clock, whenever you press Space.</li>
+<li><strong>Clear list</strong> goes back to a typed <em>Target second</em>, which works without the clock.</li>
+</ul>
 <h2 id="beeps">Beeps<a class="headerlink" href="#beeps" title="Link to this section">#</a></h2>
 <p>In <strong>Settings</strong>: the number of beeps per target, the interval between them, the sound, the output device and an
 optional screen flash. Use the same settings for every attempt: changing the rhythm changes where you press.</p>
